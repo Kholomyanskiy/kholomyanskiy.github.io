@@ -377,9 +377,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
         </div>
         <div class="card-body">
           <ul>
-            <li data-i18n="s1_c1_li1">Pracy ręcznej jest dużo, a o AI kierownictwo słyszy zewsząd.</li>
+            <li data-i18n="s1_c1_li1">Pracy ręcznej jest dużo i wydaje się, że część z niej mogłoby wykonywać AI.</li>
             <li data-i18n="s1_c1_li2">Nie wiadomo, które zadania warto oddać AI, których nie i co to da.</li>
-            <li data-i18n="s1_c1_li3">Audyt: mapa zadań, ocena każdego z nich i wyliczenie efektu.</li>
+            <li data-i18n="s1_c1_li3">Audyt pokazuje, z jakich zadań składa się praca, które z nich warto oddać AI i ile czasu to uwolni.</li>
           </ul>
         </div>
       </div>
@@ -392,7 +392,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s1_c2_li1">Narzędzie wdrożono, ale korzysta się z niego od przypadku do przypadku.</li>
             <li data-i18n="s1_c2_li2">Albo pracownicy sami używają ChatGPT, Claude, Copilota, a kierownictwo nie widzi, co się dzieje.</li>
-            <li data-i18n="s1_c2_li3">Audyt: dlaczego to nie działa i co zmienić, z kryteriami, po których widać zmianę.</li>
+            <li data-i18n="s1_c2_li3">Audyt ustala, dlaczego AI się nie przyjęło, co zmienić i jak za kilka miesięcy sprawdzić, że jest lepiej.</li>
           </ul>
         </div>
       </div>
@@ -406,27 +406,27 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <div class="spec-list">
       <div class="spec-row">
         <span class="spec-code">BRIEF</span>
-        <div><h3 data-i18n="s2_brief_h">Rozmowa z kierownictwem i ankieta</h3><p data-i18n="s2_brief_p">Cele, zakres, co boli, jakie narzędzia już są. Przed pracą z zespołem kierownictwo wyjaśnia pracownikom cel audytu: bez tego dane są zniekształcone.</p></div>
+        <div><h3 data-i18n="s2_brief_h">Rozmowa z kierownictwem i ankieta</h3><p data-i18n="s2_brief_p">Najpierw rozmowa z kierownictwem: co chcecie osiągnąć, gdzie jest najwięcej pracy ręcznej, z jakich programów już korzystacie. Potem kierownictwo wyjaśnia zespołowi, po co jest audyt, inaczej ludzie zaczynają upiększać dane.</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">DATA</span>
-        <div><h3 data-i18n="s2_data_h">Zbieranie danych o pracy</h3><p data-i18n="s2_data_p">W audycie działu pracownicy przez tydzień notują swoje zadania: co, jak często, ile minut. W Express analizowane są ostatnie wykonania procesu. Część osób przechodzi krótki wywiad, w którym zadanie jest pokazywane na ekranie, a nie opowiadane.</p></div>
+        <div><h3 data-i18n="s2_data_h">Zbieranie danych o pracy</h3><p data-i18n="s2_data_p">W audycie działu pracownicy przez tydzień zapisują swoje zadania: co robili, jak często i ile minut to zajęło. W audycie ekspresowym analizowane jest, jak proces przebiegał kilka ostatnich razy. Kilka osób przechodzi krótki wywiad i pokazuje pracę na ekranie: tak widać więcej niż w opowiadaniu.</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">MAP</span>
-        <div><h3 data-i18n="s2_map_h">Mapa zadań</h3><p data-i18n-html="s2_map_p">Zadania zebrane w <a href="/pl/glossary/process-map.html">mapę procesów</a>: kto czym się zajmuje, gdzie jest dublowanie, gdzie ucieka czas. W scenariuszu 2 do mapy dochodzi lista narzędzi AI: co do czego służy i co się dubluje.</p></div>
+        <div><h3 data-i18n="s2_map_h">Mapa zadań</h3><p data-i18n-html="s2_map_p">Wszystkie zadania trafiają do <a href="/pl/glossary/process-map.html">mapy procesów</a>: kto czym się zajmuje, gdzie tę samą pracę wykonuje się dwa razy, gdzie ucieka najwięcej czasu. Jeśli AI już jest, do mapy dochodzi lista usług AI w firmie: do czego służy każda z nich i które się powtarzają.</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">EVAL</span>
-        <div><h3 data-i18n="s2_eval_h">Ocena każdego zadania</h3><p data-i18n-html="s2_eval_p">Dla każdego zadania jeden z wniosków z uzasadnieniem: AI wykonuje, AI pomaga człowiekowi, wystarczy zwykła automatyzacja bez AI, zostawić człowiekowi, najpierw uporządkować proces. Pod uwagę brane są koszt błędu, potrzeba sprawdzenia przez człowieka i <a href="/pl/glossary/failure-point.html">punkty awarii</a>.</p></div>
+        <div><h3 data-i18n="s2_eval_h">Ocena każdego zadania</h3><p data-i18n-html="s2_eval_p">Dla każdego zadania raport mówi, co z nim zrobić i dlaczego: oddać AI, zrobić z AI pomocnika człowieka, poprzestać na zwykłej automatyzacji bez AI, zostawić bez zmian albo najpierw uporządkować sam proces. Pod uwagę brane jest, czym grozi błąd, czy do sprawdzenia potrzebny jest człowiek i co stanie, jeśli automatyzacja się zepsuje (<a href="/pl/glossary/failure-point.html">punkty awarii</a>).</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">DIAG</span>
-        <div><h3 data-i18n="s2_diag_h">Dlaczego AI nie działa (scenariusz 2)</h3><p data-i18n="s2_diag_p">Przyczyny analizowane są na trzech poziomach: ludzie (nie umieją, nie widzą sensu, nie ufają wynikowi), procesy (dostępy, zasady, AI niewbudowane w pracę), narzędzia (nie to narzędzie, zbędne subskrypcje, dublowanie). Przy każdej przyczynie: potwierdzona czy nie i na czym opiera się wniosek.</p></div>
+        <div><h3 data-i18n="s2_diag_h">Dlaczego AI nie działa (scenariusz 2)</h3><p data-i18n="s2_diag_p">Przyczyn zwykle jest kilka. Ludzie nie umieją korzystać z AI albo mu nie ufają. AI nie jest wbudowane w pracę albo blokują je dostępy i zasady. Wybrano nie to narzędzie albo subskrypcji jest za dużo. Przy każdej przyczynie raport mówi, czy się potwierdziła i na czym opiera się wniosek.</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">CALC</span>
-        <div><h3 data-i18n="s2_calc_h">Wyliczenie efektu</h3><p data-i18n="s2_calc_p">Tam, gdzie praca jest zmierzona: ile godzin miesięcznie i rocznie można uwolnić, ile z nich realnie po uwzględnieniu sprawdzania i wyjątków, ile to jest warte w pieniądzach po odjęciu kosztów narzędzi i wdrożenia. Uwolniony czas to nie to samo co niższe koszty i raport mówi to wprost.</p></div>
+        <div><h3 data-i18n="s2_calc_h">Wyliczenie efektu</h3><p data-i18n="s2_calc_p">Jeśli pracę udało się zmierzyć, raport pokazuje trzy rzeczy: ile godzin miesięcznie i rocznie można uwolnić, ile uda się uwolnić w praktyce po uwzględnieniu sprawdzania i wyjątków oraz ile to jest warte w pieniądzach po odjęciu kosztów narzędzi i wdrożenia. Uwolniony czas to jeszcze nie oszczędność: pojawia się ona wtedy, gdy na ten czas znajdzie się pożyteczna praca.</p></div>
       </div>
       <div class="spec-row">
         <span class="spec-code">PLAN</span>
@@ -438,7 +438,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   <section>
     <span class="secnum" data-i18n="s3r_num">3.0 // WYNIK</span>
     <h2 data-i18n="s3r_h2">Co otrzymujesz i co nie wchodzi w zakres</h2>
-    <p data-i18n="s3r_p1">Raport dla kierownictwa: mapa zadań, wniosek dla każdego zadania z uzasadnieniem, wyliczenie efektu, kolejność kroków. W scenariuszu 2 także przyczyny na trzech poziomach i kryteria, po których po 30, 60 i 90 dniach widać, czy sytuacja się zmieniła. W audycie działu każdy pracownik dostaje osobiste rekomendacje dotyczące swojej pracy. W Express krótki raport o jednym procesie: werdykt i granice pierwszego kroku. Z raportem można iść do dowolnego wykonawcy.</p>
+    <p data-i18n="s3r_p1">Raport dla kierownictwa: mapa zadań, wniosek dla każdego zadania z uzasadnieniem, wyliczenie efektu i kolejność kroków. Jeśli AI już jest, raport zawiera też przyczyny, dla których nie działa, i kryteria, po których po 30, 60 i 90 dniach widać, czy sytuacja się zmieniła. W audycie działu każdy pracownik dostaje osobiste rekomendacje dotyczące swojej pracy. Audyt ekspresowy kończy się krótkim raportem o jednym procesie: czy warto go automatyzować i co zrobić najpierw. Z raportem można iść do dowolnego wykonawcy.</p>
     <p data-i18n="s3r_p2">Wnioski są równorzędne. „Nie automatyzować”, „wystarczy zwykła automatyzacja bez AI” czy „najpierw uporządkować proces” to taki sam wynik audytu jak „oddać zadanie AI”. Audyt nie sprzedaje wdrożenia i z góry nie obiecuje ani procentu oszczędności, ani tego, że cokolwiek zostanie zautomatyzowane.</p>
     <p data-i18n="s3r_p3">Nie wchodzi w zakres: szkolenie pracowników, konfiguracja narzędzi i dostępów, gotowe agenty, wybór narzędzi zastępczych, audyt techniczny wdrożonego rozwiązania, programowanie, specyfikacja, wyliczenie decyzji kadrowych, kontrola po wdrożeniu. Każdą z tych rzeczy można zamówić osobno.</p>
     <p class="muted" data-i18n-html="s3r_next">Następny krok wybiera się na podstawie raportu: <a href="/pl/solution-design.html">projektowanie rozwiązania</a>, <a href="/pl/spec.html">specyfikacja</a>, <a href="/pl/implementation.html">wdrożenie</a> albo <a href="/pl/training.html">szkolenie AI na zadaniach</a>. Według kryteriów z raportu można później przeprowadzić ponowną ocenę.</p>
@@ -455,11 +455,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
         </div>
         <div class="card-body">
           <ul>
-            <li data-i18n="s3_c1_li1">Jeden proces od wejścia do wyniku</li>
-            <li data-i18n="s3_c1_li2">Właściciel procesu i do dwóch wykonawców</li>
-            <li data-i18n="s3_c1_li3">Analiza ostatnich wykonań procesu</li>
-            <li data-i18n="s3_c1_li4">Tylko scenariusz 1: AI jeszcze nie ma</li>
-            <li data-i18n="s3_c1_li5">Krótki raport: werdykt i granice pierwszego kroku</li>
+            <li data-i18n="s3_c1_li1">Jeden proces od początku do wyniku</li>
+            <li data-i18n="s3_c1_li2">Właściciel procesu i jeden lub dwóch wykonawców</li>
+            <li data-i18n="s3_c1_li3">Analiza tego, jak proces przebiegał ostatnio</li>
+            <li data-i18n="s3_c1_li4">Gdy AI jeszcze nie ma</li>
+            <li data-i18n="s3_c1_li5">Krótki raport: czy automatyzować i od czego zacząć</li>
           </ul>
         </div>
         <div class="card-foot">
@@ -479,7 +479,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s3_c2_li1">Do 10 osób i do trzech ról, więcej po uzgodnieniu</li>
             <li data-i18n="s3_c2_li2">Oba scenariusze: przed AI i gdy AI już jest</li>
-            <li data-i18n="s3_c2_li3">Spotkanie z zespołem, tydzień notowania zadań, wywiady</li>
+            <li data-i18n="s3_c2_li3">Spotkanie z zespołem, tydzień zapisywania zadań, krótkie wywiady</li>
             <li data-i18n="s3_c2_li4">Raport, osobiste rekomendacje dla pracowników, omówienie z kierownictwem</li>
           </ul>
         </div>
@@ -505,7 +505,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
         </div>
         <div class="card-foot">
           <span class="price" data-i18n="s3_c3_price">na zapytanie</span>
-          <span class="term" data-i18n="s3_c3_term">termin według zakresu</span>
+          <span class="term" data-i18n="s3_c3_term">termin ustalany w rozmowie</span>
         </div>
         <div class="card-action">
           <a class="btn2" href="#audit-contact" data-format="role" data-i18n="s3_c3_btn">Omów audyt roli →</a>
@@ -523,7 +523,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <h2 data-i18n="s4_h2">Zasady, których nie łamiemy</h2>
     <div class="inv">
       <span class="code">INV-01</span>
-      <p data-i18n="s4_inv1">Wynikiem audytu jest uzasadniona decyzja, a nie obietnica. Jak wykorzystać uwolniony czas, decydujesz Ty: odciążyć ludzi, wziąć więcej pracy czy zmienić podział obowiązków.</p>
+      <p data-i18n="s4_inv1">Audyt daje podstawę do decyzji. Jak wykorzystać uwolniony czas, decydujesz Ty: odciążyć ludzi, wziąć więcej pracy czy inaczej podzielić obowiązki.</p>
     </div>
     <div class="inv">
       <span class="code">INV-02</span>
@@ -558,9 +558,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <ol class="steps">
       <li data-i18n="s6_li1">Piszesz albo umawiasz bezpłatną rozmowę i krótko opisujesz zadanie: proces, dział lub sytuację z AI.</li>
       <li data-i18n="s6_li2">Rozmowa 30 minut, bezpłatnie: poznanie firmy i zadania. Po niej otrzymujesz ankietę. Dokładna cena nie pada w rozmowie: potrzebne są do niej odpowiedzi z ankiety.</li>
-      <li data-i18n="s6_li3">Na podstawie ankiety wyliczana jest cena. W wiadomości przed płatnością: format, zakres, termin i cena. Po pierwszej płatności ustalane jest spotkanie z kierownictwem.</li>
-      <li data-i18n="s6_li4">Zbieranie danych. W audycie działu pracownicy przez tydzień notują zadania, co zajmuje kilka minut dziennie, a część osób przechodzi wywiad około 30 minut. W Express spotkanie z właścicielem procesu i rozmowa z jednym lub dwoma wykonawcami.</li>
-      <li data-i18n="s6_li5">Raport i omówienie z Tobą. Uwagi do raportu przyjmowane są przez 7 dni i zamykane jedną rundą poprawek.</li>
+      <li data-i18n="s6_li3">Na podstawie ankiety wyliczana jest cena. Przed płatnością przychodzi wiadomość, w której zapisane są format, zakres prac, termin i cena.</li>
+      <li data-i18n="s6_li4">Potem zbieranie danych. W audycie działu pracownicy przez tydzień zapisują zadania, co zajmuje kilka minut dziennie, a część osób przechodzi wywiad około 30 minut. W audycie ekspresowym spotkanie z właścicielem procesu i rozmowa z jednym lub dwoma wykonawcami.</li>
+      <li data-i18n="s6_li5">Otrzymujesz raport i omawiasz go z konsultantem. Uwagi przyjmowane są przez 7 dni i poprawiane w jednej rundzie.</li>
     </ol>
     <p class="muted" data-i18n="s6_ai">Materiały audytu są przetwarzane również za pomocą narzędzi AI; warunki i ochrona danych są opisane w umowie.</p>
   </section>
