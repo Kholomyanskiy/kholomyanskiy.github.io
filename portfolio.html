@@ -45,6 +45,25 @@ html{scroll-behavior:smooth}
 .hero-photo{border-radius:12px}
 .sheet,footer{border-radius:14px}
 .case-tag,.case-status,.pf-badge{border-radius:999px}
+.case-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--ink-soft);background:var(--paper);border:1px solid var(--line);padding:4px 10px}
+.case-status{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;margin-top:12px;border:1px solid var(--line)}
+.case-status.st-ok{background:#E6F1EA;color:#2F6B45;border-color:#9CC5AB}
+.case-status.st-spec{background:#E7EEF6;color:var(--blue-deep);border-color:#9DB6D2}
+.case-status.st-wip{background:#FBF3DF;color:#7A5A12;border-color:#E2C97F}
+.case-status.st-con{background:#EEEFEA;color:var(--ink-soft);border-color:var(--line)}
+.pf-card{min-width:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+a.pf-card:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 6px 18px rgba(27,32,39,.08)}
+.pf-card.learn{border-top-color:#3E7A55}.pf-card.spec{border-top-color:var(--stamp)}.pf-card.own{border-top-color:var(--ink-soft)}
+.pf-shot{position:relative;aspect-ratio:16/9;background:var(--paper);border-bottom:1px solid var(--line-soft);overflow:hidden}
+.pf-shot img,.pf-shot svg{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.pf-badge{position:absolute;top:8px;right:8px;font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--panel);border:1px solid var(--line);padding:3px 8px}
+.pf-body{display:flex;flex-direction:column;flex:1;padding:14px 16px 16px}
+.pf-body h3{font-size:18px;margin-bottom:4px}
+.pf-body p{font-size:14px;color:var(--ink-soft);margin:0 0 10px;flex:1}
+.pf-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pf-foot .case-tag,.pf-foot .case-status{margin:0;font-size:10.5px;padding:3px 8px}
+.pf-foot .case-status{font-weight:600;border-width:1px;border-style:solid}
+.pf-more{margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--blue)}
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
 }
@@ -116,31 +135,19 @@ h2{font-family:'Spectral',serif;font-weight:600;font-size:25px;margin-bottom:14p
 h3{font-family:'Spectral',serif;font-weight:600;font-size:20px;margin-bottom:6px}
 a{color:var(--blue)}
 
-.case-block{border:1px solid var(--line);margin-top:20px;padding:24px 26px;background:var(--panel)}
-.case-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.1em;display:block;margin-bottom:8px}
-.case-shot{aspect-ratio:16/9;background:var(--paper);border:1px solid var(--line-soft);margin-bottom:16px;overflow:hidden}
-.case-shot img{width:100%;height:100%;object-fit:contain;display:block}
-.case-tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
-.case-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--ink-soft);background:var(--paper);border:1px solid var(--line);padding:4px 10px}
-.case-status{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;margin-top:12px;border:1px solid var(--line)}
-.case-status.mvp{color:var(--stamp);border-color:var(--stamp)}
-.case-cta{margin-top:16px}
-.case-cta a{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.05em;color:var(--blue);text-decoration:none}
-.case-cta a:hover{text-decoration:underline}
+.pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.pf-card.legacy{border-top-color:var(--ink-soft)}
+.pf-years{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.06em;display:block;margin-bottom:4px}
+.pf-body p.pf-role{flex:none}
+.legacy-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:14px}
+@media(max-width:860px){.pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.pf-grid{grid-template-columns:minmax(0,1fr)}}
+
 
 .closing-cta p{color:#B9C1CC;max-width:520px;margin:0 auto 20px}
 .closing-cta a.btn3{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;padding:14px 30px;text-decoration:none}
 .closing-cta a.btn3:hover{background:transparent;color:#EDEFF2}
 
-.legacy-frame{border:2px dashed var(--ink-soft);margin-top:8px;padding:28px 26px}
-.legacy-frame .legacy-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:14px}
-.legacy-frame h3{font-family:'Spectral',serif;font-weight:600;font-size:20px;margin-bottom:8px}
-.legacy-frame > p{max-width:600px;color:var(--ink-soft);margin-bottom:20px}
-.legacy-item{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
-.legacy-item:first-of-type{border-top:none;margin-top:0}
-.legacy-item .legacy-years{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.06em;display:block;margin-bottom:4px}
-.legacy-item h4{font-family:'Spectral',serif;font-weight:600;font-size:16px;margin-bottom:6px}
-.legacy-item p{font-size:14px;color:var(--ink-soft);margin-bottom:0;max-width:none}
 
 .footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em}
 .footer-links a:hover{color:var(--blue)}
@@ -149,8 +156,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 
 @media(max-width:680px){
  section,.tb-main{padding-left:20px;padding-right:20px;padding-top:28px;padding-bottom:28px}
- .case-block,.prod-block,.svc-block{padding:18px 16px}
- .legacy-frame{padding:20px 16px}
+ .prod-block,.svc-block{padding:18px 16px}
 }
 </style>
 <link rel="canonical" href="https://kholomyanskiy.com/portfolio.html">
@@ -212,7 +218,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="tb-main">
  <h1 data-i18n="page.title">Practical examples of AI solutions</h1>
- <p class="sub" data-i18n="page.sub">Projects and work samples: from process analysis and specification to working solutions. Each one shows its status, so you can see what already runs and what is still an MVP, in testing or a concept.</p>
+ <p class="sub" data-i18n="page.sub">Automation projects and case studies, from simple to enterprise.</p>
  </div>
  </header>
 
@@ -225,8 +231,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
 
  <section>
  <span class="secnum">01</span>
- <div class="case-block">
- <div class="case-shot">
+ <h2 data-i18n="grid1.h">AI and automation projects</h2>
+ <div class="pf-grid">
+ <a class="pf-card learn" href="/case-recruitment.html">
+ <div class="pf-shot">
+
  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Meeting summary: before and after" font-family="JetBrains Mono, monospace" font-size="13">
  <defs>
  <marker id="pc-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
@@ -259,73 +268,35 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <text x="420" y="293" text-anchor="middle" fill="#1B2027">Summary in the</text>
  <text x="420" y="309" text-anchor="middle" fill="#1B2027">project folder</text>
  </svg>
+ <span class="pf-badge" data-i18n="card.f_learn">Training</span>
  </div>
- <h3 data-i18n="c6.h">Recruitment: first automations in Claude Code</h3>
- <p data-i18n="c6.p1">A client in recruitment built the first tools in Claude Code for their own tasks: meeting summaries from transcripts, search across collected materials, role criteria and checking CVs against them. The work was done in training sessions: the client built it, the consultant guided.</p>
- <div class="case-tags">
- <span class="case-tag">Claude Code</span>
- <span class="case-tag" data-i18n="c6.tag">Training on your tasks</span>
+ <div class="pf-body"><h3 data-i18n="card.recruitment.h">Recruitment</h3><p data-i18n="card.recruitment.p">First automations in Claude Code in training sessions.</p><div class="pf-foot"><span class="case-tag">Claude Code</span><span class="case-status st-wip" data-i18n="card.recruitment.st">In progress</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card" href="/case-esowa.html">
+ <div class="pf-shot">
+ <img src="/img/portfolio-esowa-kpi-bot.webp" srcset="/img/portfolio-esowa-kpi-bot.webp 640w, /img/portfolio-esowa-kpi-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="579" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_impl">Implementation</span>
  </div>
- <span class="case-status" data-i18n="c6.status">In progress</span>
- <div class="case-cta"><a href="/case-recruitment.html" data-i18n="c6.link">Read the case →</a></div>
+ <div class="pf-body"><h3>eSowa KPI Bot</h3><p data-i18n="card.esowa.p">Telegram bot: a daily summary of mechanics&#x27; output from eSowa.</p><div class="pf-foot"><span class="case-tag">Telegram Bot</span><span class="case-status st-ok" data-i18n="card.esowa.st">Ready to install</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card" href="/case-decor-engine.html">
+ <div class="pf-shot">
+ <img src="/img/portfolio-decor-engine.webp" srcset="/img/portfolio-decor-engine.webp 640w, /img/portfolio-decor-engine@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="313" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_impl">Implementation</span>
  </div>
- </section>
+ <div class="pf-body"><h3>Decor Engine</h3><p data-i18n="card.decor.p">Generating and checking product listings for Prom.ua and WooCommerce.</p><div class="pf-foot"><span class="case-tag">Prom.ua</span><span class="case-tag">WooCommerce</span><span class="case-status st-ok" data-i18n="card.decor.st">Stage 1 delivered</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card spec" href="/case-lombardpro.html">
+ <div class="pf-shot">
+ <img src="/img/portfolio-lombardpro.webp" srcset="/img/portfolio-lombardpro.webp 640w, /img/portfolio-lombardpro@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="1186" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_spec">Specification</span>
+ </div>
+ <div class="pf-body"><h3>LombardPRO</h3><p data-i18n="card.lombard.p">Assessment of a pawnshop chain, concept and specification.</p><div class="pf-foot"><span class="case-tag">PawnExpert</span><span class="case-tag">Telegram Bot</span><span class="case-status st-spec" data-i18n="card.lombard.st">Specification ready</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card learn" href="/case-booking-form.html">
+ <div class="pf-shot">
 
- <section>
- <span class="secnum">02</span>
- <div class="case-block">
- <div class="case-shot"><img src="/img/portfolio-esowa-kpi-bot.webp" srcset="/img/portfolio-esowa-kpi-bot.webp 640w, /img/portfolio-esowa-kpi-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="The manager's team summary in Telegram"></div>
- <h3>eSowa KPI Bot</h3>
- <p data-i18n="c3.p1">A Telegram bot for tracking employee KPIs: collecting metrics, automatic summaries, status notifications without manually consolidating spreadsheets.</p>
- <div class="case-tags">
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">KPI Automation</span>
- </div>
- <span class="case-status" data-i18n="c3.status">Ready to install</span>
- <div class="case-cta"><a href="/case-esowa.html" data-i18n="c3.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">03</span>
- <div class="case-block">
- <div class="case-shot"><img src="/img/portfolio-decor-engine.webp" srcset="/img/portfolio-decor-engine.webp 640w, /img/portfolio-decor-engine@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Decor Engine validator interface: product table with prices and sync status"></div>
- <h3>Decor Engine</h3>
- <p data-i18n="c5.p1">A pipeline for a decor e-commerce store in Ukraine: supplier price lists in Excel become Prom.ua and WooCommerce product cards with SKU codes, prices and descriptions in Russian and Ukrainian.</p>
- <p class="muted" data-i18n="c5.p2">20 versions with an audit of texts by defect type. Upload to Prom.ua and final polishing of descriptions stay with a person.</p>
- <div class="case-tags">
- <span class="case-tag">Prom.ua</span>
- <span class="case-tag">WooCommerce</span>
- <span class="case-tag">Content Validation</span>
- </div>
- <span class="case-status" data-i18n="c5.status">Stage 1 delivered</span>
- <div class="case-cta"><a href="/case-decor-engine.html" data-i18n="c5.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">04</span>
- <div class="case-block">
- <div class="case-shot"><img src="/img/portfolio-lombardpro.webp" srcset="/img/portfolio-lombardpro.webp 640w, /img/portfolio-lombardpro@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Staff screen prototype: cash, gold, overdue pledges"></div>
- <h3>LombardPRO</h3>
- <p data-i18n="c2.p1">A specification of an accounting system for a network of three pawnshops in Ukraine: a Telegram bot with a summary for the owner and a web app for staff on top of PawnExpert.</p>
- <p class="muted" data-i18n="c2.p2">Before the specification, PawnExpert exports and Excel sheets were analysed. Before any code, an agent reviewed the specification and found about 15 problems, four of them blocking.</p>
- <div class="case-tags">
- <span class="case-tag">PawnExpert</span>
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">FastAPI</span>
- <span class="case-tag">ANSS</span>
- </div>
- <span class="case-status mvp" data-i18n="c2.status">Specification ready, rollout postponed</span>
- <div class="case-cta"><a href="/case-lombardpro.html" data-i18n="c2.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">05</span>
- <div class="case-block">
- <div class="case-shot">
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Diagram: a step-by-step party booking form: contact details, party option, children and adults, extra services, summary. The summary goes to the customer by e-mail and to the administrator; contact details reach the administrator from step one; then a confirmation call and an invoice" font-family="Inter, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Diagram: a step-by-step party booking form: contact details, party option, children and adults, extra services, summary. The summary goes to the customer by e-mail and to the administrator; contact details reach the administrator from step one; then a confirmation call and an invoice" font-family="Inter, sans-serif" font-size="13">
 <defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
 <text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">booking form</text>
@@ -363,73 +334,42 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
 <line x1="240" y1="314" x2="297" y2="68" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
 <line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
 </svg>
+ <span class="pf-badge" data-i18n="card.f_learn">Training</span>
  </div>
- <h3 data-i18n="c7.h">Party booking form builder</h3>
- <p data-i18n="c7.p1">A step-by-step birthday booking form for a play centre in Warsaw: party option, guests and extra services instead of a free-text form.</p>
- <p class="muted" data-i18n="c7.p2">The process was reviewed and the base version built in one training session. The administrator only confirms the order by phone.</p>
- <div class="case-tags">
- <span class="case-tag">HTML</span>
- <span class="case-tag" data-i18n="c7.tag">Training on your tasks</span>
+ <div class="pf-body"><h3 data-i18n="card.booking.h">Booking form</h3><p data-i18n="card.booking.p">A step-by-step party booking form built in a training session.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="card.booking.st">Delivered</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <div class="pf-card own">
+ <div class="pf-shot">
+ <img src="/img/portfolio-solo-founder-os.webp" srcset="/img/portfolio-solo-founder-os.webp 640w, /img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_own">Own product</span>
  </div>
- <span class="case-status" data-i18n="c7.status">Form delivered</span>
- <div class="case-cta"><a href="/case-booking-form.html" data-i18n="c7.link">Read the case →</a></div>
+ <div class="pf-body"><h3>Solo Founder OS</h3><p data-i18n="card.solo.p">A virtual team of agents on top of Claude Code.</p><div class="pf-foot"><span class="case-tag">Claude Code</span><span class="case-tag">Node.js</span><span class="case-status st-wip" data-i18n="card.solo.st">MVP, in use</span></div></div>
  </div>
- </section>
-
- <section>
- <span class="secnum">06</span>
- <div class="case-block">
- <div class="case-shot"><img src="/img/portfolio-solo-founder-os.webp" srcset="/img/portfolio-solo-founder-os.webp 640w, /img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Solo Founder OS interface: team agent list and chat panel"></div>
- <h3>Solo Founder OS</h3>
- <p data-i18n="c1.p1">A Node.js WebUI on top of Claude Code with a virtual team of 11 agents: CEO, backend, frontend, DevOps, integrator, business analyst, sales, QA, SMM, legal, HR. Each agent owns its role in developing and running a solo founder&#x27;s business.</p>
- <p class="muted" data-i18n="c1.p2">The goal: let one person run a project the way a full team would, without hiring anyone.</p>
- <div class="case-tags">
- <span class="case-tag">Node.js</span>
- <span class="case-tag">Claude Code</span>
- <span class="case-tag">Multi-agent</span>
+ <div class="pf-card own">
+ <div class="pf-shot">
+ <img src="/img/portfolio-ela-city-bot.webp" srcset="/img/portfolio-ela-city-bot.webp 640w, /img/portfolio-ela-city-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="973" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_concept">Concept</span>
  </div>
- <span class="case-status mvp" data-i18n="c1.status">MVP, in use</span>
+ <div class="pf-body"><h3>ELA City Bot</h3><p data-i18n="card.ela.p">A city assistant for Elbląg in Telegram.</p><div class="pf-foot"><span class="case-tag">Telegram Bot</span><span class="case-status st-con" data-i18n="card.ela.st">Concept</span></div></div>
  </div>
- </section>
-
- <section>
- <span class="secnum">07</span>
- <div class="case-block">
- <div class="case-shot"><img src="/img/portfolio-ela-city-bot.webp" srcset="/img/portfolio-ela-city-bot.webp 640w, /img/portfolio-ela-city-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="ELA City Bot concept mockup: today's events and opening hours in Elbląg"></div>
- <h3>ELA City Bot</h3>
- <p data-i18n="c4.p1">A concept for a Telegram-based city assistant. It answers questions from residents and visitors, navigates local information without a human handling routine queries.</p>
- <div class="case-tags">
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">AI Assistant</span>
- </div>
- <span class="case-status mvp" data-i18n="c4.status">Concept</span>
  </div>
  </section>
 
  <section id="enterprise-experience">
- <span class="secnum">08</span>
- <div class="legacy-frame">
+ <span class="secnum">02</span>
  <span class="legacy-label" data-i18n="legacy.label">Before AI · 2009–2020</span>
- <h3 data-i18n="legacy.h">IT projects in the energy sector</h3>
+ <h2 data-i18n="legacy.h">IT projects in the energy sector</h2>
  <p data-i18n="legacy.p">Over 11 years in IT projects of a distribution grid operator, always on the client side: requirements, procurement, contracts, vendor management, commissioning and support of systems.</p>
-
- <div class="legacy-item">
- <span class="legacy-years">2009–2011</span>
- <h4 data-i18n="legacy.p1h">Metering system and SAP IS-U integration</h4>
- <p data-i18n-html="legacy.p1">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports. Role: business analyst, client side. <a href="/case-metering-sap.html">Read more →</a></p>
- </div>
-
- <div class="legacy-item">
- <span class="legacy-years">2011–2019</span>
- <h4 data-i18n="legacy.p2h">OMS/DMS distribution management system (Schneider Electric / Telvent)</h4>
- <p data-i18n-html="legacy.p2">A system for managing the distribution grid: procurement, contracts, commissioning and technical support. Role: project manager, client side. <a href="/case-oms-dms.html">Read more →</a></p>
- </div>
-
- <div class="legacy-item">
- <span class="legacy-years">2019–2020</span>
- <h4 data-i18n="legacy.p3h">Unified network control center on SK-11 (Monitor Electric)</h4>
- <p data-i18n-html="legacy.p3">Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors' work. Role: project manager, client side. <a href="/case-control-center.html">Read more →</a></p>
- </div>
+ <div class="pf-grid">
+ <a class="pf-card legacy" href="/case-metering-sap.html">
+ <div class="pf-body"><span class="pf-years">2009–2011</span><h3 data-i18n="legacy.p1h">Metering system and SAP IS-U integration</h3><p data-i18n="legacy.d1">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.</p><p class="pf-role" data-i18n="legacy.r1">Role: business analyst, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
+ <a class="pf-card legacy" href="/case-oms-dms.html">
+ <div class="pf-body"><span class="pf-years">2011–2019</span><h3 data-i18n="legacy.p2h">OMS/DMS distribution management system (Schneider Electric / Telvent)</h3><p data-i18n="legacy.d2">A system for managing the distribution grid: procurement, contracts, commissioning and technical support.</p><p class="pf-role" data-i18n="legacy.r2">Role: project manager, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
+ <a class="pf-card legacy" href="/case-control-center.html">
+ <div class="pf-body"><span class="pf-years">2019–2020</span><h3 data-i18n="legacy.p3h">Unified network control center on SK-11 (Monitor Electric)</h3><p data-i18n="legacy.d3">Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors&#x27; work.</p><p class="pf-role" data-i18n="legacy.r3">Role: project manager, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
  </div>
  </section>
 

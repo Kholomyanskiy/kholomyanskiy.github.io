@@ -35,31 +35,19 @@ h2{font-family:'Spectral',serif;font-weight:600;font-size:25px;margin-bottom:14p
 h3{font-family:'Spectral',serif;font-weight:600;font-size:20px;margin-bottom:6px}
 a{color:var(--blue)}
 
-.case-block{border:1px solid var(--line);margin-top:20px;padding:24px 26px;background:var(--panel)}
-.case-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.1em;display:block;margin-bottom:8px}
-.case-shot{aspect-ratio:16/9;background:var(--paper);border:1px solid var(--line-soft);margin-bottom:16px;overflow:hidden}
-.case-shot img{width:100%;height:100%;object-fit:contain;display:block}
-.case-tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
-.case-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--ink-soft);background:var(--paper);border:1px solid var(--line);padding:4px 10px}
-.case-status{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;margin-top:12px;border:1px solid var(--line)}
-.case-status.mvp{color:var(--stamp);border-color:var(--stamp)}
-.case-cta{margin-top:16px}
-.case-cta a{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.05em;color:var(--blue);text-decoration:none}
-.case-cta a:hover{text-decoration:underline}
+.pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.pf-card.legacy{border-top-color:var(--ink-soft)}
+.pf-years{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.06em;display:block;margin-bottom:4px}
+.pf-body p.pf-role{flex:none}
+.legacy-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:14px}
+@media(max-width:860px){.pf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.pf-grid{grid-template-columns:minmax(0,1fr)}}
+
 
 .closing-cta p{color:#B9C1CC;max-width:520px;margin:0 auto 20px}
 .closing-cta a.btn3{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;padding:14px 30px;text-decoration:none}
 .closing-cta a.btn3:hover{background:transparent;color:#EDEFF2}
 
-.legacy-frame{border:2px dashed var(--ink-soft);margin-top:8px;padding:28px 26px}
-.legacy-frame .legacy-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:14px}
-.legacy-frame h3{font-family:'Spectral',serif;font-weight:600;font-size:20px;margin-bottom:8px}
-.legacy-frame > p{max-width:600px;color:var(--ink-soft);margin-bottom:20px}
-.legacy-item{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
-.legacy-item:first-of-type{border-top:none;margin-top:0}
-.legacy-item .legacy-years{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--blue);letter-spacing:.06em;display:block;margin-bottom:4px}
-.legacy-item h4{font-family:'Spectral',serif;font-weight:600;font-size:16px;margin-bottom:6px}
-.legacy-item p{font-size:14px;color:var(--ink-soft);margin-bottom:0;max-width:none}
 
 .footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em}
 .footer-links a:hover{color:var(--blue)}
@@ -68,8 +56,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 
 @media(max-width:680px){
  section,.tb-main{padding-left:20px;padding-right:20px;padding-top:28px;padding-bottom:28px}
- .case-block,.prod-block,.svc-block{padding:18px 16px}
- .legacy-frame{padding:20px 16px}
+ .prod-block,.svc-block{padding:18px 16px}
 }
 </style>
 </head>
@@ -99,8 +86,11 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 
  <section>
  <span class="secnum">01</span>
- <div class="case-block">
- <div class="case-shot">
+ <h2 data-i18n="grid1.h">AI and automation projects</h2>
+ <div class="pf-grid">
+ <a class="pf-card learn" href="case-recruitment.html">
+ <div class="pf-shot">
+
  <!-- @lang en -->
  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Meeting summary: before and after" font-family="JetBrains Mono, monospace" font-size="13">
  <defs>
@@ -203,74 +193,36 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  <text x="420" y="309" text-anchor="middle" fill="#1B2027">проекта</text>
  </svg>
  <!-- @endlang -->
+ <span class="pf-badge" data-i18n="card.f_learn">Training</span>
  </div>
- <h3 data-i18n="c6.h">Recruitment: first automations in Claude Code</h3>
- <p data-i18n="c6.p1">A client in recruitment built the first tools in Claude Code for their own tasks: meeting summaries from transcripts, search across collected materials, role criteria and checking CVs against them. The work was done in training sessions: the client built it, the consultant guided.</p>
- <div class="case-tags">
- <span class="case-tag">Claude Code</span>
- <span class="case-tag" data-i18n="c6.tag">Training on your tasks</span>
+ <div class="pf-body"><h3 data-i18n="card.recruitment.h">Recruitment</h3><p data-i18n="card.recruitment.p">First automations in Claude Code in training sessions.</p><div class="pf-foot"><span class="case-tag">Claude Code</span><span class="case-status st-wip" data-i18n="card.recruitment.st">In progress</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card" href="case-esowa.html">
+ <div class="pf-shot">
+ <img src="img/portfolio-esowa-kpi-bot.webp" srcset="img/portfolio-esowa-kpi-bot.webp 640w, img/portfolio-esowa-kpi-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="579" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_impl">Implementation</span>
  </div>
- <span class="case-status" data-i18n="c6.status">In progress</span>
- <div class="case-cta"><a href="case-recruitment.html" data-i18n="c6.link">Read the case →</a></div>
+ <div class="pf-body"><h3>eSowa KPI Bot</h3><p data-i18n="card.esowa.p">Telegram bot: a daily summary of mechanics' output from eSowa.</p><div class="pf-foot"><span class="case-tag">Telegram Bot</span><span class="case-status st-ok" data-i18n="card.esowa.st">Ready to install</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card" href="case-decor-engine.html">
+ <div class="pf-shot">
+ <img src="img/portfolio-decor-engine.webp" srcset="img/portfolio-decor-engine.webp 640w, img/portfolio-decor-engine@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="313" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_impl">Implementation</span>
  </div>
- </section>
+ <div class="pf-body"><h3>Decor Engine</h3><p data-i18n="card.decor.p">Generating and checking product listings for Prom.ua and WooCommerce.</p><div class="pf-foot"><span class="case-tag">Prom.ua</span><span class="case-tag">WooCommerce</span><span class="case-status st-ok" data-i18n="card.decor.st">Stage 1 delivered</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card spec" href="case-lombardpro.html">
+ <div class="pf-shot">
+ <img src="img/portfolio-lombardpro.webp" srcset="img/portfolio-lombardpro.webp 640w, img/portfolio-lombardpro@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="1186" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_spec">Specification</span>
+ </div>
+ <div class="pf-body"><h3>LombardPRO</h3><p data-i18n="card.lombard.p">Assessment of a pawnshop chain, concept and specification.</p><div class="pf-foot"><span class="case-tag">PawnExpert</span><span class="case-tag">Telegram Bot</span><span class="case-status st-spec" data-i18n="card.lombard.st">Specification ready</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <a class="pf-card learn" href="case-booking-form.html">
+ <div class="pf-shot">
 
- <section>
- <span class="secnum">02</span>
- <div class="case-block">
- <div class="case-shot"><img src="img/portfolio-esowa-kpi-bot.webp" srcset="img/portfolio-esowa-kpi-bot.webp 640w, img/portfolio-esowa-kpi-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="The manager's team summary in Telegram"></div>
- <h3>eSowa KPI Bot</h3>
- <p data-i18n="c3.p1">A Telegram bot for tracking employee KPIs: collecting metrics, automatic summaries, status notifications without manually consolidating spreadsheets.</p>
- <div class="case-tags">
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">KPI Automation</span>
- </div>
- <span class="case-status" data-i18n="c3.status">Ready to install</span>
- <div class="case-cta"><a href="case-esowa.html" data-i18n="c3.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">03</span>
- <div class="case-block">
- <div class="case-shot"><img src="img/portfolio-decor-engine.webp" srcset="img/portfolio-decor-engine.webp 640w, img/portfolio-decor-engine@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Decor Engine validator interface: product table with prices and sync status"></div>
- <h3>Decor Engine</h3>
- <p data-i18n="c5.p1">A pipeline for a decor e-commerce store in Ukraine: supplier price lists in Excel become Prom.ua and WooCommerce product cards with SKU codes, prices and descriptions in Russian and Ukrainian.</p>
- <p class="muted" data-i18n="c5.p2">20 versions with an audit of texts by defect type. Upload to Prom.ua and final polishing of descriptions stay with a person.</p>
- <div class="case-tags">
- <span class="case-tag">Prom.ua</span>
- <span class="case-tag">WooCommerce</span>
- <span class="case-tag">Content Validation</span>
- </div>
- <span class="case-status" data-i18n="c5.status">Stage 1 delivered</span>
- <div class="case-cta"><a href="case-decor-engine.html" data-i18n="c5.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">04</span>
- <div class="case-block">
- <div class="case-shot"><img src="img/portfolio-lombardpro.webp" srcset="img/portfolio-lombardpro.webp 640w, img/portfolio-lombardpro@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Staff screen prototype: cash, gold, overdue pledges"></div>
- <h3>LombardPRO</h3>
- <p data-i18n="c2.p1">A specification of an accounting system for a network of three pawnshops in Ukraine: a Telegram bot with a summary for the owner and a web app for staff on top of PawnExpert.</p>
- <p class="muted" data-i18n="c2.p2">Before the specification, PawnExpert exports and Excel sheets were analysed. Before any code, an agent reviewed the specification and found about 15 problems, four of them blocking.</p>
- <div class="case-tags">
- <span class="case-tag">PawnExpert</span>
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">FastAPI</span>
- <span class="case-tag">ANSS</span>
- </div>
- <span class="case-status mvp" data-i18n="c2.status">Specification ready, rollout postponed</span>
- <div class="case-cta"><a href="case-lombardpro.html" data-i18n="c2.link">Read the case →</a></div>
- </div>
- </section>
-
- <section>
- <span class="secnum">05</span>
- <div class="case-block">
- <div class="case-shot">
  <!-- @lang en -->
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Diagram: a step-by-step party booking form: contact details, party option, children and adults, extra services, summary. The summary goes to the customer by e-mail and to the administrator; contact details reach the administrator from step one; then a confirmation call and an invoice" font-family="Inter, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Diagram: a step-by-step party booking form: contact details, party option, children and adults, extra services, summary. The summary goes to the customer by e-mail and to the administrator; contact details reach the administrator from step one; then a confirmation call and an invoice" font-family="Inter, sans-serif" font-size="13">
 <defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
 <text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">booking form</text>
@@ -310,7 +262,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 </svg>
  <!-- @endlang -->
  <!-- @lang pl -->
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Schemat: formularz rezerwacji urodzin krok po kroku: dane kontaktowe, wariant przyjęcia, dzieci i dorośli, usługi dodatkowe, podsumowanie. Podsumowanie trafia do klienta na e-mail i do administratora; kontakt dociera do administratora od pierwszego kroku; potem telefon z potwierdzeniem i faktura" font-family="Inter, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Schemat: formularz rezerwacji urodzin krok po kroku: dane kontaktowe, wariant przyjęcia, dzieci i dorośli, usługi dodatkowe, podsumowanie. Podsumowanie trafia do klienta na e-mail i do administratora; kontakt dociera do administratora od pierwszego kroku; potem telefon z potwierdzeniem i faktura" font-family="Inter, sans-serif" font-size="13">
 <defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
 <text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">formularz rezerwacji</text>
@@ -350,7 +302,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 </svg>
  <!-- @endlang -->
  <!-- @lang ru -->
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Схема: форма записи на праздник по шагам: контакты, вариант праздника, дети и взрослые, дополнительные услуги, сводка. Сводка уходит клиенту на почту и администратору; контакты приходят администратору с первого шага; дальше созвон для подтверждения и счёт на оплату" font-family="Inter, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Схема: форма записи на праздник по шагам: контакты, вариант праздника, дети и взрослые, дополнительные услуги, сводка. Сводка уходит клиенту на почту и администратору; контакты приходят администратору с первого шага; дальше созвон для подтверждения и счёт на оплату" font-family="Inter, sans-serif" font-size="13">
 <defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
 <text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">форма записи</text>
@@ -389,73 +341,42 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 <line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
 </svg>
  <!-- @endlang -->
+ <span class="pf-badge" data-i18n="card.f_learn">Training</span>
  </div>
- <h3 data-i18n="c7.h">Party booking form builder</h3>
- <p data-i18n="c7.p1">A step-by-step birthday booking form for a play centre in Warsaw: party option, guests and extra services instead of a free-text form.</p>
- <p class="muted" data-i18n="c7.p2">The process was reviewed and the base version built in one training session. The administrator only confirms the order by phone.</p>
- <div class="case-tags">
- <span class="case-tag">HTML</span>
- <span class="case-tag" data-i18n="c7.tag">Training on your tasks</span>
+ <div class="pf-body"><h3 data-i18n="card.booking.h">Booking form</h3><p data-i18n="card.booking.p">A step-by-step party booking form built in a training session.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="card.booking.st">Delivered</span></div><span class="pf-more" data-i18n="card.more">Read the case →</span></div>
+ </a>
+ <div class="pf-card own">
+ <div class="pf-shot">
+ <img src="img/portfolio-solo-founder-os.webp" srcset="img/portfolio-solo-founder-os.webp 640w, img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_own">Own product</span>
  </div>
- <span class="case-status" data-i18n="c7.status">Form delivered</span>
- <div class="case-cta"><a href="case-booking-form.html" data-i18n="c7.link">Read the case →</a></div>
+ <div class="pf-body"><h3>Solo Founder OS</h3><p data-i18n="card.solo.p">A virtual team of agents on top of Claude Code.</p><div class="pf-foot"><span class="case-tag">Claude Code</span><span class="case-tag">Node.js</span><span class="case-status st-wip" data-i18n="card.solo.st">MVP, in use</span></div></div>
  </div>
- </section>
-
- <section>
- <span class="secnum">06</span>
- <div class="case-block">
- <div class="case-shot"><img src="img/portfolio-solo-founder-os.webp" srcset="img/portfolio-solo-founder-os.webp 640w, img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="Solo Founder OS interface: team agent list and chat panel"></div>
- <h3>Solo Founder OS</h3>
- <p data-i18n="c1.p1">A Node.js WebUI on top of Claude Code with a virtual team of 11 agents: CEO, backend, frontend, DevOps, integrator, business analyst, sales, QA, SMM, legal, HR. Each agent owns its role in developing and running a solo founder's business.</p>
- <p class="muted" data-i18n="c1.p2">The goal: let one person run a project the way a full team would, without hiring anyone.</p>
- <div class="case-tags">
- <span class="case-tag">Node.js</span>
- <span class="case-tag">Claude Code</span>
- <span class="case-tag">Multi-agent</span>
+ <div class="pf-card own">
+ <div class="pf-shot">
+ <img src="img/portfolio-ela-city-bot.webp" srcset="img/portfolio-ela-city-bot.webp 640w, img/portfolio-ela-city-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="973" loading="lazy" alt="">
+ <span class="pf-badge" data-i18n="card.f_concept">Concept</span>
  </div>
- <span class="case-status mvp" data-i18n="c1.status">MVP, in use</span>
+ <div class="pf-body"><h3>ELA City Bot</h3><p data-i18n="card.ela.p">A city assistant for Elbląg in Telegram.</p><div class="pf-foot"><span class="case-tag">Telegram Bot</span><span class="case-status st-con" data-i18n="card.ela.st">Concept</span></div></div>
  </div>
- </section>
-
- <section>
- <span class="secnum">07</span>
- <div class="case-block">
- <div class="case-shot"><img src="img/portfolio-ela-city-bot.webp" srcset="img/portfolio-ela-city-bot.webp 640w, img/portfolio-ela-city-bot@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 704px" loading="lazy" alt="ELA City Bot concept mockup: today's events and opening hours in Elbląg"></div>
- <h3>ELA City Bot</h3>
- <p data-i18n="c4.p1">A concept for a Telegram-based city assistant. It answers questions from residents and visitors, navigates local information without a human handling routine queries.</p>
- <div class="case-tags">
- <span class="case-tag">Telegram Bot</span>
- <span class="case-tag">AI Assistant</span>
- </div>
- <span class="case-status mvp" data-i18n="c4.status">Concept</span>
  </div>
  </section>
 
  <section id="enterprise-experience">
- <span class="secnum">08</span>
- <div class="legacy-frame">
+ <span class="secnum">02</span>
  <span class="legacy-label" data-i18n="legacy.label">Before AI · 2009–2020</span>
- <h3 data-i18n="legacy.h">IT projects in the energy sector</h3>
+ <h2 data-i18n="legacy.h">IT projects in the energy sector</h2>
  <p data-i18n="legacy.p">Over 11 years in IT projects of a distribution grid operator, always on the client side: requirements, procurement, contracts, vendor management, commissioning and support of systems.</p>
-
- <div class="legacy-item">
- <span class="legacy-years">2009–2011</span>
- <h4 data-i18n="legacy.p1h">Metering system and SAP IS-U integration</h4>
- <p data-i18n-html="legacy.p1">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports. Role: business analyst, client side. <a href="case-metering-sap.html">Read more →</a></p>
- </div>
-
- <div class="legacy-item">
- <span class="legacy-years">2011–2019</span>
- <h4 data-i18n="legacy.p2h">OMS/DMS distribution management system (Schneider Electric / Telvent)</h4>
- <p data-i18n-html="legacy.p2">A system for managing the distribution grid: procurement, contracts, commissioning and technical support. Role: project manager, client side. <a href="case-oms-dms.html">Read more →</a></p>
- </div>
-
- <div class="legacy-item">
- <span class="legacy-years">2019–2020</span>
- <h4 data-i18n="legacy.p3h">Unified network control center on SK-11 (Monitor Electric)</h4>
- <p data-i18n-html="legacy.p3">Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors' work. Role: project manager, client side. <a href="case-control-center.html">Read more →</a></p>
- </div>
+ <div class="pf-grid">
+ <a class="pf-card legacy" href="case-metering-sap.html">
+ <div class="pf-body"><span class="pf-years">2009–2011</span><h3 data-i18n="legacy.p1h">Metering system and SAP IS-U integration</h3><p data-i18n="legacy.d1">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.</p><p class="pf-role" data-i18n="legacy.r1">Role: business analyst, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
+ <a class="pf-card legacy" href="case-oms-dms.html">
+ <div class="pf-body"><span class="pf-years">2011–2019</span><h3 data-i18n="legacy.p2h">OMS/DMS distribution management system (Schneider Electric / Telvent)</h3><p data-i18n="legacy.d2">A system for managing the distribution grid: procurement, contracts, commissioning and technical support.</p><p class="pf-role" data-i18n="legacy.r2">Role: project manager, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
+ <a class="pf-card legacy" href="case-control-center.html">
+ <div class="pf-body"><span class="pf-years">2019–2020</span><h3 data-i18n="legacy.p3h">Unified network control center on SK-11 (Monitor Electric)</h3><p data-i18n="legacy.d3">Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors' work.</p><p class="pf-role" data-i18n="legacy.r3">Role: project manager, client side.</p><span class="pf-more" data-i18n="legacy.more">Read more →</span></div>
+ </a>
  </div>
  </section>
 
@@ -473,46 +394,46 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 const T = {
  ru: {
  "page.title":"Практические примеры AI-решений",
- "page.sub":"Проекты и примеры работы: от обследования процессов и спецификации до работающих решений. У каждого указан статус, чтобы было видно, что уже работает, а что на стадии MVP, тестирования или концепта.",
+ "page.sub":"Проекты и кейсы автоматизации от простых до энтерпрайз.",
  "why.title":"Откуда этот интерес",
  "why.p1":"Мне всегда было интересно искать способы сделать процессы проще и удобнее. Ещё до появления современных AI-инструментов я постоянно замечал повторяющиеся действия, лишние шаги и неудобные процессы, которые можно было изменить. От бытовых мелочей до рабочих систем: если действие повторяется регулярно, обычно есть возможность сделать его проще или эффективнее.",
  "why.p2":"В бизнесе происходит то же самое. Сотрудники каждый день выполняют множество повторяющихся операций: ищут информацию, обрабатывают письма, заполняют документы, готовят отчёты, переносят данные между системами. Мне интересно находить такие места, где процесс можно сделать проще, быстрее и надёжнее.",
  "why.p3":"Опыт в enterprise IT научил меня подходить к этому системно: сначала понять задачу, затем описать процесс и только после этого выбирать технологию. Сегодня искусственный интеллект стал следующим этапом развития этого подхода. Он позволяет создавать системы, которые берут на себя рутину и освобождают время для решений, где действительно нужен человек.",
- "c1.p1":"Node.js WebUI поверх Claude Code с виртуальной командой из 11 агентов: CEO, backend, frontend, DevOps, интегратор, бизнес-аналитик, продажи, QA, SMM, юрист, HR. Каждый агент отвечает за свою роль в разработке и ведении бизнеса соло-фаундера.",
- "c1.p2":"Цель: дать одному человеку возможность вести проект в режиме полноценной команды, не нанимая людей.",
- "c1.status":"MVP, используется",
- "c2.p1":"Спецификация системы учёта для сети из трёх ломбардов в Украине: Telegram-бот со сводкой для владельца и веб-приложение для сотрудников поверх PawnExpert.",
- "c2.p2":"До спецификации разобраны выгрузки PawnExpert и таблицы Excel. Перед кодом спецификацию проверил агент и нашёл около 15 проблем, четыре из них блокирующие.",
- "c2.status":"Спецификация готова, внедрение отложено",
- "c2.link":"Читать кейс →",
- "c3.p1":"Телеграм-бот для отслеживания KPI сотрудников: сбор показателей, автоматические сводки, уведомления о статусе выполнения без ручного сведения таблиц.",
- "c3.status":"Готов к установке",
- "c3.link":"Читать кейс →",
- "c4.p1":"Концепт городского ассистента на базе Telegram. Отвечает на вопросы жителей и гостей города, ориентируется в локальной информации без участия человека в рутинных запросах.",
- "c4.status":"Концепт",
- "c5.p1":"Конвейер для интернет-магазина декора в Украине: прайсы поставщиков в Excel превращаются в карточки Prom.ua и WooCommerce с кодами SKU, ценами и описаниями на русском и украинском.",
- "c5.p2":"20 версий с аудитом текстов по видам дефектов. Загрузку на Prom.ua и финальную шлифовку описаний делает человек.",
- "c5.status":"Этап 1 передан",
- "c5.link":"Читать кейс →",
- "c6.h":"Подбор персонала: первые автоматизации в Claude Code",
- "c6.p1":"Клиент из сферы подбора персонала собрал в Claude Code первые инструменты для своих задач: сводки встреч по транскрипции, поиск по накопленным материалам, критерии под роли и сверку резюме с ними. Работа шла на сессиях обучения: клиент делал сам, консультант вёл.",
- "c6.tag":"Обучение на задачах",
- "c6.status":"В работе",
- "c6.link":"Читать кейс →",
- "c7.h":"Конструктор заявки на праздник",
- "c7.p1":"Пошаговая форма записи на день рождения для игровой комнаты в Варшаве: вариант праздника, гости и дополнительные услуги вместо формы со свободным текстом.",
- "c7.p2":"Процесс разобран и базовая версия собрана за одну сессию обучения. Администратору остаётся подтвердить заказ по телефону.",
- "c7.tag":"Обучение на задачах",
- "c7.status":"Форма передана",
- "c7.link":"Читать кейс →",
+ "grid1.h":"Проекты в ИИ и автоматизации",
+ "card.recruitment.h":"Подбор персонала",
+ "card.recruitment.p":"Первые автоматизации в Claude Code на сессиях обучения.",
+ "card.recruitment.st":"В работе",
+ "card.esowa.p":"Телеграм-бот: ежедневная сводка выработки механиков из eSowa.",
+ "card.esowa.st":"Готов к установке",
+ "card.decor.p":"Генерация и проверка карточек товаров для Prom.ua и WooCommerce.",
+ "card.decor.st":"Этап 1 передан",
+ "card.lombard.p":"Обследование сети ломбардов, концепция и спецификация.",
+ "card.lombard.st":"Спецификация готова",
+ "card.booking.h":"Форма записи",
+ "card.booking.p":"Пошаговая заявка на детский праздник, собрана на сессии обучения.",
+ "card.booking.st":"Передано",
+ "card.solo.p":"Виртуальная команда агентов над Claude Code.",
+ "card.solo.st":"MVP, используется",
+ "card.ela.p":"Городской ассистент Эльблонга в Telegram.",
+ "card.ela.st":"Концепт",
+ "card.f_learn":"Обучение",
+ "card.f_impl":"Внедрение",
+ "card.f_spec":"Спецификация",
+ "card.f_own":"Свой продукт",
+ "card.f_concept":"Концепт",
+ "card.more":"Читать кейс →",
  "legacy.label":"До ИИ · 2009–2020","legacy.h":"ИТ-проекты в энергетике",
  "legacy.p":"Более 11 лет в ИТ-проектах оператора распределительных сетей, всё время на стороне заказчика: требования, закупки, договоры, работа с вендорами, ввод систем в эксплуатацию и их сопровождение.",
  "legacy.p1h":"АСКУЭ и интеграция с SAP IS-U",
- "legacy.p1":"Система учёта электроэнергии у бытовых потребителей и модуль, который передаёт её данные в SAP IS-U вместо ручной выгрузки. Роль: бизнес-аналитик со стороны заказчика. <a href=\"case-metering-sap.html\">Подробнее →</a>",
  "legacy.p2h":"КАСУТС на OMS/DMS (Schneider Electric / Telvent)",
- "legacy.p2":"Система управления распределительной сетью: закупка, договоры, ввод в эксплуатацию и техподдержка. Роль: менеджер проекта со стороны заказчика. <a href=\"case-oms-dms.html\">Подробнее →</a>",
  "legacy.p3h":"Единый центр управления сетями на СК-11 (Монитор Электрик)",
- "legacy.p3":"Перевод диспетчерского управления в один центр: документация, оборудование, стройка, приёмка работ подрядчиков. Роль: менеджер проекта со стороны заказчика. <a href=\"case-control-center.html\">Подробнее →</a>",
+ "legacy.d1":"Система учёта электроэнергии у бытовых потребителей и модуль, который передаёт её данные в SAP IS-U вместо ручной выгрузки.",
+ "legacy.r1":"Роль: бизнес-аналитик со стороны заказчика.",
+ "legacy.d2":"Система управления распределительной сетью: закупка, договоры, ввод в эксплуатацию и техподдержка.",
+ "legacy.r2":"Роль: менеджер проекта со стороны заказчика.",
+ "legacy.d3":"Перевод диспетчерского управления в один центр: документация, оборудование, стройка, приёмка работ подрядчиков.",
+ "legacy.r3":"Роль: менеджер проекта со стороны заказчика.",
+ "legacy.more":"Подробнее →",
  "closing.title":"Не уверены, что вам нужно?",
  "closing.p":"Опишите в паре предложений, что происходит в отделе. Ответ будет честным: стоит ли этим заниматься и с чего начать.",
  "closing.btn":"Написать →",
@@ -521,46 +442,46 @@ const T = {
  },
  pl: {
  "page.title":"Praktyczne przykłady rozwiązań AI",
- "page.sub":"Projekty i przykłady pracy: od analizy procesów i specyfikacji po działające rozwiązania. Każdy ma podany status, żeby było widać, co już działa, a co jest na etapie MVP, testów lub koncepcji.",
+ "page.sub":"Projekty i case studies automatyzacji, od prostych po enterprise.",
  "why.title":"Skąd to zainteresowanie",
  "why.p1":"Zawsze interesowało mnie szukanie sposobów, by procesy były prostsze i wygodniejsze. Jeszcze przed pojawieniem się nowoczesnych narzędzi AI zauważałem powtarzalne czynności, zbędne kroki i niewygodne procesy, które dało się zmienić. Od codziennych spraw po systemy pracy: jeśli czynność powtarza się regularnie, zwykle istnieje sposób, by zrobić ją prościej lub efektywniej.",
  "why.p2":"To samo dzieje się w biznesie. Pracownicy codziennie wykonują wiele powtarzalnych czynności: szukają informacji, przetwarzają maile, wypełniają dokumenty, przygotowują raporty, przenoszą dane między systemami. Interesuje mnie znajdowanie miejsc, gdzie proces można zrobić prostszym, szybszym i bardziej niezawodnym.",
  "why.p3":"Doświadczenie w enterprise IT nauczyło mnie podejścia systemowego: najpierw zrozumieć zadanie, potem opisać proces i dopiero wtedy wybrać technologię. Dziś sztuczna inteligencja stała się kolejnym etapem tego podejścia. Pozwala budować systemy, które przejmują rutynę i uwalniają czas na decyzje, w których naprawdę potrzebny jest człowiek.",
- "c1.p1":"WebUI w Node.js na bazie Claude Code z wirtualnym zespołem 11 agentów: CEO, backend, frontend, DevOps, integrator, analityk biznesowy, sprzedaż, QA, SMM, prawnik, HR. Każdy agent odpowiada za swoją rolę w rozwijaniu i prowadzeniu biznesu samodzielnego założyciela.",
- "c1.p2":"Cel: umożliwić jednej osobie prowadzenie projektu tak, jak robiłby to pełny zespół, bez zatrudniania nikogo.",
- "c1.status":"MVP, używane",
- "c2.p1":"Specyfikacja systemu ewidencji dla sieci trzech lombardów na Ukrainie: bot Telegram z podsumowaniem dla właściciela i aplikacja webowa dla pracowników na bazie PawnExpert.",
- "c2.p2":"Przed specyfikacją przeanalizowano eksporty PawnExpert i arkusze Excel. Przed kodem specyfikację sprawdził agent i znalazł około 15 problemów, cztery z nich blokujące.",
- "c2.status":"Specyfikacja gotowa, wdrożenie odłożone",
- "c2.link":"Czytaj case →",
- "c3.p1":"Bot telegramowy do śledzenia KPI pracowników: zbieranie wskaźników, automatyczne podsumowania, powiadomienia o statusie bez ręcznego zestawiania arkuszy.",
- "c3.status":"Gotowy do wdrożenia",
- "c3.link":"Czytaj case →",
- "c4.p1":"Koncepcja asystenta miejskiego na bazie Telegrama. Odpowiada na pytania mieszkańców i gości, porusza się w lokalnych informacjach bez udziału człowieka przy rutynowych zapytaniach.",
- "c4.status":"Koncepcja",
- "c5.p1":"Potok dla sklepu internetowego z dekoracjami na Ukrainie: cenniki dostawców w Excelu zamieniają się w karty produktów Prom.ua i WooCommerce z kodami SKU, cenami i opisami po rosyjsku i ukraińsku.",
- "c5.p2":"20 wersji z audytem tekstów według typów błędów. Wgranie na Prom.ua i końcowy szlif opisów należą do człowieka.",
- "c5.status":"Etap 1 przekazany",
- "c5.link":"Czytaj case →",
- "c6.h":"Rekrutacja: pierwsze automatyzacje w Claude Code",
- "c6.p1":"Klient z branży rekrutacyjnej zbudował w Claude Code pierwsze narzędzia do swoich zadań: podsumowania spotkań z transkrypcji, wyszukiwanie w zgromadzonych materiałach, kryteria dla ról i sprawdzanie CV według nich. Praca odbywała się na sesjach szkoleniowych: klient budował sam, konsultant prowadził.",
- "c6.tag":"Szkolenie na zadaniach klienta",
- "c6.status":"W toku",
- "c6.link":"Czytaj case →",
- "c7.h":"Konfigurator rezerwacji urodzin",
- "c7.p1":"Formularz rezerwacji urodzin krok po kroku dla sali zabaw w Warszawie: wariant przyjęcia, goście i usługi dodatkowe zamiast formularza z wolnym tekstem.",
- "c7.p2":"Proces przeanalizowano, a wersję bazową zbudowano w jedną sesję szkoleniową. Administrator tylko potwierdza zamówienie telefonicznie.",
- "c7.tag":"Szkolenie na zadaniach klienta",
- "c7.status":"Formularz przekazany",
- "c7.link":"Czytaj case →",
+ "grid1.h":"Projekty z AI i automatyzacji",
+ "card.recruitment.h":"Rekrutacja",
+ "card.recruitment.p":"Pierwsze automatyzacje w Claude Code na sesjach szkoleniowych.",
+ "card.recruitment.st":"W toku",
+ "card.esowa.p":"Bot w Telegramie: codzienne podsumowanie wydajności mechaników z eSowa.",
+ "card.esowa.st":"Gotowy do wdrożenia",
+ "card.decor.p":"Generowanie i sprawdzanie kart produktów dla Prom.ua i WooCommerce.",
+ "card.decor.st":"Etap 1 przekazany",
+ "card.lombard.p":"Analiza sieci lombardów, koncepcja i specyfikacja.",
+ "card.lombard.st":"Specyfikacja gotowa",
+ "card.booking.h":"Formularz rezerwacji",
+ "card.booking.p":"Rezerwacja urodzin krok po kroku, zbudowana na sesji szkoleniowej.",
+ "card.booking.st":"Przekazano",
+ "card.solo.p":"Wirtualny zespół agentów na bazie Claude Code.",
+ "card.solo.st":"MVP, używane",
+ "card.ela.p":"Asystent miejski Elbląga w Telegramie.",
+ "card.ela.st":"Koncepcja",
+ "card.f_learn":"Szkolenie",
+ "card.f_impl":"Wdrożenie",
+ "card.f_spec":"Specyfikacja",
+ "card.f_own":"Własny produkt",
+ "card.f_concept":"Koncepcja",
+ "card.more":"Czytaj case →",
  "legacy.label":"Przed AI · 2009–2020","legacy.h":"Projekty IT w energetyce",
  "legacy.p":"Ponad 11 lat w projektach IT operatora sieci dystrybucyjnej, zawsze po stronie zamawiającego: wymagania, zakupy, umowy, współpraca z dostawcami, uruchomienie systemów i ich utrzymanie.",
  "legacy.p1h":"System pomiaru energii i integracja z SAP IS-U",
- "legacy.p1":"Zdalny odczyt liczników u odbiorców domowych i moduł, który przekazuje dane do SAP IS-U zamiast ręcznego eksportu. Rola: analityk biznesowy po stronie zamawiającego. <a href=\"case-metering-sap.html\">Więcej →</a>",
  "legacy.p2h":"System OMS/DMS do zarządzania siecią (Schneider Electric / Telvent)",
- "legacy.p2":"System zarządzania siecią dystrybucyjną: zakupy, umowy, uruchomienie i wsparcie techniczne. Rola: project manager po stronie zamawiającego. <a href=\"case-oms-dms.html\">Więcej →</a>",
  "legacy.p3h":"Jednolite centrum zarządzania siecią na SK-11 (Monitor Electric)",
- "legacy.p3":"Przeniesienie dyspozytorskiego zarządzania siecią do jednego centrum: dokumentacja, sprzęt, budowa, odbiór prac wykonawców. Rola: project manager po stronie zamawiającego. <a href=\"case-control-center.html\">Więcej →</a>",
+ "legacy.d1":"Zdalny odczyt liczników u odbiorców domowych i moduł, który przekazuje dane do SAP IS-U zamiast ręcznego eksportu.",
+ "legacy.r1":"Rola: analityk biznesowy po stronie zamawiającego.",
+ "legacy.d2":"System zarządzania siecią dystrybucyjną: zakupy, umowy, uruchomienie i wsparcie techniczne.",
+ "legacy.r2":"Rola: project manager po stronie zamawiającego.",
+ "legacy.d3":"Przeniesienie dyspozytorskiego zarządzania siecią do jednego centrum: dokumentacja, sprzęt, budowa, odbiór prac wykonawców.",
+ "legacy.r3":"Rola: project manager po stronie zamawiającego.",
+ "legacy.more":"Więcej →",
  "closing.title":"Nie jesteś pewien, czego potrzebujesz?",
  "closing.p":"Opisz w kilku zdaniach, co dzieje się w Twoim dziale. Odpowiedź będzie szczera: czy warto się tym zająć i od czego zacząć.",
  "closing.btn":"Napisz →",
@@ -569,46 +490,46 @@ const T = {
  },
  en: {
  "page.title":"Practical examples of AI solutions",
- "page.sub":"Projects and work samples: from process analysis and specification to working solutions. Each one shows its status, so you can see what already runs and what is still an MVP, in testing or a concept.",
+ "page.sub":"Automation projects and case studies, from simple to enterprise.",
  "why.title":"Where this interest comes from",
  "why.p1":"I've always been interested in finding ways to make processes simpler and more convenient. Even before modern AI tools, I kept noticing repetitive actions, unnecessary steps, and awkward processes that could be changed. From everyday things to work systems: if an action repeats regularly, there's usually a way to make it simpler or more efficient.",
  "why.p2":"The same happens in business. Employees perform many repetitive operations every day: searching for information, processing emails, filling out documents, preparing reports, transferring data between systems. I'm interested in finding the places where a process can be made simpler, faster, and more reliable.",
  "why.p3":"My enterprise IT experience taught me to approach this systematically: first understand the task, then describe the process, and only then choose the technology. Today AI has become the next stage of this approach. It lets you build systems that take over routine work and free up time for decisions where a human is genuinely needed.",
- "c1.p1":"A Node.js WebUI on top of Claude Code with a virtual team of 11 agents: CEO, backend, frontend, DevOps, integrator, business analyst, sales, QA, SMM, legal, HR. Each agent owns its role in developing and running a solo founder's business.",
- "c1.p2":"The goal: let one person run a project the way a full team would, without hiring anyone.",
- "c1.status":"MVP, in use",
- "c2.p1":"A specification of an accounting system for a network of three pawnshops in Ukraine: a Telegram bot with a summary for the owner and a web app for staff on top of PawnExpert.",
- "c2.p2":"Before the specification, PawnExpert exports and Excel sheets were analysed. Before any code, an agent reviewed the specification and found about 15 problems, four of them blocking.",
- "c2.status":"Specification ready, rollout postponed",
- "c2.link":"Read the case →",
- "c3.p1":"A Telegram bot for tracking employee KPIs: collecting metrics, automatic summaries, status notifications without manually consolidating spreadsheets.",
- "c3.status":"Ready to install",
- "c3.link":"Read the case →",
- "c4.p1":"A concept for a Telegram-based city assistant. It answers questions from residents and visitors, navigates local information without a human handling routine queries.",
- "c4.status":"Concept",
- "c5.p1":"A pipeline for a decor e-commerce store in Ukraine: supplier price lists in Excel become Prom.ua and WooCommerce product cards with SKU codes, prices and descriptions in Russian and Ukrainian.",
- "c5.p2":"20 versions with an audit of texts by defect type. Upload to Prom.ua and final polishing of descriptions stay with a person.",
- "c5.status":"Stage 1 delivered",
- "c5.link":"Read the case →",
- "c6.h":"Recruitment: first automations in Claude Code",
- "c6.p1":"A client in recruitment built the first tools in Claude Code for their own tasks: meeting summaries from transcripts, search across collected materials, role criteria and checking CVs against them. The work was done in training sessions: the client built it, the consultant guided.",
- "c6.tag":"Training on your tasks",
- "c6.status":"In progress",
- "c6.link":"Read the case →",
- "c7.h":"Party booking form builder",
- "c7.p1":"A step-by-step birthday booking form for a play centre in Warsaw: party option, guests and extra services instead of a free-text form.",
- "c7.p2":"The process was reviewed and the base version built in one training session. The administrator only confirms the order by phone.",
- "c7.tag":"Training on your tasks",
- "c7.status":"Form delivered",
- "c7.link":"Read the case →",
+ "grid1.h":"AI and automation projects",
+ "card.recruitment.h":"Recruitment",
+ "card.recruitment.p":"First automations in Claude Code in training sessions.",
+ "card.recruitment.st":"In progress",
+ "card.esowa.p":"Telegram bot: a daily summary of mechanics' output from eSowa.",
+ "card.esowa.st":"Ready to install",
+ "card.decor.p":"Generating and checking product listings for Prom.ua and WooCommerce.",
+ "card.decor.st":"Stage 1 delivered",
+ "card.lombard.p":"Assessment of a pawnshop chain, concept and specification.",
+ "card.lombard.st":"Specification ready",
+ "card.booking.h":"Booking form",
+ "card.booking.p":"A step-by-step party booking form built in a training session.",
+ "card.booking.st":"Delivered",
+ "card.solo.p":"A virtual team of agents on top of Claude Code.",
+ "card.solo.st":"MVP, in use",
+ "card.ela.p":"A city assistant for Elbląg in Telegram.",
+ "card.ela.st":"Concept",
+ "card.f_learn":"Training",
+ "card.f_impl":"Implementation",
+ "card.f_spec":"Specification",
+ "card.f_own":"Own product",
+ "card.f_concept":"Concept",
+ "card.more":"Read the case →",
  "legacy.label":"Before AI · 2009–2020","legacy.h":"IT projects in the energy sector",
  "legacy.p":"Over 11 years in IT projects of a distribution grid operator, always on the client side: requirements, procurement, contracts, vendor management, commissioning and support of systems.",
  "legacy.p1h":"Metering system and SAP IS-U integration",
- "legacy.p1":"Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports. Role: business analyst, client side. <a href=\"case-metering-sap.html\">Read more →</a>",
  "legacy.p2h":"OMS/DMS distribution management system (Schneider Electric / Telvent)",
- "legacy.p2":"A system for managing the distribution grid: procurement, contracts, commissioning and technical support. Role: project manager, client side. <a href=\"case-oms-dms.html\">Read more →</a>",
  "legacy.p3h":"Unified network control center on SK-11 (Monitor Electric)",
- "legacy.p3":"Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors' work. Role: project manager, client side. <a href=\"case-control-center.html\">Read more →</a>",
+ "legacy.d1":"Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.",
+ "legacy.r1":"Role: business analyst, client side.",
+ "legacy.d2":"A system for managing the distribution grid: procurement, contracts, commissioning and technical support.",
+ "legacy.r2":"Role: project manager, client side.",
+ "legacy.d3":"Moving dispatch control into one center: documentation, equipment, construction, acceptance of contractors' work.",
+ "legacy.r3":"Role: project manager, client side.",
+ "legacy.more":"Read more →",
  "closing.title":"Not sure what you need?",
  "closing.p":"Describe what's happening in your department in a couple of sentences. You'll get an honest answer on whether it's worth doing and where to start.",
  "closing.btn":"Write →",
