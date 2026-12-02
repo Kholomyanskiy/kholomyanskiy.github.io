@@ -56,19 +56,19 @@
  </url>
  <url>
  <loc>https://kholomyanskiy.com/portfolio.html</loc>
- <lastmod>2026-11-26</lastmod>
+ <lastmod>2026-12-02</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/portfolio.html</loc>
- <lastmod>2026-11-26</lastmod>
+ <lastmod>2026-12-02</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/portfolio.html</loc>
- <lastmod>2026-11-26</lastmod>
+ <lastmod>2026-12-02</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
@@ -141,6 +141,24 @@
  <url>
  <loc>https://kholomyanskiy.com/ru/case-lombardpro.html</loc>
  <lastmod>2026-11-26</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/case-booking-form.html</loc>
+ <lastmod>2026-12-02</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/pl/case-booking-form.html</loc>
+ <lastmod>2026-12-02</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/ru/case-booking-form.html</loc>
+ <lastmod>2026-12-02</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.7</priority>
  </url>

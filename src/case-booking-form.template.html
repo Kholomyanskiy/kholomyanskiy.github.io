@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Party booking form builder — EVAI Consulting</title>
+<meta name="description" content="A children&#x27;s play centre in Warsaw: a step-by-step birthday booking form replacing a free-text form. Process review and a base version in one session.">
+<link rel="canonical" href="https://kholomyanskiy.com/case-booking-form.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Party booking form builder — EVAI Consulting">
+<meta property="og:description" content="A children&#x27;s play centre in Warsaw: a step-by-step birthday booking form replacing a free-text form. Process review and a base version in one session.">
+<meta property="og:url" content="https://kholomyanskiy.com/case-booking-form.html">
+<!-- @include head-common -->
+<meta name="twitter:title" content="Party booking form builder — EVAI Consulting">
+<meta name="twitter:description" content="A children&#x27;s play centre in Warsaw: a step-by-step birthday booking form replacing a free-text form. Process review and a base version in one session.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="img/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* @include common.css */
+.topnav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1.5px solid var(--ink);padding:0}
+.topnav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.topnav-links a{color:var(--ink-soft);text-decoration:none;letter-spacing:.03em}
+.topnav-links a:hover{color:var(--blue)}
+@media(max-width:680px){.topnav-links{gap:14px;font-size:12px}}
+/* лист страниц услуг */
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--paper);
+  background-image:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size:32px 32px;
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+}
+.sheet{
+  max-width:880px;
+  margin:16px auto 40px;
+  background:var(--panel);
+  border:1.5px solid var(--ink);
+  box-shadow:8px 8px 0 rgba(27,32,39,.08);
+}
+.tb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft)}
+.tb-main{padding:44px 28px 36px;position:relative}
+.tb-main h1{font-family:'Spectral',serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.15;max-width:640px}
+.tb-main h1 em{font-style:normal;color:var(--blue)}
+.tb-main .sub{margin-top:16px;color:var(--ink-soft);font-size:17px}
+section{padding:40px 28px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+.secnum{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:13px;letter-spacing:.1em;display:block;margin-bottom:8px}
+h2{font-family:'Spectral',serif;font-weight:600;font-size:26px;margin-bottom:18px}
+.cta{background:var(--ink);color:#EDEFF2;padding:44px 28px}
+.cta h2{color:#fff}
+footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:14px;background:var(--panel);border:1.5px solid var(--ink)}
+@media(max-width:680px){
+  .sheet{margin:8px 12px 32px}
+}
+/* ---------- sections ---------- */
+.steps{counter-reset:st;max-width:620px;margin-top:8px}
+.steps li{list-style:none;counter-increment:st;padding:12px 0 12px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:0;top:12px;
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--blue);
+}
+figure{margin:26px 0;max-width:660px}
+figure img{width:100%;height:auto}
+.cta a.btn{
+  display:inline-block;margin-top:10px;
+  font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;
+  color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;
+  padding:13px 26px;text-decoration:none;
+}
+.cta a.btn:hover{background:transparent;color:#EDEFF2}
+.cta a.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em;font-weight:500}
+.footer-links a:hover{color:var(--blue)}
+footer a{color:var(--ink);text-decoration:none;font-weight:500}
+footer a:hover{color:var(--blue);text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "$t:h1_title",
+  "description": "$t:meta_desc",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "inLanguage": "en",
+  "url": "https://kholomyanskiy.com/case-booking-form.html",
+  "author": {"@id": "https://kholomyanskiy.com/#person"},
+  "publisher": {"@id": "https://kholomyanskiy.com/#organization"},
+  "image": "https://kholomyanskiy.com/og-image.png"
+}
+</script>
+</head>
+<body>
+
+<!-- @include topnav current=portfolio -->
+
+<div class="sheet">
+
+  <header class="titleblock">
+    <div class="tb-top">
+      <span class="brand">EVAI CONSULTING</span>
+      <span>EVAI-CASE-2026-05 · v1.0</span>
+    </div>
+    <div class="tb-main">
+      <h1 data-i18n-html="h1_title">Party booking form builder</h1>
+      <p class="sub" data-i18n="tb_sub">A developmental play centre in Warsaw, 2026. Form delivered, awaiting publication on the site.</p>
+    </div>
+  </header>
+
+  <section>
+    <span class="secnum">1.0</span>
+    <h2 data-i18n="s1_h2">The task</h2>
+    <p data-i18n="s1_p">The play centre takes bookings for children&#x27;s birthday parties: room booking, number of children and adults, extra services. Requests came through different channels with no shared form. The form on the website had name, phone, e-mail and a text field. Customers described the party in their own words without knowing what could be ordered, and the administrator found out the rest by phone. The owner wanted simpler booking and requests that show at once what the customer wants.</p>
+  </section>
+
+  <section>
+    <span class="secnum">2.0</span>
+    <h2 data-i18n="s2_h2">Review and form</h2>
+    <p data-i18n-html="s2_p1">A <a href="training.html">training session</a> reviewed the current process: where requests come from, what the administrator clarifies by hand, what an order consists of. The solution followed from that review: one step-by-step form on the website that walks the customer through the services. Contact details come first, then the steps cover the party option and the number of children and adults, and extra services (cake, a host and more) are ticked from a list. At the end the customer sees an order summary, and the same summary arrives in their inbox.</p>
+    <!-- @lang en -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Diagram: a step-by-step party booking form: contact details, party option, children and adults, extra services, summary. The summary goes to the customer by e-mail and to the administrator; contact details reach the administrator from step one; then a confirmation call and an invoice" font-family="Inter, sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">booking form</text>
+<line x1="20" y1="48" x2="236" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<line x1="34" y1="83" x2="34" y2="311" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="34" cy="72" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="76" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">1</text><text x="54" y="77" fill="#1B2027">contact details</text>
+<text x="54" y="94" fill="#4A5361" font-size="11">terms accepted</text>
+<circle cx="34" cy="128" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="132" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">2</text><text x="54" y="133" fill="#1B2027">party option</text>
+<circle cx="34" cy="172" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="176" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">3</text><text x="54" y="177" fill="#1B2027">children and adults</text>
+<circle cx="34" cy="216" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="220" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">4</text><text x="54" y="221" fill="#1B2027">extra services</text>
+<rect x="56" y="232" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 238.5L61.5 241.5L66 235" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="242.5" fill="#4A5361" font-size="12">cake</text>
+<rect x="56" y="252" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 258.5L61.5 261.5L66 255" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="262.5" fill="#4A5361" font-size="12">host</text>
+<rect x="56" y="272" width="12" height="12" rx="3" fill="#FAFBF7" fill-opacity="1" stroke="#4A5361" stroke-width="1.2"/>
+<text x="76" y="282.5" fill="#4A5361" font-size="12">more</text>
+<rect x="16" y="302" width="224" height="40" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<circle cx="34" cy="322" r="11" fill="#FAFBF7" stroke="#1E4266" stroke-width="1.4"/><text x="34" y="326" text-anchor="middle" fill="#1E4266" font-size="11" font-weight="600">5</text><text x="54" y="327" fill="#1E4266" font-weight="600">order summary</text>
+<rect x="300" y="20" width="252" height="96" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="46" text-anchor="middle" fill="#1B2027" font-weight="600">to the administrator</text>
+<text x="426" y="68" text-anchor="middle" fill="#4A5361" font-size="12">request with every item</text>
+<text x="426" y="98" text-anchor="middle" fill="#2B5B8A" font-size="12">contact arrives from step one</text>
+<line x1="426" y1="116" x2="426" y2="140" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="142" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="162" text-anchor="middle" fill="#2B5B8A" font-size="12">confirmation call</text>
+<line x1="426" y1="172" x2="426" y2="194" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="196" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="216" text-anchor="middle" fill="#2B5B8A" font-size="12">invoice for payment</text>
+<rect x="300" y="286" width="252" height="72" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="314" text-anchor="middle" fill="#1B2027" font-weight="600">to the customer's inbox</text>
+<text x="426" y="336" text-anchor="middle" fill="#4A5361" font-size="12">the same summary</text>
+<line x1="250" y1="76" x2="296" y2="90" stroke="#2B5B8A" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#bf-b)"/>
+<line x1="240" y1="314" x2="297" y2="68" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YjUyODI4Mi03NDExLTRmYjUtYjM1Yi1lNTdmMjQ2OGU0NDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBk310/0ZmF8Ewjfdnjof3gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5YzMzNTRkYS1kNDY3LTRiNTAtOTdjYy04MzJlMmI2Mjg1OGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoGnwpPa5UZkQPBM1Jp+Ka3QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg79tmWoMjy3cXBPXlY4iUHCp6ueNfYiGFUijcZs8jCOKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCmaOVEtyv4YclbRhcWdRk8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAWR2MccQeInVZD+uGnJoKZJn7eYJ6LgyWGW/vsSCBPrZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRT7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhiNTI4MjgyLTc0MTEtNGZiNS1iMzViLWU1N2YyNDY4ZTQ0MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjAxY2ZkYmVhLWNjNjQtNDNlNC04ZGFmLTRiMjFjOGI2NDMyMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDv22ZagyPLdxcE9eVjiJQcKnq5419iIYVSKNxmzyMI4qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggx8blJm8xmss7BHjspiqsHG7fdmNeBnzmtDAfsCralqSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmcCCfoyn2uhjVghSh1AyR+C/5vQ2gHSvpEx2iPUW/8p0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCMUn0lKXXdgc0iPh70dymHV139YXV5xcGoMixlw7KEQu5zMt4ZiKrONUvK2JOtKr0ZdojN7/2hoNrtMhGuM660=</c2pa:manifest></metadata></svg>
+    <!-- @endlang -->
+    <!-- @lang pl -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Schemat: formularz rezerwacji urodzin krok po kroku: dane kontaktowe, wariant przyjęcia, dzieci i dorośli, usługi dodatkowe, podsumowanie. Podsumowanie trafia do klienta na e-mail i do administratora; kontakt dociera do administratora od pierwszego kroku; potem telefon z potwierdzeniem i faktura" font-family="Inter, sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">formularz rezerwacji</text>
+<line x1="20" y1="48" x2="236" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<line x1="34" y1="83" x2="34" y2="311" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="34" cy="72" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="76" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">1</text><text x="54" y="77" fill="#1B2027">dane kontaktowe</text>
+<text x="54" y="94" fill="#4A5361" font-size="11">akceptacja regulaminu</text>
+<circle cx="34" cy="128" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="132" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">2</text><text x="54" y="133" fill="#1B2027">wariant przyjęcia</text>
+<circle cx="34" cy="172" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="176" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">3</text><text x="54" y="177" fill="#1B2027">dzieci i dorośli</text>
+<circle cx="34" cy="216" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="220" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">4</text><text x="54" y="221" fill="#1B2027">usługi dodatkowe</text>
+<rect x="56" y="232" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 238.5L61.5 241.5L66 235" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="242.5" fill="#4A5361" font-size="12">tort</text>
+<rect x="56" y="252" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 258.5L61.5 261.5L66 255" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="262.5" fill="#4A5361" font-size="12">opieka animatora</text>
+<rect x="56" y="272" width="12" height="12" rx="3" fill="#FAFBF7" fill-opacity="1" stroke="#4A5361" stroke-width="1.2"/>
+<text x="76" y="282.5" fill="#4A5361" font-size="12">inne</text>
+<rect x="16" y="302" width="224" height="40" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<circle cx="34" cy="322" r="11" fill="#FAFBF7" stroke="#1E4266" stroke-width="1.4"/><text x="34" y="326" text-anchor="middle" fill="#1E4266" font-size="11" font-weight="600">5</text><text x="54" y="327" fill="#1E4266" font-weight="600">podsumowanie</text>
+<rect x="300" y="20" width="252" height="96" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="46" text-anchor="middle" fill="#1B2027" font-weight="600">do administratora</text>
+<text x="426" y="68" text-anchor="middle" fill="#4A5361" font-size="12">zgłoszenie ze wszystkimi pozycjami</text>
+<text x="426" y="98" text-anchor="middle" fill="#2B5B8A" font-size="12">kontakt już od pierwszego kroku</text>
+<line x1="426" y1="116" x2="426" y2="140" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="142" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="162" text-anchor="middle" fill="#2B5B8A" font-size="12">telefon z potwierdzeniem</text>
+<line x1="426" y1="172" x2="426" y2="194" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="196" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="216" text-anchor="middle" fill="#2B5B8A" font-size="12">faktura do opłacenia</text>
+<rect x="300" y="286" width="252" height="72" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="314" text-anchor="middle" fill="#1B2027" font-weight="600">do klienta na e-mail</text>
+<text x="426" y="336" text-anchor="middle" fill="#4A5361" font-size="12">to samo podsumowanie</text>
+<line x1="250" y1="76" x2="296" y2="90" stroke="#2B5B8A" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#bf-b)"/>
+<line x1="240" y1="314" x2="297" y2="68" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MTRjNWY2OC05NWIzLTQzZGMtYmY0MC03ZTAxNzFkZGJlMDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOmHkt39JPg3tp5GZR4Bs4YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxYWVmYjIwZS04NzM3LTQ1OGYtOGVkNy1hOGQ3OGJjYWZhNWFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIX759LIJodNTIZFUl1GQhAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggYXtuObSq5JAJiB4ALMCox2gNEpw9NtLkQ0bY11h3eFukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMG5vbtFg7Hn38wsPeMAKEgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJN3VEuzh0DJ4uBD97QoeL4PK31mcz9d7RlexdfkUuteZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRVBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYxNGM1ZjY4LTk1YjMtNDNkYy1iZjQwLTdlMDE3MWRkYmUwMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNjYzE2NjA0LWRlNDQtNDJhNS04NjkyLTgxODg0OTI3ZjM0ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBhe245tKrkkAmIHgAswKjHaA0SnD020uRDRtjXWHd4W6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg4TdtCB0P7xNVW8zNSPN4zo3+NdYU04naQ6KNTbUVBqSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggx+4byVAXUa3LaZ/ZuyhOTwQCEXXuJ9lWGpBddsqGdkt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOU2yilJtWo98ERSmMQMDIn9CHdZmkkeOW3wjebtLU84m7uJ81gVscd5pyXbPi64npPuEBggb2wGTnR7djpXf4M=</c2pa:manifest></metadata></svg>
+    <!-- @endlang -->
+    <!-- @lang ru -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Схема: форма записи на праздник по шагам: контакты, вариант праздника, дети и взрослые, дополнительные услуги, сводка. Сводка уходит клиенту на почту и администратору; контакты приходят администратору с первого шага; дальше созвон для подтверждения и счёт на оплату" font-family="Inter, sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">форма записи</text>
+<line x1="20" y1="48" x2="236" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<line x1="34" y1="83" x2="34" y2="311" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="34" cy="72" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="76" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">1</text><text x="54" y="77" fill="#1B2027">контакты</text>
+<text x="54" y="94" fill="#4A5361" font-size="11">согласие с правилами</text>
+<circle cx="34" cy="128" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="132" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">2</text><text x="54" y="133" fill="#1B2027">вариант праздника</text>
+<circle cx="34" cy="172" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="176" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">3</text><text x="54" y="177" fill="#1B2027">дети и взрослые</text>
+<circle cx="34" cy="216" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="220" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">4</text><text x="54" y="221" fill="#1B2027">дополнительные услуги</text>
+<rect x="56" y="232" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 238.5L61.5 241.5L66 235" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="242.5" fill="#4A5361" font-size="12">торт</text>
+<rect x="56" y="252" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 258.5L61.5 261.5L66 255" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="262.5" fill="#4A5361" font-size="12">сопровождение</text>
+<rect x="56" y="272" width="12" height="12" rx="3" fill="#FAFBF7" fill-opacity="1" stroke="#4A5361" stroke-width="1.2"/>
+<text x="76" y="282.5" fill="#4A5361" font-size="12">другое</text>
+<rect x="16" y="302" width="224" height="40" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<circle cx="34" cy="322" r="11" fill="#FAFBF7" stroke="#1E4266" stroke-width="1.4"/><text x="34" y="326" text-anchor="middle" fill="#1E4266" font-size="11" font-weight="600">5</text><text x="54" y="327" fill="#1E4266" font-weight="600">сводка заказа</text>
+<rect x="300" y="20" width="252" height="96" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="46" text-anchor="middle" fill="#1B2027" font-weight="600">администратору</text>
+<text x="426" y="68" text-anchor="middle" fill="#4A5361" font-size="12">заявка со всеми пунктами</text>
+<text x="426" y="98" text-anchor="middle" fill="#2B5B8A" font-size="12">контакты с первого шага</text>
+<line x1="426" y1="116" x2="426" y2="140" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="142" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="162" text-anchor="middle" fill="#2B5B8A" font-size="12">созвон: подтверждение</text>
+<line x1="426" y1="172" x2="426" y2="194" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="196" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="216" text-anchor="middle" fill="#2B5B8A" font-size="12">счёт на оплату</text>
+<rect x="300" y="286" width="252" height="72" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="314" text-anchor="middle" fill="#1B2027" font-weight="600">клиенту на почту</text>
+<text x="426" y="336" text-anchor="middle" fill="#4A5361" font-size="12">та же сводка</text>
+<line x1="250" y1="76" x2="296" y2="90" stroke="#2B5B8A" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#bf-b)"/>
+<line x1="240" y1="314" x2="297" y2="68" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYjU4MGY2ZS0yNTJhLTRlNWEtOGU4Ni0wMWUwN2Y2Mjc2OWUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaD8pZpbeyEgMqLKbChTZgDoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1YWZhN2RhNy02OTY5LTRhN2YtOWU1My02YzRiNzBmM2MyY2ZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo75aI/v7tmgaWsGMJ8m/F6gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggQ46jPNI5ORw2llHcJf9LMfoX3+tEGERZ06sGwNN1U4mkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCdJxehvkeTBo902CKdDI1AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKdL4Vpgd3g2kFmECbNpsE3D8QcU78+Ps1HagvUTfmfsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRamZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFiNTgwZjZlLTI1MmEtNGU1YS04ZTg2LTAxZTA3ZjYyNzY5ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg2MWExMWRlLWNiMGMtNDAyYy05NDc4LWVhMzVmNWRhMGFiNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBDjqM80jk5HDaWUdwl/0sx+hff60QYRFnTqwbA03VTiaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbmHW77Hj6MEFaq8MNDG2LHHphAI3Qn/dO//1cQp9QmWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggo5Adcm36fKKKGpTgj4ETwdKnyVyyl3mz5qzTDUJQlkt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBMROvWLZVo/saGXpbdcnGtLvf3RirqZ8G/vph1/wz/TrjUHUvShp4Yf1g7+XQzMm0hb3+FTQ09EPPqso8wob/A=</c2pa:manifest></metadata></svg>
+    <!-- @endlang -->
+    <p data-i18n="s2_p2">The administrator receives the request with every selected item. Then comes a confirmation call, changes to the order if needed, and an invoice for payment.</p>
+    <p data-i18n="s2_p3">The base version of the form was built in HTML in one session together with the owner. The task was small and self-contained, and the requirements were clear after the review, so one or two prompts to the AI were enough. After the session the form is polished for look and usability and handed to the client&#x27;s contractor, who embeds it into the WordPress site.</p>
+  </section>
+
+  <section>
+    <span class="secnum">3.0</span>
+    <h2 data-i18n="s3_h2">Result</h2>
+    <p data-i18n="s3_p">The form covers the whole service: party options, number of guests and extra services. Choosing and clarifying the order, which used to happen by phone, is now done by the customer in the form. The administrator only needs to call and confirm the order. Contact details come first, and the form states the data processing terms right there, so a request is not lost even if the customer stops halfway. A party enquiry in any channel can be answered with one link to the form.</p>
+  </section>
+
+  <section>
+    <span class="secnum">4.0</span>
+    <h2 data-i18n="s4_h2">What carries over today</h2>
+    <p data-i18n="s4_p">The main work in a task like this is deciding what to ask the customer and in what order, so that the request matches how an order is put together. The process review settles that, and the form itself is quick to build afterwards. The same approach fits any service assembled from options: a party at the customer&#x27;s venue, a workshop, a room rental.</p>
+  </section>
+
+  <div class="cta">
+    <h2 data-i18n="cta_h2">Discuss a similar task:</h2>
+    <a class="btn" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="cta_btn">free 30-minute call →</a>
+  </div>
+
+</div>
+
+<!-- @include footer -->
+<script>
+var T = {
+  ru: {
+    page_title: "Конструктор заявки на детский праздник — EVAI Consulting",
+    meta_desc: "Игровая комната в Варшаве: пошаговая форма записи на день рождения вместо формы со свободным текстом. Разбор процесса и базовая версия за одну сессию.",
+    h1_title: "Конструктор заявки на детский праздник",
+    tb_sub: "Развивающая игровая комната в Варшаве, 2026. Форма передана, ждёт размещения на сайте.",
+    s1_h2: "Задача",
+    s1_p: "Игровая комната принимает заказы на детские дни рождения: бронь зала, число детей и взрослых, дополнительные услуги. Заявки приходили по разным каналам и без общей формы. Форма на сайте состояла из имени, телефона, e-mail и поля для текста. Клиент описывал праздник своими словами, не зная, что можно заказать, и остальное администратор выяснял по телефону. Владелица хотела упростить запись и получать заявку, по которой сразу видно, чего хочет клиент.",
+    s2_h2: "Разбор и форма",
+    s2_p1: "На <a href=\"training.html\">сессии обучения</a> разобран текущий процесс: откуда приходят заявки, что администратор уточняет вручную, из чего складывается заказ. Решение выбрано по итогам разбора: одна пошаговая форма на сайте, которая ведёт клиента по услугам. Сначала указываются контакты, затем по шагам выбирается вариант праздника и число детей и взрослых, а дополнительные услуги (торт, сопровождение и другое) отмечаются галочками. В конце клиент видит сводку заказа, и она же приходит ему на почту.",
+    s2_p2: "Администратор получает заявку со всеми выбранными пунктами. Дальше созвон для подтверждения, правка заказа, если что-то поменялось, и счёт на оплату.",
+    s2_p3: "Базовая версия формы собрана в HTML за одну сессию вместе с владелицей. Задача небольшая и самостоятельная, требования были понятны после разбора, поэтому хватило одного-двух запросов к ИИ. После сессии форма доводится по оформлению и удобству и передаётся подрядчику клиента, который встраивает её в сайт на WordPress.",
+    s3_h2: "Результат",
+    s3_p: "Собрана форма, которая охватывает всю услугу: варианты праздника, число гостей и дополнительные услуги. Подбор и уточнение заказа, которые раньше шли по телефону, теперь делает сам клиент в форме. Администратору остаётся созвониться и подтвердить заказ. Контакты указываются на первом шаге, и форма сразу сообщает об условиях обработки данных, поэтому заявка не теряется, даже если клиент не дошёл до конца. На вопрос о празднике в любом канале можно отвечать одной ссылкой на форму.",
+    s4_h2: "Что из этого применяется сейчас",
+    s4_p: "Главная работа в такой задаче: решить, о чём спрашивать клиента и в каком порядке, чтобы заявка совпала с тем, как складывается заказ. Это решается разбором процесса, после него форма собирается быстро. Тот же подход годится для любой услуги, которая собирается из пунктов: выездной праздник, мастер-класс, аренда зала.",
+    cta_h2: "Обсудить похожую задачу:",
+    cta_btn: "бесплатные 30 минут →"
+  },
+  pl: {
+    page_title: "Konfigurator rezerwacji urodzin — EVAI Consulting",
+    meta_desc: "Sala zabaw w Warszawie: formularz rezerwacji urodzin krok po kroku zamiast formularza z wolnym tekstem. Analiza procesu i wersja bazowa w jedną sesję.",
+    h1_title: "Konfigurator rezerwacji urodzin",
+    tb_sub: "Rozwojowa sala zabaw w Warszawie, 2026. Formularz przekazany, czeka na publikację na stronie.",
+    s1_h2: "Zadanie",
+    s1_p: "Sala zabaw przyjmuje zamówienia na urodziny dla dzieci: rezerwacja sali, liczba dzieci i dorosłych, usługi dodatkowe. Zapytania przychodziły różnymi kanałami, bez wspólnego formularza. Formularz na stronie miał imię, telefon, e-mail i pole tekstowe. Klient opisywał przyjęcie własnymi słowami, nie wiedząc, co można zamówić, a resztę administrator ustalał telefonicznie. Właścicielka chciała uprościć rezerwację i dostawać zgłoszenia, z których od razu widać, czego chce klient.",
+    s2_h2: "Analiza i formularz",
+    s2_p1: "Na <a href=\"training.html\">sesji szkoleniowej</a> przeanalizowano obecny proces: skąd przychodzą zgłoszenia, co administrator dopytuje ręcznie, z czego składa się zamówienie. Rozwiązanie wynikło z tej analizy: jeden formularz krok po kroku na stronie, który prowadzi klienta przez usługi. Najpierw podaje się dane kontaktowe, potem krok po kroku wybiera się wariant przyjęcia i liczbę dzieci i dorosłych, a usługi dodatkowe (tort, opieka animatora i inne) zaznacza się na liście. Na końcu klient widzi podsumowanie zamówienia i to samo podsumowanie dostaje na e-mail.",
+    s2_p2: "Administrator otrzymuje zgłoszenie ze wszystkimi wybranymi pozycjami. Potem telefon z potwierdzeniem, korekta zamówienia, jeśli coś się zmieniło, i faktura do opłacenia.",
+    s2_p3: "Wersja bazowa formularza powstała w HTML w jedną sesję razem z właścicielką. Zadanie było małe i samodzielne, wymagania były jasne po analizie, więc wystarczyły jedno lub dwa polecenia dla AI. Po sesji formularz jest dopracowywany pod kątem wyglądu i wygody, a potem trafia do wykonawcy klienta, który osadza go na stronie w WordPressie.",
+    s3_h2: "Wynik",
+    s3_p: "Formularz obejmuje całą usługę: warianty przyjęcia, liczbę gości i usługi dodatkowe. Dobór i doprecyzowanie zamówienia, które wcześniej odbywały się telefonicznie, klient robi teraz sam w formularzu. Administratorowi zostaje telefon z potwierdzeniem zamówienia. Dane kontaktowe podaje się na pierwszym kroku, a formularz od razu informuje o zasadach przetwarzania danych, więc zgłoszenie nie przepada, nawet jeśli klient nie dojdzie do końca. Na pytanie o urodziny w dowolnym kanale można odpowiedzieć jednym linkiem do formularza.",
+    s4_h2: "Co z tego przydaje się dziś",
+    s4_p: "Główna praca w takim zadaniu to ustalenie, o co pytać klienta i w jakiej kolejności, żeby zgłoszenie odpowiadało temu, jak powstaje zamówienie. Rozstrzyga to analiza procesu, a sam formularz buduje się potem szybko. To samo podejście pasuje do każdej usługi składanej z opcji: urodzin w miejscu klienta, warsztatów, wynajmu sali.",
+    cta_h2: "Porozmawiaj o podobnym zadaniu:",
+    cta_btn: "bezpłatna rozmowa 30 minut →"
+  },
+  en: {
+    page_title: "Party booking form builder — EVAI Consulting",
+    meta_desc: "A children's play centre in Warsaw: a step-by-step birthday booking form replacing a free-text form. Process review and a base version in one session.",
+    h1_title: "Party booking form builder",
+    tb_sub: "A developmental play centre in Warsaw, 2026. Form delivered, awaiting publication on the site.",
+    s1_h2: "The task",
+    s1_p: "The play centre takes bookings for children's birthday parties: room booking, number of children and adults, extra services. Requests came through different channels with no shared form. The form on the website had name, phone, e-mail and a text field. Customers described the party in their own words without knowing what could be ordered, and the administrator found out the rest by phone. The owner wanted simpler booking and requests that show at once what the customer wants.",
+    s2_h2: "Review and form",
+    s2_p1: "A <a href=\"training.html\">training session</a> reviewed the current process: where requests come from, what the administrator clarifies by hand, what an order consists of. The solution followed from that review: one step-by-step form on the website that walks the customer through the services. Contact details come first, then the steps cover the party option and the number of children and adults, and extra services (cake, a host and more) are ticked from a list. At the end the customer sees an order summary, and the same summary arrives in their inbox.",
+    s2_p2: "The administrator receives the request with every selected item. Then comes a confirmation call, changes to the order if needed, and an invoice for payment.",
+    s2_p3: "The base version of the form was built in HTML in one session together with the owner. The task was small and self-contained, and the requirements were clear after the review, so one or two prompts to the AI were enough. After the session the form is polished for look and usability and handed to the client's contractor, who embeds it into the WordPress site.",
+    s3_h2: "Result",
+    s3_p: "The form covers the whole service: party options, number of guests and extra services. Choosing and clarifying the order, which used to happen by phone, is now done by the customer in the form. The administrator only needs to call and confirm the order. Contact details come first, and the form states the data processing terms right there, so a request is not lost even if the customer stops halfway. A party enquiry in any channel can be answered with one link to the form.",
+    s4_h2: "What carries over today",
+    s4_p: "The main work in a task like this is deciding what to ask the customer and in what order, so that the request matches how an order is put together. The process review settles that, and the form itself is quick to build afterwards. The same approach fits any service assembled from options: a party at the customer's venue, a workshop, a room rental.",
+    cta_h2: "Discuss a similar task:",
+    cta_btn: "free 30-minute call →"
+  }
+};
+
+function setLang(lang) {
+  if (!T[lang]) return;
+  document.querySelectorAll('[data-i18n]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n');
+    if (T[lang][k] !== undefined) el.textContent = T[lang][k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n-html');
+    if (T[lang][k] !== undefined) el.innerHTML = T[lang][k];
+  });
+  document.documentElement.lang = lang;
+  if (T[lang].page_title) document.title = T[lang].page_title;
+  var md = document.querySelector('meta[name="description"]');
+  if (md && T[lang].meta_desc) md.content = T[lang].meta_desc;
+  localStorage.setItem('site-lang', lang);
+}
+
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  var ul = p.get('lang');
+  if (ul && T[ul]) { setLang(ul); return; }
+  var saved = localStorage.getItem('site-lang');
+  if (saved && T[saved]) setLang(saved);
+})();
+</script>
+
+</body>
+</html>
