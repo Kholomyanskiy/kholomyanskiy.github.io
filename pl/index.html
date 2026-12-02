@@ -335,8 +335,8 @@ a.grid-item:hover h3{color:var(--blue)}
 .grid a.grid-item:hover .more{transform:translateX(4px)}
 @media(max-width:680px){.grid-services{grid-template-columns:1fr}.grid-services .grid-item{grid-column:auto}}
 .section-more{margin-top:22px}
-.section-more a{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:var(--ink);background:transparent;border:1.5px solid var(--ink);padding:11px 22px;text-decoration:none}
-.section-more a:hover{background:var(--ink);color:#EDEFF2}
+.section-more a,.pf-nav button{border-radius:8px;display:inline-block;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:var(--ink);background:transparent;border:1.5px solid var(--ink);padding:11px 22px;text-decoration:none}
+.section-more a:hover,.pf-nav button:not(:disabled):hover{background:var(--ink);color:#EDEFF2}
 a{color:var(--blue)}
 .footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em}
 .footer-links a:hover{color:var(--blue)}
@@ -370,7 +370,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 .contact-form textarea{resize:vertical;min-height:90px}
 .contact-form button{align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;padding:12px 26px;cursor:pointer}
 .contact-form button:hover{background:transparent;color:#EDEFF2}
-.contact-form button:disabled{opacity:.6;cursor:default}
+.contact-form button:disabled,.pf-nav button:disabled{opacity:.6;cursor:default}
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-status{font-family:'JetBrains Mono',monospace;font-size:13px;margin:0;min-height:16px}
 .form-status.success{color:#7FD99A}
@@ -392,8 +392,11 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 .case-status.st-spec{background:#E7EEF6;color:var(--blue-deep);border-color:#9DB6D2}
 .case-status.st-wip{background:#FBF3DF;color:#7A5A12;border-color:#E2C97F}
 .case-status.st-con{background:#EEEFEA;color:var(--ink-soft);border-color:var(--line)}
-.pf{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:20px}
-.pf-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
+.pf{display:flex;gap:14px;margin-top:6px;padding:4px 0 24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.pf-nav{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}
+.pf-nav button{cursor:pointer;line-height:inherit}
+.pf-nav button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.pf-card{flex:0 0 calc((100% - 28px)/3);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s,box-shadow .15s}
 .pf-card:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 6px 18px rgba(27,32,39,.08)}
 .pf-card.learn{border-top-color:#3E7A55}.pf-card.spec{border-top-color:var(--stamp)}.pf-card.own{border-top-color:var(--ink-soft)}
 .pf-shot{position:relative;aspect-ratio:16/9;background:var(--paper);border-bottom:1px solid var(--line-soft);overflow:hidden}
@@ -406,6 +409,8 @@ footer a:hover{color:var(--blue);text-decoration:underline}
 .pf-foot .case-tag,.pf-foot .case-status{margin:0;font-size:10.5px;padding:3px 8px}
 .pf-foot .case-status{font-weight:600;border-width:1px;border-style:solid}
 .pf-more{margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--blue)}
+@media(max-width:860px){.pf-card{flex-basis:calc((100% - 14px)/2)}}
+@media(max-width:680px){.pf-card{flex-basis:85%}.pf-nav{display:none}.pf{margin-top:16px}}
 .closing-cta .alt a{color:#EDEFF2}
 @media(max-width:680px){
  .topnav-links{gap:14px;font-size:12px}
@@ -529,6 +534,10 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <section id="portfolio">
  <span class="secnum">3.0 // <span data-i18n="portfolio.secnum">PORTFOLIO</span></span>
  <h2 data-i18n="portfolio.title">Projekty, specyfikacje i rozwiązania praktyczne</h2>
+ <div class="pf-nav">
+ <button type="button" aria-label="Poprzednie projekty" disabled>←</button>
+ <button type="button" aria-label="Następne projekty" disabled>→</button>
+ </div>
  <div class="pf">
  <a class="pf-card learn" href="/pl/case-recruitment.html">
  <div class="pf-shot">
@@ -588,6 +597,50 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <span class="pf-badge" data-i18n="pf.f_spec">Specyfikacja</span>
  </div>
  <div class="pf-body"><h3>LombardPRO</h3><p data-i18n="portfolio.p2.p">Analiza sieci lombardów, koncepcja i specyfikacja.</p><div class="pf-foot"><span class="case-tag">PawnExpert</span><span class="case-tag">Telegram Bot</span><span class="case-status st-spec" data-i18n="pf.st2">Specyfikacja gotowa</span></div><span class="pf-more" data-i18n="pf.more_case">Czytaj case →</span></div>
+ </a>
+ <a class="pf-card learn" href="/pl/case-booking-form.html">
+ <div class="pf-shot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" height="100%" role="img" aria-label="Schemat: formularz rezerwacji urodzin krok po kroku: dane kontaktowe, wariant przyjęcia, dzieci i dorośli, usługi dodatkowe, podsumowanie. Podsumowanie trafia do klienta na e-mail i do administratora; kontakt dociera do administratora od pierwszego kroku; potem telefon z potwierdzeniem i faktura" font-family="Inter, sans-serif" font-size="13">
+<defs><marker id="bf-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="bf-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="240" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="128" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">formularz rezerwacji</text>
+<line x1="20" y1="48" x2="236" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<line x1="34" y1="83" x2="34" y2="311" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="3 4"/>
+<circle cx="34" cy="72" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="76" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">1</text><text x="54" y="77" fill="#1B2027">dane kontaktowe</text>
+<text x="54" y="94" fill="#4A5361" font-size="11">akceptacja regulaminu</text>
+<circle cx="34" cy="128" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="132" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">2</text><text x="54" y="133" fill="#1B2027">wariant przyjęcia</text>
+<circle cx="34" cy="172" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="176" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">3</text><text x="54" y="177" fill="#1B2027">dzieci i dorośli</text>
+<circle cx="34" cy="216" r="11" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.4"/><text x="34" y="220" text-anchor="middle" fill="#1B2027" font-size="11" font-weight="600">4</text><text x="54" y="221" fill="#1B2027">usługi dodatkowe</text>
+<rect x="56" y="232" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 238.5L61.5 241.5L66 235" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="242.5" fill="#4A5361" font-size="12">tort</text>
+<rect x="56" y="252" width="12" height="12" rx="3" fill="#2B5B8A" fill-opacity="0.15" stroke="#2B5B8A" stroke-width="1.2"/>
+<path d="M58.5 258.5L61.5 261.5L66 255" fill="none" stroke="#2B5B8A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="262.5" fill="#4A5361" font-size="12">opieka animatora</text>
+<rect x="56" y="272" width="12" height="12" rx="3" fill="#FAFBF7" fill-opacity="1" stroke="#4A5361" stroke-width="1.2"/>
+<text x="76" y="282.5" fill="#4A5361" font-size="12">inne</text>
+<rect x="16" y="302" width="224" height="40" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<circle cx="34" cy="322" r="11" fill="#FAFBF7" stroke="#1E4266" stroke-width="1.4"/><text x="34" y="326" text-anchor="middle" fill="#1E4266" font-size="11" font-weight="600">5</text><text x="54" y="327" fill="#1E4266" font-weight="600">podsumowanie</text>
+<rect x="300" y="20" width="252" height="96" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="46" text-anchor="middle" fill="#1B2027" font-weight="600">do administratora</text>
+<text x="426" y="68" text-anchor="middle" fill="#4A5361" font-size="12">zgłoszenie ze wszystkimi pozycjami</text>
+<text x="426" y="98" text-anchor="middle" fill="#2B5B8A" font-size="12">kontakt już od pierwszego kroku</text>
+<line x1="426" y1="116" x2="426" y2="140" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="142" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="162" text-anchor="middle" fill="#2B5B8A" font-size="12">telefon z potwierdzeniem</text>
+<line x1="426" y1="172" x2="426" y2="194" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<rect x="336" y="196" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="426" y="216" text-anchor="middle" fill="#2B5B8A" font-size="12">faktura do opłacenia</text>
+<rect x="300" y="286" width="252" height="72" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="426" y="314" text-anchor="middle" fill="#1B2027" font-weight="600">do klienta na e-mail</text>
+<text x="426" y="336" text-anchor="middle" fill="#4A5361" font-size="12">to samo podsumowanie</text>
+<line x1="250" y1="76" x2="296" y2="90" stroke="#2B5B8A" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#bf-b)"/>
+<line x1="240" y1="314" x2="297" y2="68" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+<line x1="240" y1="324" x2="297" y2="322" stroke="#1B2027" stroke-width="1.5" marker-end="url(#bf-k)"/>
+</svg>
+ <span class="pf-badge" data-i18n="pf.f_learn">Szkolenie</span>
+ </div>
+ <div class="pf-body"><h3 data-i18n="portfolio.p7.h">Formularz rezerwacji</h3><p data-i18n="portfolio.p7.p">Rezerwacja urodzin krok po kroku, zbudowana na sesji szkoleniowej.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="pf.st7">Przekazano</span></div><span class="pf-more" data-i18n="pf.more_case">Czytaj case →</span></div>
  </a>
  <a class="pf-card own" href="/pl/portfolio.html">
  <div class="pf-shot">
@@ -799,6 +852,26 @@ document.querySelectorAll('.acc-head').forEach(head=>{
  else { item.classList.add('open'); body.style.maxHeight = body.scrollHeight+'px'; head.setAttribute('aria-expanded','true'); }
  });
 });
+const pfRow = document.querySelector('#portfolio .pf');
+const pfNav = document.querySelector('#portfolio .pf-nav');
+if(pfRow && pfNav){
+ const [pfPrev, pfNext] = pfNav.querySelectorAll('button');
+ const pfUpd = ()=>{
+  pfPrev.disabled = pfRow.scrollLeft <= 1;
+  pfNext.disabled = pfRow.scrollLeft + pfRow.clientWidth >= pfRow.scrollWidth - 1;
+ };
+ const pfStep = dir=>{
+  const card = pfRow.querySelector('.pf-card');
+  const step = card.getBoundingClientRect().width + (parseFloat(getComputedStyle(pfRow).columnGap) || 0);
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  pfRow.scrollBy({left: dir*step, behavior: calm ? 'auto' : 'smooth'});
+ };
+ pfPrev.addEventListener('click', ()=>pfStep(-1));
+ pfNext.addEventListener('click', ()=>pfStep(1));
+ pfRow.addEventListener('scroll', pfUpd, {passive:true});
+ window.addEventListener('resize', pfUpd);
+ pfUpd();
+}
 </script>
 
 <script>
