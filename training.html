@@ -5,10 +5,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI training on your own tasks · EVAI Consulting</title>
-<meta name="description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, from 250 zł/h net.">
+<meta name="description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, 250 zł/h net.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI training on your own tasks · EVAI Consulting">
-<meta property="og:description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, from 250 zł/h net.">
+<meta property="og:description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, 250 zł/h net.">
 <meta property="og:url" content="https://kholomyanskiy.com/training.html">
 <meta property="og:image" content="https://kholomyanskiy.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:locale:alternate" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI training on your own tasks · EVAI Consulting">
-<meta name="twitter:description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, from 250 zł/h net.">
+<meta name="twitter:description" content="Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, 250 zł/h net.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/img/favicon-16x16.png" type="image/png" sizes="16x16">
@@ -243,7 +243,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
   "@type": "Service",
   "@id": "https://kholomyanskiy.com/training.html#service",
   "name": "AI training on your own tasks",
-  "description": "Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, from 250 zł/h net.",
+  "description": "Hands-on AI sessions on your real work tasks: ChatGPT, Claude, Claude Code. You build the solution, the consultant guides. Online, 250 zł/h net.",
   "url": "https://kholomyanskiy.com/training.html",
   "provider": {
     "@id": "https://kholomyanskiy.com/#organization"
@@ -257,9 +257,19 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "@type": "Offer",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "minPrice": 250,
+        "price": 250,
         "priceCurrency": "PLN",
         "unitCode": "HUR",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Package of 4 sessions of 90 minutes",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "price": 1499,
+        "priceCurrency": "PLN",
         "valueAddedTaxIncluded": false
       }
     }
@@ -293,7 +303,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "name": "Is preparation included in the price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The plan before the meeting and the summary after it are included."
+        "text": "Yes. Up to 30 minutes of preparation on your materials is included."
       }
     },
     {
@@ -301,7 +311,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "name": "What does it cost for two or more participants?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The team price is set after the free call, once the task and the number of participants are clear."
+        "text": "For a team of 2–5 people there is a separate format: team workshop, from 3,900 zł net."
       }
     },
     {
@@ -365,6 +375,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  <span class="nav-drop-list">
  <a href="/consulting.html" data-i18n="nav.services_menu_consult">Consulting</a>
  <a href="/training.html" class="current" data-i18n="nav.services_menu_training">AI training</a>
+ <a href="/workshop.html" data-i18n="nav.services_menu_workshop">Team workshop</a>
  <a href="/audit.html" data-i18n="nav.services_menu_audit">AI audit</a>
  <a href="/solution-design.html" data-i18n="nav.services_menu_design">AI solution design</a>
  <a href="/spec.html" data-i18n="nav.services_menu_spec">AI specification</a>
@@ -409,14 +420,14 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <div class="tb-main">
       <span class="stamp" data-i18n="stamp">Active · v1.0</span>
       <h1 data-i18n-html="h1_title">AI training on <em>your own tasks</em></h1>
-      <p class="sub" data-i18n="tb_sub">One-to-one sessions for specialists and small teams. Participants work on a real task from their job in ChatGPT, Claude or Claude Code and build the solution themselves, guided by the consultant. The meeting plan is built around the participant&#x27;s task.</p>
-      <p class="sub" data-i18n="tb_free">The first 30 minutes are free: a look at the task and an estimate of how many sessions it needs.</p>
+      <p class="sub" data-i18n="tb_sub">One-to-one sessions for specialists. Participants work on a real task from their job in ChatGPT, Claude or Claude Code and build the solution themselves, guided by the consultant. The meeting plan is built around the participant&#x27;s task.</p>
+      <p class="sub" data-i18n="tb_free">In the 30-minute call it is enough to describe 2–3 tasks from the last week. The call settles which of them to move to AI and where to start. The solution is built in a paid session.</p>
       <div class="card-action"><a class="btn2" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="tb_cta">Book a free 30-minute call →</a></div>
     </div>
     <div class="tb-meta">
       <div><span class="k" data-i18n="tb_doc_k">Document</span><span data-i18n="tb_doc_v">Commercial Offer</span></div>
       <div><span class="k" data-i18n="tb_author_k">Author</span>Artem Kholomyanskiy</div>
-      <div><span class="k" data-i18n="tb_format_k">Format</span><span data-i18n="tb_format_v">Online · 1:1 or team</span></div>
+      <div><span class="k" data-i18n="tb_format_k">Format</span><span data-i18n="tb_format_v">Online · 1:1</span></div>
       <div><span class="k" data-i18n="tb_lang_k">Languages</span><span data-i18n="tb_lang_v">PL · RU · UA</span></div>
     </div>
   </header>
@@ -500,11 +511,10 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   <section>
     <span class="secnum" data-i18n="s4_num">4.0 // PRICING AND TERMS</span>
     <h2 data-i18n="s4_h2">Payment for agreed time</h2>
-    <p data-i18n="s4_p1">Session: from 250 zł per hour, net. Usually 60–90 minutes.</p>
-    <p data-i18n="s4_p2">The number of sessions depends on the task and is estimated on the free call. A simple task may take one session, a complex one several. Frequency is agreed individually, for example one or two sessions a week.</p>
-    <p data-i18n="s4_p2a">For a team of several people, the price is set after the free call.</p>
+    <p data-i18n-html="s4_p1">60-minute session: 250 zł net. 90-minute session: 375 zł net. Package of 4 sessions of 90 minutes within 30–45 days: 1,499 zł net, paid upfront, dates booked at once. Up to 30 minutes of preparation on your materials is included. A conversation without preparation and without materials between sessions is a <a href="/consulting.html">consultation</a>, 150 zł/h net. Online or on site within 100 km of Elbląg. In Polish, Russian and Ukrainian.</p>
+    <p data-i18n="s4_p2">A simple task may take one session, a complex one several. Frequency is agreed individually, for example one or two sessions a week.</p>
+    <p data-i18n-html="s4_p2a">For a team of 2–5 people there is a separate format: <a href="/workshop.html">team workshop</a>, from 3,900 zł net.</p>
     <p data-i18n-html="s4_p3">Advance payment, rescheduling, cancellation and invoicing follow the same terms as <a href="/consulting.html">consulting</a>.</p>
-    <p data-i18n="s4_p4">Sessions online in Google Meet or Microsoft Teams, in Polish, Russian and Ukrainian.</p>
   </section>
 
   <section>
@@ -527,11 +537,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-3"><span data-i18n="s6_q3_h">Is preparation included in the price?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-3"><div class="acc-body-inner" data-i18n="s6_q3_p">Yes. The plan before the meeting and the summary after it are included.</div></div>
+ <div class="acc-body" id="acc-3"><div class="acc-body-inner" data-i18n="s6_q3_p">Yes. Up to 30 minutes of preparation on your materials is included.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-4"><span data-i18n="s6_q4_h">What does it cost for two or more participants?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="s6_q4_p">The team price is set after the free call, once the task and the number of participants are clear.</div></div>
+ <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n-html="s6_q4_p">For a team of 2–5 people there is a separate format: <a href="/workshop.html">team workshop</a>, from 3,900 zł net.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-5"><span data-i18n="s6_q5_h">What about confidential materials?</span><span class="acc-plus">+</span></button>

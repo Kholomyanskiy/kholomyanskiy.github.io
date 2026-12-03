@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI workshop for a team of 2–5 people · from 3,900 zł · EVAI Consulting</title>
+<meta name="description" content="AI workshop for a team of 2–5 people: two 2-hour online meetings on the team's tasks and a shared library of instructions. From 3,900 zł net.">
+<link rel="canonical" href="https://kholomyanskiy.com/workshop.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI workshop for a team of 2–5 people · from 3,900 zł · EVAI Consulting">
+<meta property="og:description" content="AI workshop for a team of 2–5 people: two 2-hour online meetings on the team's tasks and a shared library of instructions. From 3,900 zł net.">
+<meta property="og:url" content="https://kholomyanskiy.com/workshop.html">
+<!-- @include head-common -->
+<meta name="twitter:title" content="AI workshop for a team of 2–5 people · from 3,900 zł · EVAI Consulting">
+<meta name="twitter:description" content="AI workshop for a team of 2–5 people: two 2-hour online meetings on the team's tasks and a shared library of instructions. From 3,900 zł net.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="img/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* @include common.css */
+.topnav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1.5px solid var(--ink);padding:0}
+.topnav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.topnav-links a{color:var(--ink-soft);text-decoration:none;letter-spacing:.03em}
+.topnav-links a:hover{color:var(--blue)}
+@media(max-width:680px){.topnav-links{gap:14px;font-size:12px}}
+/* лист страниц услуг */
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--paper);
+  background-image:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size:32px 32px;
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+}
+.sheet{
+  max-width:880px;
+  margin:16px auto 40px;
+  background:var(--panel);
+  border:1.5px solid var(--ink);
+  box-shadow:8px 8px 0 rgba(27,32,39,.08);
+}
+.tb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft)}
+.tb-main{padding:44px 28px 36px;position:relative}
+.tb-main h1{font-family:'Spectral',serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.15;max-width:640px}
+.tb-main h1 em{font-style:normal;color:var(--blue)}
+.tb-main .sub{margin-top:16px;color:var(--ink-soft);font-size:17px}
+section{padding:40px 28px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+.secnum{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:13px;letter-spacing:.1em;display:block;margin-bottom:8px}
+h2{font-family:'Spectral',serif;font-weight:600;font-size:26px;margin-bottom:18px}
+.cta{background:var(--ink);color:#EDEFF2;padding:44px 28px}
+.cta h2{color:#fff}
+footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:14px;background:var(--panel);border:1.5px solid var(--ink)}
+@media(max-width:680px){
+  .sheet{margin:8px 12px 32px}
+}
+/* ---------- title block ---------- */
+.stamp{
+  position:absolute;top:36px;right:28px;
+  border:2px solid var(--stamp);color:var(--stamp);
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;
+  padding:6px 12px;transform:rotate(4deg);
+  text-transform:uppercase;background:rgba(154,59,51,.04);
+}
+.tb-meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink)}
+.tb-meta div{padding:10px 16px;border-right:1px solid var(--line);font-size:13px}
+.tb-meta div:last-child{border-right:none}
+.tb-meta .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:2px}
+/* ---------- sections ---------- */
+.card-action{padding:14px 20px}
+.card-action a.btn2{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.06em;color:#fff;background:var(--blue);border:1.5px solid var(--blue);padding:11px 22px;text-decoration:none}
+.card-action a.btn2:hover{background:transparent;color:var(--blue)}
+.tb-main .card-action{padding-left:0;padding-right:0}
+.steps{counter-reset:st;max-width:620px;margin-top:8px}
+.steps li{list-style:none;counter-increment:st;padding:12px 0 12px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:0;top:12px;
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--blue);
+}
+.cta p{color:#B9C1CC}
+.cta a.btn{
+  display:inline-block;margin-top:10px;
+  font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;
+  color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;
+  padding:13px 26px;text-decoration:none;
+}
+.cta a.btn:hover{background:transparent;color:#EDEFF2}
+.cta a.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.cta .alt{margin-top:16px;font-size:14px}
+.cta .alt a{color:#EDEFF2}
+.footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em;font-weight:500}
+.footer-links a:hover{color:var(--blue)}
+footer a{color:var(--ink);text-decoration:none;font-weight:500}
+footer a:hover{color:var(--blue);text-decoration:underline}
+@media(max-width:680px){
+  .tb-meta{grid-template-columns:repeat(2,1fr)}
+  .tb-meta div:nth-child(2){border-right:none}
+  .stamp{position:static;display:inline-block;margin-top:18px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://kholomyanskiy.com/workshop.html#service",
+  "name": "$t:h1_title",
+  "description": "$t:meta_desc",
+  "url": "https://kholomyanskiy.com/workshop.html",
+  "provider": {
+    "@id": "https://kholomyanskiy.com/#organization"
+  },
+  "areaServed": [
+    "Poland",
+    "Europe"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 3900,
+        "priceCurrency": "PLN",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- @include topnav current=services,workshop -->
+
+<div class="sheet">
+
+  <header class="titleblock">
+    <div class="tb-top">
+      <span class="brand">EVAI CONSULTING</span>
+      <span>EVAI-WORKSHOP-2026-01 · v1.0</span>
+    </div>
+    <div class="tb-main">
+      <span class="stamp" data-i18n="stamp">Active · v1.0</span>
+      <h1 data-i18n-html="h1_title">AI workshop for a team of 2–5 people</h1>
+      <p class="sub" data-i18n="tb_sub">For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire. Then two online meetings of 2 hours each on the team's real tasks. Result: a shared library of instructions and templates and a list of tasks where AI saves time. After 30 days, a 30-minute check of what works. From 3,900 zł net.</p>
+      <div class="card-action"><a class="btn2" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="tb_cta">Book 30 minutes to choose the team's tasks →</a></div>
+    </div>
+    <div class="tb-meta">
+      <div><span class="k" data-i18n="tb_doc_k">Document</span><span data-i18n="tb_doc_v">Commercial Offer</span></div>
+      <div><span class="k" data-i18n="tb_author_k">Author</span>Artem Kholomyanskiy</div>
+      <div><span class="k" data-i18n="tb_format_k">Format</span><span data-i18n="tb_format_v">Online · 2–5 people</span></div>
+      <div><span class="k" data-i18n="tb_price_k">Price</span><span data-i18n="tb_price_v">from 3,900 zł net</span></div>
+    </div>
+  </header>
+
+  <section>
+    <span class="secnum" data-i18n="s1_num">1.0 // HOW IT WORKS</span>
+    <h2 data-i18n="s1_h2">How it works</h2>
+    <ol class="steps">
+      <li data-i18n="s1_li1">A 45-minute conversation with the person responsible for the team and a short questionnaire for participants.</li>
+      <li data-i18n="s1_li2">Two online meetings of 2 hours each on the team's real tasks.</li>
+      <li data-i18n="s1_li3">A shared library of instructions and templates and a list of tasks where AI saves time.</li>
+      <li data-i18n="s1_li4">After 30 days, a 30-minute check of what works.</li>
+    </ol>
+    <p data-i18n-html="s1_case">What work on one company's tasks looks like: <a href="case-recruitment.html">recruitment agency case</a>.</p>
+  </section>
+
+  <section>
+    <span class="secnum" data-i18n="s2_num">2.0 // NOT INCLUDED</span>
+    <h2 data-i18n="s2_h2">What is not included</h2>
+    <p data-i18n="s2_p">The workshop does not include building automations or integrations with the company's systems.</p>
+  </section>
+
+  <section>
+    <span class="secnum" data-i18n="s3_num">3.0 // BEFORE THE START</span>
+    <h2 data-i18n="s3_h2">What the company provides before the start</h2>
+    <p data-i18n="s3_p">Before the first meeting: 45 minutes of the person responsible for the team, participants' answers to the questionnaire and 2–3 typical team tasks with sample materials. Materials are sent without personal data or anonymised.</p>
+  </section>
+
+  <section>
+    <span class="secnum" data-i18n="s4_num">4.0 // PRICE</span>
+    <h2 data-i18n="s4_h2">Price</h2>
+    <p data-i18n="s4_p1">From 3,900 zł net for a team of 2–5 people, all stages above. VAT invoice from a Polish sole proprietorship (JDG).</p>
+    <p data-i18n-html="s4_p2">For one person there is <a href="training.html">AI training on your own tasks</a>.</p>
+  </section>
+
+  <div class="cta">
+    <a class="btn" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="tb_cta">Book 30 minutes to choose the team's tasks →</a>
+    <p class="alt"><span data-i18n="s5_alt_text">or</span> <a id="mailto-btn" href="mailto:artem@kholomyanskiy.com?subject=Team%20workshop">artem@kholomyanskiy.com</a> · <a href="https://linkedin.com/in/kholomyanskiy">LinkedIn</a> · <a href="https://t.me/kholomyanskiy">Telegram</a></p>
+  </div>
+
+</div>
+
+<!-- @include footer -->
+
+<script>
+var T = {
+  ru: {
+    mailto_subject: "Практикум для команды",
+    page_title: "Обучение ИИ для команды 2–5 человек: Польша и ЕС, онлайн · EVAI Consulting",
+    meta_desc: "Практикум ИИ для команды 2–5 человек: две онлайн-встречи по 2 часа на задачах команды, общая библиотека инструкций. От 3 900 zł нетто.",
+    stamp: "Действует · v1.0",
+    h1_title: "Практикум ИИ для команды 2–5 человек",
+    tb_sub: "Для небольшой фирмы, где несколько человек делают похожие задачи: запросы, предложения, документы, подбор персонала. Сначала 45 минут разговора с руководителем команды и короткая анкета. Затем две онлайн-встречи по 2 часа на реальных задачах команды. Результат: общая библиотека инструкций и шаблонов и список задач, где ИИ экономит время. Через 30 дней 30 минут проверки, что работает. От 3 900 zł нетто, для фирм в Польше и ЕС.",
+    tb_cta: "Записаться на 30 минут, чтобы выбрать задачи команды →",
+    tb_doc_k: "Документ", tb_doc_v: "Коммерческое предложение",
+    tb_author_k: "Автор",
+    tb_format_k: "Формат", tb_format_v: "Онлайн · 2–5 человек",
+    tb_price_k: "Цена", tb_price_v: "от 3 900 zł нетто",
+    s1_num: "1.0 // КАК ПРОХОДИТ",
+    s1_h2: "Как проходит",
+    s1_li1: "Разговор 45 минут с руководителем команды и короткая анкета для участников.",
+    s1_li2: "Две онлайн-встречи по 2 часа на реальных задачах команды.",
+    s1_li3: "Общая библиотека инструкций и шаблонов и список задач, где ИИ экономит время.",
+    s1_li4: "Через 30 дней 30 минут проверки, что работает.",
+    s1_case: "Как выглядит работа на задачах одной фирмы: <a href=\"case-recruitment.html\">кейс рекрутингового агентства</a>.",
+    s2_num: "2.0 // ЧТО НЕ ВХОДИТ",
+    s2_h2: "Что не входит",
+    s2_p: "Практикум не включает сборку автоматизаций и интеграцию с системами фирмы.",
+    s3_num: "3.0 // ДО СТАРТА",
+    s3_h2: "Что нужно от фирмы до старта",
+    s3_p: "До первой встречи: 45 минут руководителя команды, ответы участников на анкету и 2–3 типовые задачи команды с примерами материалов. Материалы присылаются без персональных данных или обезличенными.",
+    s4_num: "4.0 // ЦЕНА",
+    s4_h2: "Цена",
+    s4_p1: "От 3 900 zł нетто за команду 2–5 человек, все этапы выше. Фактура польской JDG.",
+    s4_p2: "Для одного человека есть <a href=\"training.html\">обучение ИИ на ваших задачах</a>.",
+    s5_alt_text: "или"
+  },
+  pl: {
+    mailto_subject: "Warsztat dla zespołu",
+    page_title: "Szkolenie AI dla firm: warsztat dla zespołu 2–5 osób · od 3 900 zł · EVAI Consulting",
+    meta_desc: "Warsztat AI dla zespołu 2–5 osób: dwa spotkania online po 2 godziny na zadaniach zespołu, wspólna biblioteka instrukcji. Od 3 900 zł netto.",
+    stamp: "Aktywny · v1.0",
+    h1_title: "Warsztat AI dla zespołu 2–5 osób",
+    tb_sub: "Dla małej firmy, w której kilka osób wykonuje podobne zadania: zapytania, oferty, dokumenty, rekrutację. Najpierw 45 minut rozmowy z osobą odpowiedzialną za zespół i krótka ankieta. Potem dwa spotkania online po 2 godziny na prawdziwych zadaniach zespołu. Wynik: wspólna biblioteka instrukcji i szablonów oraz lista zadań, w których AI oszczędza czas. Po 30 dniach 30 minut sprawdzenia, co działa. Od 3 900 zł netto.",
+    tb_cta: "Umów 30 minut, żeby wybrać zadania zespołu →",
+    tb_doc_k: "Dokument", tb_doc_v: "Oferta handlowa",
+    tb_author_k: "Autor",
+    tb_format_k: "Format", tb_format_v: "Online · 2–5 osób",
+    tb_price_k: "Cena", tb_price_v: "od 3 900 zł netto",
+    s1_num: "1.0 // JAK TO WYGLĄDA",
+    s1_h2: "Jak przebiega",
+    s1_li1: "Rozmowa 45 minut z osobą odpowiedzialną za zespół i krótka ankieta dla uczestników.",
+    s1_li2: "Dwa spotkania online po 2 godziny na prawdziwych zadaniach zespołu.",
+    s1_li3: "Wspólna biblioteka instrukcji i szablonów oraz lista zadań, w których AI oszczędza czas.",
+    s1_li4: "Po 30 dniach 30 minut sprawdzenia, co działa.",
+    s1_case: "Jak wygląda praca na zadaniach jednej firmy: <a href=\"case-recruitment.html\">przypadek agencji rekrutacyjnej</a>.",
+    s2_num: "2.0 // POZA ZAKRESEM",
+    s2_h2: "Czego nie obejmuje",
+    s2_p: "Warsztat nie obejmuje budowy automatyzacji ani integracji z systemami firmy.",
+    s3_num: "3.0 // PRZED STARTEM",
+    s3_h2: "Co jest potrzebne od firmy przed startem",
+    s3_p: "Przed pierwszym spotkaniem: 45 minut osoby odpowiedzialnej za zespół, odpowiedzi uczestników na ankietę i 2–3 typowe zadania zespołu z przykładowymi materiałami. Materiały przesyła się bez danych osobowych albo zanonimizowane.",
+    s4_num: "4.0 // CENA",
+    s4_h2: "Cena",
+    s4_p1: "Od 3 900 zł netto za zespół 2–5 osób, wszystkie etapy powyżej. Faktura VAT polskiej JDG.",
+    s4_p2: "Dla jednej osoby jest <a href=\"training.html\">szkolenie AI na Twoich zadaniach</a>.",
+    s5_alt_text: "lub"
+  },
+  en: {
+    mailto_subject: "Team workshop",
+    page_title: "AI workshop for a team of 2–5 people · from 3,900 zł · EVAI Consulting",
+    meta_desc: "AI workshop for a team of 2–5 people: two 2-hour online meetings on the team's tasks and a shared library of instructions. From 3,900 zł net.",
+    stamp: "Active · v1.0",
+    h1_title: "AI workshop for a team of 2–5 people",
+    tb_sub: "For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire. Then two online meetings of 2 hours each on the team's real tasks. Result: a shared library of instructions and templates and a list of tasks where AI saves time. After 30 days, a 30-minute check of what works. From 3,900 zł net.",
+    tb_cta: "Book 30 minutes to choose the team's tasks →",
+    tb_doc_k: "Document", tb_doc_v: "Commercial Offer",
+    tb_author_k: "Author",
+    tb_format_k: "Format", tb_format_v: "Online · 2–5 people",
+    tb_price_k: "Price", tb_price_v: "from 3,900 zł net",
+    s1_num: "1.0 // HOW IT WORKS",
+    s1_h2: "How it works",
+    s1_li1: "A 45-minute conversation with the person responsible for the team and a short questionnaire for participants.",
+    s1_li2: "Two online meetings of 2 hours each on the team's real tasks.",
+    s1_li3: "A shared library of instructions and templates and a list of tasks where AI saves time.",
+    s1_li4: "After 30 days, a 30-minute check of what works.",
+    s1_case: "What work on one company's tasks looks like: <a href=\"case-recruitment.html\">recruitment agency case</a>.",
+    s2_num: "2.0 // NOT INCLUDED",
+    s2_h2: "What is not included",
+    s2_p: "The workshop does not include building automations or integrations with the company's systems.",
+    s3_num: "3.0 // BEFORE THE START",
+    s3_h2: "What the company provides before the start",
+    s3_p: "Before the first meeting: 45 minutes of the person responsible for the team, participants' answers to the questionnaire and 2–3 typical team tasks with sample materials. Materials are sent without personal data or anonymised.",
+    s4_num: "4.0 // PRICE",
+    s4_h2: "Price",
+    s4_p1: "From 3,900 zł net for a team of 2–5 people, all stages above. VAT invoice from a Polish sole proprietorship (JDG).",
+    s4_p2: "For one person there is <a href=\"training.html\">AI training on your own tasks</a>.",
+    s5_alt_text: "or"
+  }
+};
+
+function setLang(lang) {
+  if (!T[lang]) return;
+  document.querySelectorAll('[data-i18n]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n');
+    if (T[lang][k] !== undefined) el.textContent = T[lang][k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n-html');
+    if (T[lang][k] !== undefined) el.innerHTML = T[lang][k];
+  });
+  document.querySelectorAll('.spec-lang-btn').forEach(function(btn) {
+    btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
+  });
+  document.documentElement.lang = lang;
+  if (T[lang].page_title) document.title = T[lang].page_title;
+  var md = document.querySelector('meta[name="description"]');
+  if (md && T[lang].meta_desc) md.content = T[lang].meta_desc;
+  var mb = document.getElementById('mailto-btn');
+  if (mb && T[lang].mailto_subject) mb.href = 'mailto:artem@kholomyanskiy.com?subject=' + encodeURIComponent(T[lang].mailto_subject);
+  localStorage.setItem('site-lang', lang);
+}
+
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  var ul = p.get('lang');
+  if (ul && T[ul]) { setLang(ul); return; }
+  var saved = localStorage.getItem('site-lang');
+  if (saved && T[saved]) setLang(saved);
+})();
+</script>
+
+</body>
+</html>

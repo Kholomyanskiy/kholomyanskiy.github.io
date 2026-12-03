@@ -25,6 +25,7 @@ BREADCRUMB_PARENT = {
     "metodichka": "products",
     "consulting": "services",
     "training": "services",
+    "workshop": "services",
     "solution-design": "services",
     "implementation": "services",
     "anss": "products",

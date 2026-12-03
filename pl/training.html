@@ -4,11 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Szkolenie AI dla specjalistów i firm · EVAI Consulting</title>
-<meta name="description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Budujesz rozwiązanie sam, konsultant prowadzi. Online, od 250 zł/h netto.">
+<title>Indywidualne szkolenie AI na Twoich zadaniach, online · 250 zł/h · EVAI Consulting</title>
+<meta name="description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Sesja 60 min 250 zł, 90 min 375 zł netto. Online.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Szkolenie AI dla specjalistów i firm · EVAI Consulting">
-<meta property="og:description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Budujesz rozwiązanie sam, konsultant prowadzi. Online, od 250 zł/h netto.">
+<meta property="og:title" content="Indywidualne szkolenie AI na Twoich zadaniach, online · 250 zł/h · EVAI Consulting">
+<meta property="og:description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Sesja 60 min 250 zł, 90 min 375 zł netto. Online.">
 <meta property="og:url" content="https://kholomyanskiy.com/pl/training.html">
 <meta property="og:image" content="https://kholomyanskiy.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -19,8 +19,8 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Szkolenie AI dla specjalistów i firm · EVAI Consulting">
-<meta name="twitter:description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Budujesz rozwiązanie sam, konsultant prowadzi. Online, od 250 zł/h netto.">
+<meta name="twitter:title" content="Indywidualne szkolenie AI na Twoich zadaniach, online · 250 zł/h · EVAI Consulting">
+<meta name="twitter:description" content="Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Sesja 60 min 250 zł, 90 min 375 zł netto. Online.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/img/favicon-16x16.png" type="image/png" sizes="16x16">
@@ -243,7 +243,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
   "@type": "Service",
   "@id": "https://kholomyanskiy.com/training.html#service",
   "name": "Szkolenie AI na Twoich zadaniach",
-  "description": "Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Budujesz rozwiązanie sam, konsultant prowadzi. Online, od 250 zł/h netto.",
+  "description": "Indywidualne szkolenie AI na Twoich zadaniach: ChatGPT, Claude, Claude Code. Sesja 60 min 250 zł, 90 min 375 zł netto. Online.",
   "url": "https://kholomyanskiy.com/pl/training.html",
   "provider": {
     "@id": "https://kholomyanskiy.com/#organization"
@@ -257,9 +257,19 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "@type": "Offer",
       "priceSpecification": {
         "@type": "UnitPriceSpecification",
-        "minPrice": 250,
+        "price": 250,
         "priceCurrency": "PLN",
         "unitCode": "HUR",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "Pakiet 4 sesji po 90 minut",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "price": 1499,
+        "priceCurrency": "PLN",
         "valueAddedTaxIncluded": false
       }
     }
@@ -293,7 +303,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "name": "Czy przygotowanie jest w cenie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Plan przed spotkaniem i podsumowanie po nim są wliczone w cenę."
+        "text": "Tak. W cenie jest przygotowanie do 30 minut na Twoich materiałach."
       }
     },
     {
@@ -301,7 +311,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
       "name": "Ile to kosztuje, jeśli uczestników jest dwoje lub więcej?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cena dla zespołu jest ustalana po bezpłatnej rozmowie, gdy znane są zadanie i liczba uczestników."
+        "text": "Dla zespołu 2–5 osób jest osobny format: warsztat dla zespołu, od 3 900 zł netto."
       }
     },
     {
@@ -365,6 +375,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  <span class="nav-drop-list">
  <a href="/pl/consulting.html" data-i18n="nav.services_menu_consult">Konsultacje</a>
  <a href="/pl/training.html" class="current" data-i18n="nav.services_menu_training">Szkolenie AI</a>
+ <a href="/pl/workshop.html" data-i18n="nav.services_menu_workshop">Warsztat dla zespołu</a>
  <a href="/pl/audit.html" data-i18n="nav.services_menu_audit">Audyt AI</a>
  <a href="/pl/solution-design.html" data-i18n="nav.services_menu_design">Projektowanie rozwiązania</a>
  <a href="/pl/spec.html" data-i18n="nav.services_menu_spec">Specyfikacja AI</a>
@@ -409,14 +420,14 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <div class="tb-main">
       <span class="stamp" data-i18n="stamp">Aktywny · v1.0</span>
       <h1 data-i18n-html="h1_title">Szkolenie AI na <em>Twoich zadaniach</em></h1>
-      <p class="sub" data-i18n="tb_sub">Indywidualne sesje dla specjalistów i małych zespołów. Pracujesz na własnym zadaniu z pracy w ChatGPT, Claude lub Claude Code i sam budujesz rozwiązanie, a konsultant prowadzi i tłumaczy. Plan spotkań układany jest pod Twoje zadanie.</p>
-      <p class="sub" data-i18n="tb_free">Pierwsze 30 minut bezpłatnie: omówienie zadania i ocena, ile sesji będzie potrzebnych.</p>
+      <p class="sub" data-i18n="tb_sub">Indywidualne sesje dla specjalistów. Pracujesz na własnym zadaniu z pracy w ChatGPT, Claude lub Claude Code i sam budujesz rozwiązanie, a konsultant prowadzi i tłumaczy. Plan spotkań układany jest pod Twoje zadanie.</p>
+      <p class="sub" data-i18n="tb_free">Na 30-minutowej rozmowie wystarczy opisać 2–3 zadania z ostatniego tygodnia. Ustala się, które z nich przenieść na AI i od czego zacząć. Rozwiązanie powstaje na płatnej sesji.</p>
       <div class="card-action"><a class="btn2" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="tb_cta">Umów bezpłatną rozmowę, 30 minut →</a></div>
     </div>
     <div class="tb-meta">
       <div><span class="k" data-i18n="tb_doc_k">Dokument</span><span data-i18n="tb_doc_v">Oferta handlowa</span></div>
       <div><span class="k" data-i18n="tb_author_k">Autor</span>Artem Kholomyanskiy</div>
-      <div><span class="k" data-i18n="tb_format_k">Format</span><span data-i18n="tb_format_v">Online · 1:1 lub zespół</span></div>
+      <div><span class="k" data-i18n="tb_format_k">Format</span><span data-i18n="tb_format_v">Online · 1:1</span></div>
       <div><span class="k" data-i18n="tb_lang_k">Języki</span><span data-i18n="tb_lang_v">PL · RU · UA</span></div>
     </div>
   </header>
@@ -500,11 +511,10 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   <section>
     <span class="secnum" data-i18n="s4_num">4.0 // STAWKI I WARUNKI</span>
     <h2 data-i18n="s4_h2">Płatność za uzgodniony czas</h2>
-    <p data-i18n="s4_p1">Sesja: od 250 zł za godzinę, netto. Zwykle 60–90 minut.</p>
-    <p data-i18n="s4_p2">Liczba sesji zależy od zadania i jest oceniana na bezpłatnej rozmowie. Proste zadanie może zająć jedną sesję, bardziej złożone kilka. Częstotliwość ustala się indywidualnie, na przykład jedna-dwie sesje w tygodniu.</p>
-    <p data-i18n="s4_p2a">Dla zespołu kilku osób cena jest ustalana po bezpłatnej rozmowie.</p>
+    <p data-i18n-html="s4_p1">Sesja 60 minut: 250 zł netto. Sesja 90 minut: 375 zł netto. Pakiet 4 sesji po 90 minut w ciągu 30–45 dni: 1 499 zł netto, płatność z góry, terminy rezerwowane od razu. W cenie jest przygotowanie do 30 minut na Twoich materiałach. Rozmowa bez przygotowania i bez materiałów między sesjami to <a href="/pl/consulting.html">konsultacja</a>, 150 zł/h netto. Online lub na miejscu do 100 km od Elbląga. Po polsku, rosyjsku i ukraińsku.</p>
+    <p data-i18n="s4_p2">Proste zadanie może zająć jedną sesję, bardziej złożone kilka. Częstotliwość ustala się indywidualnie, na przykład jedna-dwie sesje w tygodniu.</p>
+    <p data-i18n-html="s4_p2a">Dla zespołu 2–5 osób jest osobny format: <a href="/pl/workshop.html">warsztat dla zespołu</a>, od 3 900 zł netto.</p>
     <p data-i18n-html="s4_p3">Płatność z góry, przeniesienie i odwołanie sesji oraz faktura działają tak samo jak przy <a href="/pl/consulting.html">konsultacjach</a>.</p>
-    <p data-i18n="s4_p4">Sesje online w Google Meet lub Microsoft Teams, po polsku, rosyjsku i ukraińsku.</p>
   </section>
 
   <section>
@@ -527,11 +537,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-3"><span data-i18n="s6_q3_h">Czy przygotowanie jest w cenie?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-3"><div class="acc-body-inner" data-i18n="s6_q3_p">Tak. Plan przed spotkaniem i podsumowanie po nim są wliczone w cenę.</div></div>
+ <div class="acc-body" id="acc-3"><div class="acc-body-inner" data-i18n="s6_q3_p">Tak. W cenie jest przygotowanie do 30 minut na Twoich materiałach.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-4"><span data-i18n="s6_q4_h">Ile to kosztuje, jeśli uczestników jest dwoje lub więcej?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="s6_q4_p">Cena dla zespołu jest ustalana po bezpłatnej rozmowie, gdy znane są zadanie i liczba uczestników.</div></div>
+ <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n-html="s6_q4_p">Dla zespołu 2–5 osób jest osobny format: <a href="/pl/workshop.html">warsztat dla zespołu</a>, od 3 900 zł netto.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-5"><span data-i18n="s6_q5_h">Co z materiałami poufnymi?</span><span class="acc-plus">+</span></button>
