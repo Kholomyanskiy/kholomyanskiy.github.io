@@ -278,13 +278,13 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   <p class="sub" data-i18n="page.sub">AI implementation on the client&#x27;s side: first find where automation pays off, then set the task so the vendor builds what is needed. Each stage is ordered separately and ends with a document or a result that can be checked.</p>
   <nav class="route">
   <span class="k" data-i18n="route.start">Start</span>
-  <div class="route-in"><a href="#consulting"><span data-i18n="route.consulting">Consultation</span></a><a href="#training"><span data-i18n="route.training">Training</span></a></div>
+  <div class="route-in"><a href="#consulting"><span data-i18n="route.consulting">Consultation</span></a><a href="#training"><span data-i18n="route.training">Training</span></a><a href="#workshop"><span data-i18n="route.workshop">Workshop</span></a></div>
   <div class="route-br"></div>
   <ol class="route-chain">
-  <li><span class="lbl"><span class="k" data-i18n="route.project">Project</span><span class="num">03</span></span><a href="#audit" data-i18n="route.audit">Audit</a></li>
-  <li><span class="lbl"><span class="num">04</span></span><a href="#design" data-i18n="route.design">Design</a></li>
-  <li><span class="lbl"><span class="num">05</span></span><a href="#spec" data-i18n="route.spec">Specification</a></li>
-  <li><span class="lbl"><span class="num">06</span></span><a href="#automation" data-i18n="route.automation">Implementation</a></li>
+  <li><span class="lbl"><span class="k" data-i18n="route.project">Project</span><span class="num">04</span></span><a href="#audit" data-i18n="route.audit">Audit</a></li>
+  <li><span class="lbl"><span class="num">05</span></span><a href="#design" data-i18n="route.design">Design</a></li>
+  <li><span class="lbl"><span class="num">06</span></span><a href="#spec" data-i18n="route.spec">Specification</a></li>
+  <li><span class="lbl"><span class="num">07</span></span><a href="#automation" data-i18n="route.automation">Implementation</a></li>
   </ol>
   </nav>
  </div>
@@ -312,8 +312,8 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <div class="svc-block">
  <span class="svc-num" data-i18n="s6.num">SERVICE 02</span>
  <h3 data-i18n="s6.h">AI Training on Your Tasks</h3>
- <p data-i18n="s6.p1">One-to-one sessions for specialists and small teams. Participants work on their own task from work and build the solution themselves; the consultant guides and explains.</p>
- <p data-i18n="s6.p2">The meeting plan is built around the participant&#x27;s task. The number of sessions is estimated on the free call.</p>
+ <p data-i18n="s6.p1">One-to-one sessions for specialists. Participants work on their own task from work and build the solution themselves; the consultant guides and explains.</p>
+ <p data-i18n="s6.p2">The meeting plan is built around the participant&#x27;s task. The free call picks the tasks; the solution is built in a paid session.</p>
  <span class="svc-price" data-i18n="s6.price">Session 250 zł/hour</span>
  <span class="svc-num" data-i18n="price.net">Prices are net, excluding VAT.</span>
  <div class="svc-cta">
@@ -323,10 +323,25 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  </section>
 
- <section id="audit">
+ <section id="workshop">
  <span class="secnum">03</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s1.num">SERVICE 03</span>
+ <span class="svc-num" data-i18n="s7.num">SERVICE 03</span>
+ <h3 data-i18n="s7.h">AI workshop for a team of 2–5 people</h3>
+ <p data-i18n="s7.p1">For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire.</p>
+ <span class="svc-price" data-i18n="s7.price">From 3,900 zł</span>
+ <span class="svc-num" data-i18n="price.net">Prices are net, excluding VAT.</span>
+ <div class="svc-cta">
+ <a class="primary" href="/workshop.html" data-i18n="s6.cta2">Details and pricing →</a>
+ <a class="secondary" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="s5.cta1">Book a slot →</a>
+ </div>
+ </div>
+ </section>
+
+ <section id="audit">
+ <span class="secnum">04</span>
+ <div class="svc-block">
+ <span class="svc-num" data-i18n="s1.num">SERVICE 04</span>
  <h3 data-i18n="s1.h">AI Audit: before adoption and with AI in place</h3>
  <p data-i18n="s1.p1">Two scenarios: there is no AI yet and it is unclear which tasks to hand over, or AI is already in place and brings no result. Data comes from how people actually work: what they do, how often, how long it takes.</p>
  <p data-i18n="s1.p2">Each task gets a conclusion with a reason: hand it to AI, ordinary automation is enough, keep it human, or put the process in order first. Result: a task map, an effect calculation where the work has been measured, and the order of steps.</p>
@@ -340,9 +355,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="design">
- <span class="secnum">04</span>
+ <span class="secnum">05</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s2.num">SERVICE 04</span>
+ <span class="svc-num" data-i18n="s2.num">SERVICE 05</span>
  <h3 data-i18n="s2.h">AI Solution Design</h3>
  <p data-i18n="s2.p1">For a company that knows the task but not which solution to choose. A survey, options compared from a ready-made service to a custom build, a recommendation with rationale.</p>
  <p data-i18n="s2.p2">Result: a solution concept. If a custom build is needed, it includes the implementation order and a complexity estimate.</p>
@@ -356,9 +371,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="spec">
- <span class="secnum">05</span>
+ <span class="secnum">06</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s3.num">SERVICE 05</span>
+ <span class="svc-num" data-i18n="s3.num">SERVICE 06</span>
  <h3 data-i18n="s3.h">Requirements Design for Implementation (AI Spec/TOR)</h3>
  <p data-i18n="s3.p1">A precise specification for a specific task using the ANSS methodology: input, output, rules, and what the system must never do.</p>
  <p data-i18n="s3.p2">With this spec the task can be handed to development or configured directly, and the system&#x27;s behavior becomes predictable.</p>
@@ -371,11 +386,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="automation">
- <span class="secnum">06</span>
+ <span class="secnum">07</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s4.num">SERVICE 06</span>
- <h3 data-i18n="s4.h">AI Solution Implementation</h3>
- <p data-i18n="s4.p1">Building, configuring and launching automation to a specification: CRM, email, messenger and internal system integrations, workflows with or without AI. Acceptance against criteria, support after launch.</p>
+ <span class="svc-num" data-i18n="s4.num">SERVICE 07</span>
+ <h3 data-i18n="s4.h">Implementation and implementation oversight</h3>
+ <p data-i18n="s4.p1">Turnkey automation to a specification, or oversight of a contractor the company already has: control of the work against the specification and acceptance against criteria. Specification, control and acceptance stay in one pair of hands.</p>
  <div class="tiers">
  <div class="tier">
  <span class="tier-name" data-i18n="s4.t1.name">Simple</span>
@@ -419,7 +434,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-4"><span data-i18n="faq.q4.h">What tools do you work with?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="faq.q4.p">Claude, Claude Code, n8n, direct API integrations with models. The toolset is chosen to fit the task.</div></div>
+ <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="faq.q4.p">Claude, Claude Code, direct API integrations with models. The toolset is chosen to fit the task.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-5"><span data-i18n="faq.q5.h">Are the prices final?</span><span class="acc-plus">+</span></button>

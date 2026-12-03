@@ -87,7 +87,7 @@
     },
     {
       "@type": "Service",
-      "name": "AI Solution Implementation",
+      "name": "Implementation and implementation oversight",
       "provider": {
         "@id": "https://kholomyanskiy.com/#organization"
       }
@@ -113,6 +113,23 @@
           "price": 250,
           "priceCurrency": "PLN",
           "unitCode": "HUR",
+          "valueAddedTaxIncluded": false
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://kholomyanskiy.com/workshop.html#service",
+      "name": "AI workshop for a team of 2–5 people",
+      "provider": {
+        "@id": "https://kholomyanskiy.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 3900,
+          "priceCurrency": "PLN",
           "valueAddedTaxIncluded": false
         }
       }
@@ -524,12 +541,12 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <h2 data-i18n="sit.title">What you can come with</h2>
  <p data-i18n="sit.intro">The task is described so that the result can be checked: what to hand over to AI, what it costs and by which criteria to accept the work. This applies both to a new implementation and to tools that have already been bought but are not yet delivering results.</p>
  <div class="grid sit4">
- <a class="grid-item" href="/audit.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">&quot;Lots of manual work, and it is unclear what to hand over to AI&quot;</h3><p data-i18n="sit.c1.p">Process audit: an analysis of the department&#x27;s working time and repetitive operations. The output is a task map, a calculation of freed-up hours and implementation priorities.</p><span class="more" data-i18n="sit.c1.more">Process audit →</span></a>
- <a class="grid-item" href="/audit.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">&quot;AI is already in place, but employees get little benefit from it&quot;</h3><p data-i18n="sit.c2.p">The company has ChatGPT, a corporate assistant or document search, but people use them only now and then, or employees use AI on their own without rules. The audit finds out why AI brings no result and what to change, and sets criteria that show the change.</p><span class="more" data-i18n="sit.c2.more">Audit when AI is already in place →</span></a>
- <a class="grid-item" href="/consulting.html"><span class="num">03</span><h3 data-i18n="sit.c3.h">&quot;A contractor offers to implement AI, and there is no one to check the offer&quot;</h3><p data-i18n="sit.c3.p">An independent assessment of the offer: requirements, cost, risks, acceptance criteria. If the work is ordered, a specification and acceptance against it.</p><span class="more" data-i18n="sit.c3.more">Consulting →</span></a>
- <a class="grid-item" href="/training.html"><span class="num">04</span><h3 data-i18n="sit.c4.h">&quot;I want to use ChatGPT or Claude in my own work&quot;</h3><p data-i18n="sit.c4.p">AI training on your own tasks: you build the solution yourself on your own materials, the consultant guides.</p><span class="more" data-i18n="sit.c4.more">Training →</span></a>
+ <a class="grid-item" href="/training.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">&quot;I want ChatGPT or Claude to do part of my work&quot;</h3><p data-i18n="sit.c1.p">Training on your own tasks: a 60- or 90-minute session, after it a working tool. 250 zł/h net.</p><span class="more" data-i18n="sit.c1.more">Training →</span></a>
+ <a class="grid-item" href="/workshop.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">&quot;Several people on the team do the same thing, each uses AI in their own way&quot;</h3><p data-i18n="sit.c2.p">A workshop for 2–5 people on the team&#x27;s tasks. Result: a shared library of instructions. From 3,900 zł net.</p><span class="more" data-i18n="sit.c2.more">Team workshop →</span></a>
+ <a class="grid-item" href="/audit.html"><span class="num">03</span><h3 data-i18n="sit.c4.h">&quot;Lots of manual work, or AI is already in place but brings no result&quot;</h3><p data-i18n="sit.c4.p">Process audit: an analysis of the department&#x27;s working time and repetitive operations, or finding out why the AI already in place brings no result. The output is a task map, a calculation of freed-up hours and priorities.</p><span class="more" data-i18n="sit.c4.more">AI audit →</span></a>
+ <a class="grid-item" href="/consulting.html"><span class="num">04</span><h3 data-i18n="sit.c3.h">&quot;A contractor offers to implement AI, and there is no one to check the offer&quot;</h3><p data-i18n="sit.c3.p">An independent assessment of the offer: requirements, cost, risks, acceptance criteria. If the work is ordered, a specification and acceptance against it.</p><span class="more" data-i18n="sit.c3.more">Consulting →</span></a>
  </div>
- <p class="section-more"><a href="/services.html" data-i18n="sit.more">All six services →</a></p>
+ <p class="section-more"><a href="/services.html" data-i18n="sit.more">All seven services →</a></p>
  </section>
 
  <section id="experience">
@@ -660,6 +677,42 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="pf-body"><h3 data-i18n="portfolio.p7.h">Booking form</h3><p data-i18n="portfolio.p7.p">A step-by-step party booking form built in a training session.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="pf.st7">Delivered</span></div><span class="pf-more" data-i18n="pf.more_case">Read the case →</span></div>
  </a>
+ <a class="pf-card own" href="/case-metering-sap.html">
+ <div class="pf-shot">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Metering data path: meters to SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">AMR · METERING SYSTEM</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Meters at</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">consumers</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Data</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">concentrators</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Reading</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">collection server</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Integration</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">module</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">metering and billing</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">before: readings moved by hand</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <span class="pf-badge" data-i18n="pf.f_legacy">Before AI · 2009–2020</span>
+ </div>
+ <div class="pf-body"><h3 data-i18n="portfolio.p9.h">Metering system and SAP IS-U integration</h3><p data-i18n="portfolio.p9.p">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.</p><div class="pf-foot"><span class="case-tag">SAP IS-U</span><span class="case-status st-con">2009–2011</span></div><span class="pf-more" data-i18n="pf.more_case">Read the case →</span></div>
+ </a>
  <a class="pf-card own" href="/portfolio.html">
  <div class="pf-shot">
  <img src="/img/portfolio-solo-founder-os.webp" srcset="/img/portfolio-solo-founder-os.webp 640w, /img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="Solo Founder OS">
@@ -685,10 +738,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <div class="grid grid-services">
  <a class="grid-item" href="/consulting.html"><span class="num">01</span><h3 data-i18n="services.s5.h">Consulting</h3><p data-i18n="services.s5.p">An answer to your AI question: whether to automate, where to start, how to assess a vendor proposal.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
  <a class="grid-item" href="/training.html"><span class="num">02</span><h3 data-i18n="services.s6.h">AI Training on Your Tasks</h3><p data-i18n="services.s6.p">Hands-on sessions: you build the solution yourself in ChatGPT, Claude or Claude Code, the consultant guides. The first 30 minutes are free.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="/audit.html"><span class="num">03</span><h3 data-i18n="services.s1.h">AI Audit: before adoption and with AI in place</h3><p data-i18n="services.s1.p">Which tasks to hand to AI, where ordinary automation is enough, what to keep human. Or why AI already in place brings no result.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="/solution-design.html"><span class="num">04</span><h3 data-i18n="services.s2.h">AI Solution Design</h3><p data-i18n="services.s2.p">Which solution fits the company&#x27;s task: options compared from a ready-made service to a custom build, with a recommendation.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="/spec.html"><span class="num">05</span><h3 data-i18n="services.s3.h">AI Specification</h3><p data-i18n="services.s3.p">A document a contractor or an AI agent can build from predictably, with a result that can be checked.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="/implementation.html"><span class="num">06</span><h3 data-i18n="services.s4.h">AI Solution Implementation</h3><p data-i18n="services.s4.p">Automation to a specification: small solutions are built directly, specialists in the field are brought in for larger ones. Acceptance against criteria, support within an agreed scope.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="/workshop.html"><span class="num">03</span><h3 data-i18n="services.s7.h">AI workshop for a team of 2–5 people</h3><p data-i18n="services.s7.p">For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire. From 3,900 zł net.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="/audit.html"><span class="num">04</span><h3 data-i18n="services.s1.h">AI Audit: before adoption and with AI in place</h3><p data-i18n="services.s1.p">Which tasks to hand to AI, where ordinary automation is enough, what to keep human. Or why AI already in place brings no result.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="/solution-design.html"><span class="num">05</span><h3 data-i18n="services.s2.h">AI Solution Design</h3><p data-i18n="services.s2.p">Which solution fits the company&#x27;s task: options compared from a ready-made service to a custom build, with a recommendation.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="/spec.html"><span class="num">06</span><h3 data-i18n="services.s3.h">AI Specification</h3><p data-i18n="services.s3.p">A document a contractor or an AI agent can build from predictably, with a result that can be checked.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="/implementation.html"><span class="num">07</span><h3 data-i18n="services.s4.h">Implementation and implementation oversight</h3><p data-i18n="services.s4.p">Turnkey automation to a specification, or oversight of a contractor the company already has: control of the work against the specification and acceptance against criteria. Specification, control and acceptance stay in one pair of hands.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
  </div>
  <p class="section-more"><a href="/services.html" data-i18n="services.more">All services →</a></p>
  </section>

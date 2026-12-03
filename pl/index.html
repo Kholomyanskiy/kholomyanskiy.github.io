@@ -87,7 +87,7 @@
     },
     {
       "@type": "Service",
-      "name": "Wdrożenie rozwiązania AI",
+      "name": "Wdrożenie i nadzór nad wdrożeniem",
       "provider": {
         "@id": "https://kholomyanskiy.com/#organization"
       }
@@ -113,6 +113,23 @@
           "price": 250,
           "priceCurrency": "PLN",
           "unitCode": "HUR",
+          "valueAddedTaxIncluded": false
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://kholomyanskiy.com/workshop.html#service",
+      "name": "Warsztat AI dla zespołu 2–5 osób",
+      "provider": {
+        "@id": "https://kholomyanskiy.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 3900,
+          "priceCurrency": "PLN",
           "valueAddedTaxIncluded": false
         }
       }
@@ -524,12 +541,12 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <h2 data-i18n="sit.title">Z jakim zadaniem można się zgłosić</h2>
  <p data-i18n="sit.intro">Zadanie jest opisywane tak, aby wynik dało się sprawdzić: co przekazać AI, ile to kosztuje i według jakich kryteriów odebrać pracę. Dotyczy to zarówno nowego wdrożenia, jak i narzędzi, które już kupiono, ale jeszcze nie dają rezultatu.</p>
  <div class="grid sit4">
- <a class="grid-item" href="/pl/audit.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">„Dużo pracy ręcznej i nie wiadomo, co z niej oddać AI”</h3><p data-i18n="sit.c1.p">Audyt procesów: analiza czasu pracy działu i powtarzalnych operacji. Na wyjściu mapa zadań, wyliczenie uwolnionych godzin i priorytety wdrożenia.</p><span class="more" data-i18n="sit.c1.more">Audyt procesów →</span></a>
- <a class="grid-item" href="/pl/audit.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">„AI już wdrożono, ale pracownicy nie mają z niego pożytku”</h3><p data-i18n="sit.c2.p">W firmie jest ChatGPT, firmowy asystent lub wyszukiwanie w dokumentach, ale korzysta się z nich od przypadku do przypadku albo pracownicy używają AI sami, bez zasad. Audyt ustala, dlaczego AI nie daje efektu i co zmienić, oraz wyznacza kryteria, po których widać zmianę.</p><span class="more" data-i18n="sit.c2.more">Audyt, gdy AI już jest →</span></a>
- <a class="grid-item" href="/pl/consulting.html"><span class="num">03</span><h3 data-i18n="sit.c3.h">„Wykonawca proponuje wdrożenie AI, a nie ma kto sprawdzić oferty”</h3><p data-i18n="sit.c3.p">Niezależna ocena oferty: wymagania, koszt, ryzyka, kryteria odbioru. Jeśli praca zostanie zamówiona, specyfikacja i odbiór według niej.</p><span class="more" data-i18n="sit.c3.more">Konsultacje →</span></a>
- <a class="grid-item" href="/pl/training.html"><span class="num">04</span><h3 data-i18n="sit.c4.h">„Chcę sam korzystać z ChatGPT lub Claude w swojej pracy”</h3><p data-i18n="sit.c4.p">Szkolenie AI na Twoich zadaniach: rozwiązanie budujesz sam na własnych materiałach, konsultant prowadzi.</p><span class="more" data-i18n="sit.c4.more">Szkolenie →</span></a>
+ <a class="grid-item" href="/pl/training.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">„Chcę, żeby ChatGPT albo Claude robił część mojej pracy”</h3><p data-i18n="sit.c1.p">Szkolenie AI na Twoich zadaniach: sesja 60 lub 90 minut, po sesji działające narzędzie. 250 zł/h netto.</p><span class="more" data-i18n="sit.c1.more">Szkolenie →</span></a>
+ <a class="grid-item" href="/pl/workshop.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">„Kilka osób w zespole robi to samo, każdy korzysta z AI po swojemu”</h3><p data-i18n="sit.c2.p">Warsztat dla 2–5 osób na zadaniach zespołu. Wynik: wspólna biblioteka instrukcji. Od 3 900 zł netto.</p><span class="more" data-i18n="sit.c2.more">Warsztat dla zespołu →</span></a>
+ <a class="grid-item" href="/pl/audit.html"><span class="num">03</span><h3 data-i18n="sit.c4.h">„Dużo pracy ręcznej albo AI już jest, a nie daje efektu”</h3><p data-i18n="sit.c4.p">Audyt procesów: analiza czasu pracy działu i powtarzalnych operacji albo ustalenie, dlaczego wdrożone AI nie daje efektu. Na wyjściu mapa zadań, wyliczenie uwolnionych godzin i priorytety.</p><span class="more" data-i18n="sit.c4.more">Audyt AI →</span></a>
+ <a class="grid-item" href="/pl/consulting.html"><span class="num">04</span><h3 data-i18n="sit.c3.h">„Wykonawca proponuje wdrożenie AI, a nie ma kto sprawdzić oferty”</h3><p data-i18n="sit.c3.p">Niezależna ocena oferty: wymagania, koszt, ryzyka, kryteria odbioru. Jeśli praca zostanie zamówiona, specyfikacja i odbiór według niej.</p><span class="more" data-i18n="sit.c3.more">Konsultacje →</span></a>
  </div>
- <p class="section-more"><a href="/pl/services.html" data-i18n="sit.more">Wszystkie sześć usług →</a></p>
+ <p class="section-more"><a href="/pl/services.html" data-i18n="sit.more">Wszystkie siedem usług →</a></p>
  </section>
 
  <section id="experience">
@@ -660,6 +677,42 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="pf-body"><h3 data-i18n="portfolio.p7.h">Formularz rezerwacji</h3><p data-i18n="portfolio.p7.p">Rezerwacja urodzin krok po kroku, zbudowana na sesji szkoleniowej.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="pf.st7">Przekazano</span></div><span class="pf-more" data-i18n="pf.more_case">Czytaj case →</span></div>
  </a>
+ <a class="pf-card own" href="/pl/case-metering-sap.html">
+ <div class="pf-shot">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Droga danych pomiarowych: od liczników do SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">AMR · SYSTEM ODCZYTU</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Liczniki</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">u odbiorców</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Koncentratory</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">danych</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Serwer</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">odczytów</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Moduł</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">integracji</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">pomiary i rozliczenia</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">wcześniej: odczyty przenoszone ręcznie</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <span class="pf-badge" data-i18n="pf.f_legacy">Przed AI · 2009–2020</span>
+ </div>
+ <div class="pf-body"><h3 data-i18n="portfolio.p9.h">System pomiaru energii i integracja z SAP IS-U</h3><p data-i18n="portfolio.p9.p">Zdalny odczyt liczników u odbiorców domowych i moduł, który przekazuje dane do SAP IS-U zamiast ręcznego eksportu.</p><div class="pf-foot"><span class="case-tag">SAP IS-U</span><span class="case-status st-con">2009–2011</span></div><span class="pf-more" data-i18n="pf.more_case">Czytaj case →</span></div>
+ </a>
  <a class="pf-card own" href="/pl/portfolio.html">
  <div class="pf-shot">
  <img src="/img/portfolio-solo-founder-os.webp" srcset="/img/portfolio-solo-founder-os.webp 640w, /img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="Solo Founder OS">
@@ -685,10 +738,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <div class="grid grid-services">
  <a class="grid-item" href="/pl/consulting.html"><span class="num">01</span><h3 data-i18n="services.s5.h">Konsultacje</h3><p data-i18n="services.s5.p">Odpowiedź na pytanie o AI: czy automatyzować, od czego zacząć, jak ocenić ofertę wykonawcy.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
  <a class="grid-item" href="/pl/training.html"><span class="num">02</span><h3 data-i18n="services.s6.h">Szkolenie AI na Twoich zadaniach</h3><p data-i18n="services.s6.p">Sesje praktyczne: rozwiązanie budujesz sam w ChatGPT, Claude lub Claude Code, konsultant prowadzi. Pierwsze 30 minut bezpłatnie.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
- <a class="grid-item" href="/pl/audit.html"><span class="num">03</span><h3 data-i18n="services.s1.h">Audyt AI: przed wdrożeniem i gdy AI już jest</h3><p data-i18n="services.s1.p">Które zadania oddać AI, gdzie wystarczy zwykła automatyzacja, co zostawić ludziom. Albo dlaczego wdrożone AI nie daje efektu.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
- <a class="grid-item" href="/pl/solution-design.html"><span class="num">04</span><h3 data-i18n="services.s2.h">Projektowanie rozwiązań AI</h3><p data-i18n="services.s2.p">Jakie rozwiązanie wybrać do zadania firmy: porównanie wariantów od gotowej usługi po własne oprogramowanie i rekomendacja.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
- <a class="grid-item" href="/pl/spec.html"><span class="num">05</span><h3 data-i18n="services.s3.h">Specyfikacja AI</h3><p data-i18n="services.s3.p">Dokument, na podstawie którego wykonawca lub agent AI buduje rozwiązanie przewidywalnie, z wynikiem możliwym do sprawdzenia.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
- <a class="grid-item" href="/pl/implementation.html"><span class="num">06</span><h3 data-i18n="services.s4.h">Wdrożenie rozwiązania AI</h3><p data-i18n="services.s4.p">Automatyzacja według specyfikacji: małe rozwiązania wykonywane samodzielnie, do większych angażowani są specjaliści z danej dziedziny. Odbiór według kryteriów, wsparcie w uzgodnionym zakresie.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
+ <a class="grid-item" href="/pl/workshop.html"><span class="num">03</span><h3 data-i18n="services.s7.h">Warsztat AI dla zespołu 2–5 osób</h3><p data-i18n="services.s7.p">Dla małej firmy, w której kilka osób wykonuje podobne zadania: zapytania, oferty, dokumenty, rekrutację. Najpierw 45 minut rozmowy z osobą odpowiedzialną za zespół i krótka ankieta. Od 3 900 zł netto.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
+ <a class="grid-item" href="/pl/audit.html"><span class="num">04</span><h3 data-i18n="services.s1.h">Audyt AI: przed wdrożeniem i gdy AI już jest</h3><p data-i18n="services.s1.p">Które zadania oddać AI, gdzie wystarczy zwykła automatyzacja, co zostawić ludziom. Albo dlaczego wdrożone AI nie daje efektu.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
+ <a class="grid-item" href="/pl/solution-design.html"><span class="num">05</span><h3 data-i18n="services.s2.h">Projektowanie rozwiązań AI</h3><p data-i18n="services.s2.p">Jakie rozwiązanie wybrać do zadania firmy: porównanie wariantów od gotowej usługi po własne oprogramowanie i rekomendacja.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
+ <a class="grid-item" href="/pl/spec.html"><span class="num">06</span><h3 data-i18n="services.s3.h">Specyfikacja AI</h3><p data-i18n="services.s3.p">Dokument, na podstawie którego wykonawca lub agent AI buduje rozwiązanie przewidywalnie, z wynikiem możliwym do sprawdzenia.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
+ <a class="grid-item" href="/pl/implementation.html"><span class="num">07</span><h3 data-i18n="services.s4.h">Wdrożenie i nadzór nad wdrożeniem</h3><p data-i18n="services.s4.p">Automatyzacja według specyfikacji pod klucz albo nadzór nad wykonawcą, którego firma już ma: kontrola prac według specyfikacji i odbiór według kryteriów. Specyfikacja, kontrola i odbiór pozostają w jednych rękach.</p><span class="more" data-i18n="services.more_card">Szczegóły →</span></a>
  </div>
  <p class="section-more"><a href="/pl/services.html" data-i18n="services.more">Wszystkie usługi →</a></p>
  </section>

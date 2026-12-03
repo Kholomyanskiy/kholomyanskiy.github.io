@@ -87,7 +87,7 @@
     },
     {
       "@type": "Service",
-      "name": "Внедрение AI-решения",
+      "name": "Внедрение и надзор за внедрением",
       "provider": {
         "@id": "https://kholomyanskiy.com/#organization"
       }
@@ -113,6 +113,23 @@
           "price": 250,
           "priceCurrency": "PLN",
           "unitCode": "HUR",
+          "valueAddedTaxIncluded": false
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://kholomyanskiy.com/workshop.html#service",
+      "name": "Практикум ИИ для команды 2–5 человек",
+      "provider": {
+        "@id": "https://kholomyanskiy.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 3900,
+          "priceCurrency": "PLN",
           "valueAddedTaxIncluded": false
         }
       }
@@ -524,12 +541,12 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <h2 data-i18n="sit.title">С какой задачей можно обратиться</h2>
  <p data-i18n="sit.intro">Задача описывается так, чтобы результат можно было проверить: что отдать ИИ, сколько это стоит и по каким критериям принимать работу. Это касается и нового внедрения, и инструментов, которые уже куплены, но пока не дают результата.</p>
  <div class="grid sit4">
- <a class="grid-item" href="/ru/audit.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">«Много ручной работы, и непонятно, что из неё отдать ИИ»</h3><p data-i18n="sit.c1.p">Аудит процессов: разбор рабочего времени отдела и повторяющихся операций. На выходе карта задач, расчёт высвобождаемых часов и приоритеты внедрения.</p><span class="more" data-i18n="sit.c1.more">Аудит процессов →</span></a>
- <a class="grid-item" href="/ru/audit.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">«ИИ уже внедрили, а сотрудники не получают от него пользы»</h3><p data-i18n="sit.c2.p">В компании есть ChatGPT, корпоративный помощник или поиск по документам, но им пользуются от случая к случаю, или сотрудники работают в ИИ сами, без правил. Аудит выясняет, почему ИИ не даёт результата и что изменить, и задаёт критерии, по которым видно изменение.</p><span class="more" data-i18n="sit.c2.more">Аудит, когда ИИ уже есть →</span></a>
- <a class="grid-item" href="/ru/consulting.html"><span class="num">03</span><h3 data-i18n="sit.c3.h">«Подрядчик предлагает внедрить ИИ, а проверить предложение некому»</h3><p data-i18n="sit.c3.p">Независимая оценка предложения: требования, стоимость, риски, критерии приёмки. Если работу заказывать, спецификация и приёмка по ней.</p><span class="more" data-i18n="sit.c3.more">Консультации →</span></a>
- <a class="grid-item" href="/ru/training.html"><span class="num">04</span><h3 data-i18n="sit.c4.h">«Хочется самому применять ChatGPT или Claude в своей работе»</h3><p data-i18n="sit.c4.p">Обучение на задачах: решение вы строите сами на своих материалах, консультант ведёт.</p><span class="more" data-i18n="sit.c4.more">Обучение →</span></a>
+ <a class="grid-item" href="/ru/training.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">«Хочу, чтобы ChatGPT или Claude делал часть моей работы»</h3><p data-i18n="sit.c1.p">Обучение на ваших задачах: сессия 60 или 90 минут, после сессии работающий инструмент. 250 zł/час нетто.</p><span class="more" data-i18n="sit.c1.more">Обучение →</span></a>
+ <a class="grid-item" href="/ru/workshop.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">«Несколько человек в команде делают одно и то же, каждый пользуется ИИ по-своему»</h3><p data-i18n="sit.c2.p">Практикум для 2–5 человек на задачах команды. Результат: общая библиотека инструкций. От 3 900 zł нетто.</p><span class="more" data-i18n="sit.c2.more">Практикум для команды →</span></a>
+ <a class="grid-item" href="/ru/audit.html"><span class="num">03</span><h3 data-i18n="sit.c4.h">«Много ручной работы, или ИИ уже есть, а пользы нет»</h3><p data-i18n="sit.c4.p">Аудит процессов: разбор рабочего времени отдела и повторяющихся операций или выяснение, почему внедрённый ИИ не даёт эффекта. На выходе карта задач, расчёт высвобождаемых часов и приоритеты.</p><span class="more" data-i18n="sit.c4.more">Аудит ИИ →</span></a>
+ <a class="grid-item" href="/ru/consulting.html"><span class="num">04</span><h3 data-i18n="sit.c3.h">«Подрядчик предлагает внедрить ИИ, а проверить предложение некому»</h3><p data-i18n="sit.c3.p">Независимая оценка предложения: требования, стоимость, риски, критерии приёмки. Если работу заказывать, спецификация и приёмка по ней.</p><span class="more" data-i18n="sit.c3.more">Консультации →</span></a>
  </div>
- <p class="section-more"><a href="/ru/services.html" data-i18n="sit.more">Все шесть услуг →</a></p>
+ <p class="section-more"><a href="/ru/services.html" data-i18n="sit.more">Все семь услуг →</a></p>
  </section>
 
  <section id="experience">
@@ -660,6 +677,42 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="pf-body"><h3 data-i18n="portfolio.p7.h">Форма записи</h3><p data-i18n="portfolio.p7.p">Пошаговая заявка на детский праздник, собрана на сессии обучения.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="pf.st7">Передано</span></div><span class="pf-more" data-i18n="pf.more_case">Читать кейс →</span></div>
  </a>
+ <a class="pf-card own" href="/ru/case-metering-sap.html">
+ <div class="pf-shot">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Путь данных учёта: от счётчиков до SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">АСКУЭ · AMR</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Счётчики</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">у потребителей</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Концентраторы</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">(УСПД)</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Сервер сбора</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">показаний</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Модуль</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">интеграции</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">учёт и расчёты</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">раньше: показания переносились вручную</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <span class="pf-badge" data-i18n="pf.f_legacy">До ИИ · 2009–2020</span>
+ </div>
+ <div class="pf-body"><h3 data-i18n="portfolio.p9.h">АСКУЭ и интеграция с SAP IS-U</h3><p data-i18n="portfolio.p9.p">Система учёта электроэнергии у бытовых потребителей и модуль, который передаёт её данные в SAP IS-U вместо ручной выгрузки.</p><div class="pf-foot"><span class="case-tag">SAP IS-U</span><span class="case-status st-con">2009–2011</span></div><span class="pf-more" data-i18n="pf.more_case">Читать кейс →</span></div>
+ </a>
  <a class="pf-card own" href="/ru/portfolio.html">
  <div class="pf-shot">
  <img src="/img/portfolio-solo-founder-os.webp" srcset="/img/portfolio-solo-founder-os.webp 640w, /img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="Solo Founder OS">
@@ -685,10 +738,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <div class="grid grid-services">
  <a class="grid-item" href="/ru/consulting.html"><span class="num">01</span><h3 data-i18n="services.s5.h">Консультации</h3><p data-i18n="services.s5.p">Ответ на вопрос об ИИ: стоит ли автоматизировать, с чего начать, как оценить предложение подрядчика.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
  <a class="grid-item" href="/ru/training.html"><span class="num">02</span><h3 data-i18n="services.s6.h">Обучение на ваших задачах</h3><p data-i18n="services.s6.p">Практические сессии: решение вы строите сами в ChatGPT, Claude или Claude Code, консультант ведёт. Первые 30 минут бесплатно.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
- <a class="grid-item" href="/ru/audit.html"><span class="num">03</span><h3 data-i18n="services.s1.h">Аудит ИИ: до внедрения и когда ИИ уже есть</h3><p data-i18n="services.s1.p">Какие задачи передать ИИ, где хватит обычной автоматизации, что оставить людям. Или почему уже внедрённый ИИ не даёт результата.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
- <a class="grid-item" href="/ru/solution-design.html"><span class="num">04</span><h3 data-i18n="services.s2.h">Проектирование AI-решений</h3><p data-i18n="services.s2.p">Какое решение выбрать под задачу фирмы: сравнение вариантов от готового сервиса до своей разработки и рекомендация.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
- <a class="grid-item" href="/ru/spec.html"><span class="num">05</span><h3 data-i18n="services.s3.h">AI-спецификация (ТЗ для ИИ)</h3><p data-i18n="services.s3.p">Документ, по которому подрядчик или ИИ-агент строит решение предсказуемо, с проверяемым результатом.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
- <a class="grid-item" href="/ru/implementation.html"><span class="num">06</span><h3 data-i18n="services.s4.h">Внедрение AI-решения</h3><p data-i18n="services.s4.p">Автоматизация по спецификации: небольшие решения делаются самостоятельно, для крупных привлекаются профильные специалисты. Приёмка по критериям, сопровождение в согласованном объёме.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
+ <a class="grid-item" href="/ru/workshop.html"><span class="num">03</span><h3 data-i18n="services.s7.h">Практикум ИИ для команды 2–5 человек</h3><p data-i18n="services.s7.p">Для небольшой фирмы, где несколько человек делают похожие задачи: запросы, предложения, документы, подбор персонала. Сначала 45 минут разговора с руководителем команды и короткая анкета. От 3 900 zł нетто.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
+ <a class="grid-item" href="/ru/audit.html"><span class="num">04</span><h3 data-i18n="services.s1.h">Аудит ИИ: до внедрения и когда ИИ уже есть</h3><p data-i18n="services.s1.p">Какие задачи передать ИИ, где хватит обычной автоматизации, что оставить людям. Или почему уже внедрённый ИИ не даёт результата.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
+ <a class="grid-item" href="/ru/solution-design.html"><span class="num">05</span><h3 data-i18n="services.s2.h">Проектирование AI-решений</h3><p data-i18n="services.s2.p">Какое решение выбрать под задачу фирмы: сравнение вариантов от готового сервиса до своей разработки и рекомендация.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
+ <a class="grid-item" href="/ru/spec.html"><span class="num">06</span><h3 data-i18n="services.s3.h">AI-спецификация (ТЗ для ИИ)</h3><p data-i18n="services.s3.p">Документ, по которому подрядчик или ИИ-агент строит решение предсказуемо, с проверяемым результатом.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
+ <a class="grid-item" href="/ru/implementation.html"><span class="num">07</span><h3 data-i18n="services.s4.h">Внедрение и надзор за внедрением</h3><p data-i18n="services.s4.p">Автоматизация по спецификации под ключ или надзор за подрядчиком, который у фирмы уже есть: контроль работ по спецификации и приёмка по критериям. Спецификация, контроль и приёмка остаются в одних руках.</p><span class="more" data-i18n="services.more_card">Подробнее →</span></a>
  </div>
  <p class="section-more"><a href="/ru/services.html" data-i18n="services.more">Все услуги →</a></p>
  </section>

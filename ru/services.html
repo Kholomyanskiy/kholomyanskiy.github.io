@@ -278,13 +278,13 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   <p class="sub" data-i18n="page.sub">Внедрение ИИ со стороны заказчика: сначала понять, где автоматизация окупится, затем поставить задачу так, чтобы подрядчик построил то, что нужно. Каждый этап заказывается отдельно и заканчивается документом или результатом, который можно проверить.</p>
   <nav class="route">
   <span class="k" data-i18n="route.start">Начать</span>
-  <div class="route-in"><a href="#consulting"><span data-i18n="route.consulting">Консультация</span></a><a href="#training"><span data-i18n="route.training">Обучение</span></a></div>
+  <div class="route-in"><a href="#consulting"><span data-i18n="route.consulting">Консультация</span></a><a href="#training"><span data-i18n="route.training">Обучение</span></a><a href="#workshop"><span data-i18n="route.workshop">Практикум</span></a></div>
   <div class="route-br"></div>
   <ol class="route-chain">
-  <li><span class="lbl"><span class="k" data-i18n="route.project">Проект</span><span class="num">03</span></span><a href="#audit" data-i18n="route.audit">Аудит</a></li>
-  <li><span class="lbl"><span class="num">04</span></span><a href="#design" data-i18n="route.design">Проектирование</a></li>
-  <li><span class="lbl"><span class="num">05</span></span><a href="#spec" data-i18n="route.spec">Спецификация</a></li>
-  <li><span class="lbl"><span class="num">06</span></span><a href="#automation" data-i18n="route.automation">Внедрение</a></li>
+  <li><span class="lbl"><span class="k" data-i18n="route.project">Проект</span><span class="num">04</span></span><a href="#audit" data-i18n="route.audit">Аудит</a></li>
+  <li><span class="lbl"><span class="num">05</span></span><a href="#design" data-i18n="route.design">Проектирование</a></li>
+  <li><span class="lbl"><span class="num">06</span></span><a href="#spec" data-i18n="route.spec">Спецификация</a></li>
+  <li><span class="lbl"><span class="num">07</span></span><a href="#automation" data-i18n="route.automation">Внедрение</a></li>
   </ol>
   </nav>
  </div>
@@ -312,8 +312,8 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  <div class="svc-block">
  <span class="svc-num" data-i18n="s6.num">УСЛУГА 02</span>
  <h3 data-i18n="s6.h">Обучение на ваших задачах</h3>
- <p data-i18n="s6.p1">Индивидуальные сессии для специалистов и небольших команд. Участник работает над своей задачей из работы и сам строит решение, консультант ведёт и объясняет.</p>
- <p data-i18n="s6.p2">План встреч составляется под задачу участника. Число сессий оценивается на бесплатном звонке.</p>
+ <p data-i18n="s6.p1">Индивидуальные сессии для специалистов. Участник работает над своей задачей из работы и сам строит решение, консультант ведёт и объясняет.</p>
+ <p data-i18n="s6.p2">План встреч составляется под задачу участника. На бесплатном звонке выбираются задачи, решение собирается на платной сессии.</p>
  <span class="svc-price" data-i18n="s6.price">Сессия 250 zł/час</span>
  <span class="svc-num" data-i18n="price.net">Цены указаны без НДС (нетто).</span>
  <div class="svc-cta">
@@ -323,10 +323,25 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  </section>
 
- <section id="audit">
+ <section id="workshop">
  <span class="secnum">03</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s1.num">УСЛУГА 03</span>
+ <span class="svc-num" data-i18n="s7.num">УСЛУГА 03</span>
+ <h3 data-i18n="s7.h">Практикум ИИ для команды 2–5 человек</h3>
+ <p data-i18n="s7.p1">Для небольшой фирмы, где несколько человек делают похожие задачи: запросы, предложения, документы, подбор персонала. Сначала 45 минут разговора с руководителем команды и короткая анкета.</p>
+ <span class="svc-price" data-i18n="s7.price">От 3 900 zł</span>
+ <span class="svc-num" data-i18n="price.net">Цены указаны без НДС (нетто).</span>
+ <div class="svc-cta">
+ <a class="primary" href="/ru/workshop.html" data-i18n="s6.cta2">Подробнее и цены →</a>
+ <a class="secondary" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="s5.cta1">Записаться →</a>
+ </div>
+ </div>
+ </section>
+
+ <section id="audit">
+ <span class="secnum">04</span>
+ <div class="svc-block">
+ <span class="svc-num" data-i18n="s1.num">УСЛУГА 04</span>
  <h3 data-i18n="s1.h">Аудит ИИ: до внедрения и когда ИИ уже есть</h3>
  <p data-i18n="s1.p1">Два сценария: ИИ ещё нет и непонятно, какие задачи ему передать, или ИИ уже есть, а результата нет. Данные берутся из реальной работы людей: что делают, как часто, сколько это занимает.</p>
  <p data-i18n="s1.p2">По каждой задаче вывод с объяснением: передать ИИ, хватит обычной автоматизации, оставить людям или сначала навести порядок в процессе. Результат: карта задач, расчёт эффекта там, где работа замерена, и порядок шагов.</p>
@@ -340,9 +355,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="design">
- <span class="secnum">04</span>
+ <span class="secnum">05</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s2.num">УСЛУГА 04</span>
+ <span class="svc-num" data-i18n="s2.num">УСЛУГА 05</span>
  <h3 data-i18n="s2.h">Проектирование AI-решений</h3>
  <p data-i18n="s2.p1">Для фирмы, которая знает задачу, но не знает, каким решением её закрыть. Обследование, сравнение вариантов от готового сервиса до своей разработки, рекомендация с обоснованием.</p>
  <p data-i18n="s2.p2">Результат: концепция решения. Если нужна разработка, в ней порядок внедрения и оценка сложности.</p>
@@ -356,9 +371,9 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="spec">
- <span class="secnum">05</span>
+ <span class="secnum">06</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s3.num">УСЛУГА 05</span>
+ <span class="svc-num" data-i18n="s3.num">УСЛУГА 06</span>
  <h3 data-i18n="s3.h">Проектирование требований для внедрения (AI-спецификация/ТЗ)</h3>
  <p data-i18n="s3.p1">Точное техническое задание для конкретной задачи по методологии ANSS: что на входе, что на выходе, по каким правилам, что машине нельзя делать никогда.</p>
  <p data-i18n="s3.p2">С такой спецификацией задачу можно передать в разработку или настроить самостоятельно, и поведение системы становится предсказуемым.</p>
@@ -371,11 +386,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </section>
 
  <section id="automation">
- <span class="secnum">06</span>
+ <span class="secnum">07</span>
  <div class="svc-block">
- <span class="svc-num" data-i18n="s4.num">УСЛУГА 06</span>
- <h3 data-i18n="s4.h">Внедрение AI-решения</h3>
- <p data-i18n="s4.p1">Разработка, настройка и запуск автоматизации по спецификации: интеграции CRM, почты, мессенджеров и внутренних систем, сценарии с ИИ и без. Приёмка по критериям, сопровождение после запуска.</p>
+ <span class="svc-num" data-i18n="s4.num">УСЛУГА 07</span>
+ <h3 data-i18n="s4.h">Внедрение и надзор за внедрением</h3>
+ <p data-i18n="s4.p1">Автоматизация по спецификации под ключ или надзор за подрядчиком, который у фирмы уже есть: контроль работ по спецификации и приёмка по критериям. Спецификация, контроль и приёмка остаются в одних руках.</p>
  <div class="tiers">
  <div class="tier">
  <span class="tier-name" data-i18n="s4.t1.name">Простая</span>
@@ -419,7 +434,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-4"><span data-i18n="faq.q4.h">С какими инструментами вы работаете?</span><span class="acc-plus">+</span></button>
- <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="faq.q4.p">Claude, Claude Code, n8n, прямые интеграции через API моделей. Набор инструментов подбирается под задачу.</div></div>
+ <div class="acc-body" id="acc-4"><div class="acc-body-inner" data-i18n="faq.q4.p">Claude, Claude Code, прямые интеграции через API моделей. Набор инструментов подбирается под задачу.</div></div>
  </div>
  <div class="acc-item">
  <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-5"><span data-i18n="faq.q5.h">Цены окончательные?</span><span class="acc-plus">+</span></button>

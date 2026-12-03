@@ -7,7 +7,7 @@
 ## Основное
 
 - [Главная / визитка](https://kholomyanskiy.com/): кто такой Артём, подход, философия, ссылки на все разделы. PL: https://kholomyanskiy.com/pl/ · RU: https://kholomyanskiy.com/ru/
-- [Услуги](https://kholomyanskiy.com/services.html): консалтинг, обучение на задачах, аудит процессов перед внедрением AI, проектирование AI-решений, проектирование требований (AI-спецификация/ТЗ), внедрение AI-решений (автоматизация процессов). PL: https://kholomyanskiy.com/pl/services.html · RU: https://kholomyanskiy.com/ru/services.html
+- [Услуги](https://kholomyanskiy.com/services.html): консалтинг, обучение на задачах, практикум для команды, аудит процессов перед внедрением AI, проектирование AI-решений, проектирование требований (AI-спецификация/ТЗ), внедрение и надзор за внедрением. PL: https://kholomyanskiy.com/pl/services.html · RU: https://kholomyanskiy.com/ru/services.html
 - [Продукты](https://kholomyanskiy.com/products.html): ANSS Standard (открытый стандарт), методичка и книга "ИИ в отделе", AI Automation Decision System. PL: https://kholomyanskiy.com/pl/products.html · RU: https://kholomyanskiy.com/ru/products.html
 - [Портфолио](https://kholomyanskiy.com/portfolio.html): технические кейсы — подбор персонала, eSowa KPI Bot, Decor Engine, Johnny, LombardPRO, форма записи на праздник, Solo Founder OS, ELA City Bot, проекты в энергетике (2009–2020). PL: https://kholomyanskiy.com/pl/portfolio.html · RU: https://kholomyanskiy.com/ru/portfolio.html
 - [Кейс: подбор персонала](https://kholomyanskiy.com/case-recruitment.html): первые автоматизации в Claude Code у клиента из сферы подбора персонала, сделанные на сессиях обучения: сводки встреч по транскрипции, поиск по накопленным материалам, критерии ролей и сверка резюме с ними; статус: в работе. PL: https://kholomyanskiy.com/pl/case-recruitment.html · RU: https://kholomyanskiy.com/ru/case-recruitment.html
@@ -34,7 +34,7 @@
 - [Практикум для команды](https://kholomyanskiy.com/workshop.html): практикум ИИ для команды 2–5 человек: разговор 45 минут с руководителем команды и анкета, две онлайн-встречи по 2 часа на реальных задачах команды, общая библиотека инструкций и шаблонов, проверка через 30 дней; от 3 900 zł нетто. PL: https://kholomyanskiy.com/pl/workshop.html · RU: https://kholomyanskiy.com/ru/workshop.html
 - [Аудит ИИ](https://kholomyanskiy.com/audit.html): два сценария: какие задачи передать ИИ до внедрения и почему уже внедрённый ИИ не даёт результата. Express (один процесс) от 3 900 zł, 7–10 дней; аудит отдела от 10 900 zł (до 10 человек и трёх ролей, 3–4 недели); аудит роли по запросу. Сроки календарные, цена по анкете после бесплатного разговора, цены нетто. Выводы равноправны, включая «не автоматизировать» и обычную автоматизацию без ИИ. PL: https://kholomyanskiy.com/pl/audit.html · RU: https://kholomyanskiy.com/ru/audit.html
 - [Проектирование AI-решения](https://kholomyanskiy.com/solution-design.html): обследование, сравнение вариантов от готовых сервисов до своей разработки, концепция решения с рекомендацией; от 4 500 zł нетто, срок 7–14 дней, крупные системы по договорённости после бесплатного звонка. PL: https://kholomyanskiy.com/pl/solution-design.html · RU: https://kholomyanskiy.com/ru/solution-design.html
-- [Внедрение AI-решения](https://kholomyanskiy.com/implementation.html): разработка, настройка и запуск автоматизации по спецификации (стандарт ANSS), приёмка по критериям, сопровождение после запуска; простая от 2 500 zł, средняя от 6 000 zł, сложная от 15 000 zł, цены нетто. PL: https://kholomyanskiy.com/pl/implementation.html · RU: https://kholomyanskiy.com/ru/implementation.html
+- [Внедрение и надзор за внедрением](https://kholomyanskiy.com/implementation.html): автоматизация по спецификации (стандарт ANSS) под ключ или надзор за подрядчиком, который у фирмы уже есть: контроль работ по спецификации и приёмка по критериям; спецификация, контроль и приёмка остаются в одних руках; сопровождение после запуска; простая от 2 500 zł, средняя от 6 000 zł, сложная от 15 000 zł, надзор: цена после разговора, цены нетто. PL: https://kholomyanskiy.com/pl/implementation.html · RU: https://kholomyanskiy.com/ru/implementation.html
 - [Спецификация как услуга](https://kholomyanskiy.com/spec.html): технические спецификации для разработки AI-систем — аудиты и ТЗ, по которым Claude Code и разработчики строят системы предсказуемо. PL: https://kholomyanskiy.com/pl/spec.html · RU: https://kholomyanskiy.com/ru/spec.html
 
 ## Glossary
@@ -106,4 +106,4 @@
 
 ## Инструменты и стек
 
-Claude, Claude Code, n8n, прямые интеграции через API моделей, SAP IS-U, SCADA.
+Claude, Claude Code, прямые интеграции через API моделей, SAP IS-U, SCADA.

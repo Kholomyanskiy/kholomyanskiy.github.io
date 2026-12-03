@@ -54,6 +54,7 @@
  { "@type": "Service", "name": "$t:services.s4.h", "provider": { "@id": "https://kholomyanskiy.com/#organization" } },
  { "@type": "Service", "name": "$t:services.s5.h", "provider": { "@id": "https://kholomyanskiy.com/#organization" } },
  { "@type": "Service", "@id": "https://kholomyanskiy.com/training.html#service", "name": "$t:services.s6.h", "provider": { "@id": "https://kholomyanskiy.com/#organization" }, "offers": { "@type": "Offer", "priceSpecification": { "@type": "UnitPriceSpecification", "price": 250, "priceCurrency": "PLN", "unitCode": "HUR", "valueAddedTaxIncluded": false } } },
+ { "@type": "Service", "@id": "https://kholomyanskiy.com/workshop.html#service", "name": "$t:services.s7.h", "provider": { "@id": "https://kholomyanskiy.com/#organization" }, "offers": { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "minPrice": 3900, "priceCurrency": "PLN", "valueAddedTaxIncluded": false } } },
  {
  "@type": "Person",
  "@id": "https://kholomyanskiy.com/#person",
@@ -288,12 +289,12 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  <h2 data-i18n="sit.title">What you can come with</h2>
  <p data-i18n="sit.intro">The task is described so that the result can be checked: what to hand over to AI, what it costs and by which criteria to accept the work. This applies both to a new implementation and to tools that have already been bought but are not yet delivering results.</p>
  <div class="grid sit4">
- <a class="grid-item" href="audit.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">&quot;Lots of manual work, and it is unclear what to hand over to AI&quot;</h3><p data-i18n="sit.c1.p">Process audit: an analysis of the department's working time and repetitive operations. The output is a task map, a calculation of freed-up hours and implementation priorities.</p><span class="more" data-i18n="sit.c1.more">Process audit →</span></a>
- <a class="grid-item" href="audit.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">&quot;AI is already in place, but employees get little benefit from it&quot;</h3><p data-i18n="sit.c2.p">The company has ChatGPT, a corporate assistant or document search, but people use them only now and then, or employees use AI on their own without rules. The audit finds out why AI brings no result and what to change, and sets criteria that show the change.</p><span class="more" data-i18n="sit.c2.more">Audit when AI is already in place →</span></a>
- <a class="grid-item" href="consulting.html"><span class="num">03</span><h3 data-i18n="sit.c3.h">&quot;A contractor offers to implement AI, and there is no one to check the offer&quot;</h3><p data-i18n="sit.c3.p">An independent assessment of the offer: requirements, cost, risks, acceptance criteria. If the work is ordered, a specification and acceptance against it.</p><span class="more" data-i18n="sit.c3.more">Consulting →</span></a>
- <a class="grid-item" href="training.html"><span class="num">04</span><h3 data-i18n="sit.c4.h">&quot;I want to use ChatGPT or Claude in my own work&quot;</h3><p data-i18n="sit.c4.p">AI training on your own tasks: you build the solution yourself on your own materials, the consultant guides.</p><span class="more" data-i18n="sit.c4.more">Training →</span></a>
+ <a class="grid-item" href="training.html"><span class="num">01</span><h3 data-i18n="sit.c1.h">&quot;I want ChatGPT or Claude to do part of my work&quot;</h3><p data-i18n="sit.c1.p">Training on your own tasks: a 60- or 90-minute session, after it a working tool. 250 zł/h net.</p><span class="more" data-i18n="sit.c1.more">Training →</span></a>
+ <a class="grid-item" href="workshop.html"><span class="num">02</span><h3 data-i18n="sit.c2.h">&quot;Several people on the team do the same thing, each uses AI in their own way&quot;</h3><p data-i18n="sit.c2.p">A workshop for 2–5 people on the team's tasks. Result: a shared library of instructions. From 3,900 zł net.</p><span class="more" data-i18n="sit.c2.more">Team workshop →</span></a>
+ <a class="grid-item" href="audit.html"><span class="num">03</span><h3 data-i18n="sit.c4.h">&quot;Lots of manual work, or AI is already in place but brings no result&quot;</h3><p data-i18n="sit.c4.p">Process audit: an analysis of the department's working time and repetitive operations, or finding out why the AI already in place brings no result. The output is a task map, a calculation of freed-up hours and priorities.</p><span class="more" data-i18n="sit.c4.more">AI audit →</span></a>
+ <a class="grid-item" href="consulting.html"><span class="num">04</span><h3 data-i18n="sit.c3.h">&quot;A contractor offers to implement AI, and there is no one to check the offer&quot;</h3><p data-i18n="sit.c3.p">An independent assessment of the offer: requirements, cost, risks, acceptance criteria. If the work is ordered, a specification and acceptance against it.</p><span class="more" data-i18n="sit.c3.more">Consulting →</span></a>
  </div>
- <p class="section-more"><a href="services.html" data-i18n="sit.more">All six services →</a></p>
+ <p class="section-more"><a href="services.html" data-i18n="sit.more">All seven services →</a></p>
  </section>
 
  <section id="experience">
@@ -586,6 +587,108 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  </div>
  <div class="pf-body"><h3 data-i18n="portfolio.p7.h">Booking form</h3><p data-i18n="portfolio.p7.p">A step-by-step party booking form built in a training session.</p><div class="pf-foot"><span class="case-tag">HTML</span><span class="case-status st-ok" data-i18n="pf.st7">Delivered</span></div><span class="pf-more" data-i18n="pf.more_case">Read the case →</span></div>
  </a>
+ <a class="pf-card own" href="case-metering-sap.html">
+ <div class="pf-shot">
+ <!-- @lang en -->
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Metering data path: meters to SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">AMR · METERING SYSTEM</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Meters at</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">consumers</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Data</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">concentrators</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Reading</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">collection server</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Integration</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">module</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">metering and billing</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">before: readings moved by hand</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <!-- @endlang -->
+ <!-- @lang pl -->
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Droga danych pomiarowych: od liczników do SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">AMR · SYSTEM ODCZYTU</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Liczniki</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">u odbiorców</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Koncentratory</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">danych</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Serwer</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">odczytów</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Moduł</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">integracji</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">pomiary i rozliczenia</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">wcześniej: odczyty przenoszone ręcznie</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <!-- @endlang -->
+ <!-- @lang ru -->
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="100%" height="100%" role="img" aria-label="Путь данных учёта: от счётчиков до SAP IS-U" font-family="JetBrains Mono, monospace" font-size="13">
+ <defs>
+ <marker id="pm-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2027"/></marker>
+ <marker id="pm-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4A5361"/></marker>
+ </defs>
+ <text x="20" y="26" fill="#4A5361" font-size="12" letter-spacing="1.5">АСКУЭ · AMR</text>
+ <rect x="10" y="36" width="540" height="84" fill="none" stroke="#C9CEC2" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <rect x="24" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="98" y="74" text-anchor="middle" fill="#1B2027">Счётчики</text>
+ <text x="98" y="92" text-anchor="middle" fill="#1B2027">у потребителей</text>
+ <line x1="172" y1="78" x2="204" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="206" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="280" y="74" text-anchor="middle" fill="#1B2027">Концентраторы</text>
+ <text x="280" y="92" text-anchor="middle" fill="#1B2027">(УСПД)</text>
+ <line x1="354" y1="78" x2="386" y2="78" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="50" width="148" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="462" y="74" text-anchor="middle" fill="#1B2027">Сервер сбора</text>
+ <text x="462" y="92" text-anchor="middle" fill="#1B2027">показаний</text>
+ <line x1="462" y1="106" x2="462" y2="156" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="388" y="158" width="148" height="56" fill="none" stroke="#2B5B8A" stroke-width="1.5"/>
+ <text x="462" y="182" text-anchor="middle" fill="#2B5B8A">Модуль</text>
+ <text x="462" y="200" text-anchor="middle" fill="#2B5B8A">интеграции</text>
+ <line x1="388" y1="186" x2="356" y2="186" stroke="#1B2027" stroke-width="1.5" marker-end="url(#pm-k)"/>
+ <rect x="24" y="158" width="330" height="56" fill="none" stroke="#1B2027" stroke-width="1.5"/>
+ <text x="189" y="182" text-anchor="middle" fill="#1B2027">SAP IS-U</text>
+ <text x="189" y="200" text-anchor="middle" fill="#1B2027">учёт и расчёты</text>
+ <text x="280" y="266" text-anchor="middle" fill="#4A5361" font-size="12">раньше: показания переносились вручную</text>
+ <line x1="462" y1="284" x2="100" y2="284" stroke="#4A5361" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pm-s)"/>
+ <line x1="462" y1="276" x2="462" y2="292" stroke="#4A5361" stroke-width="1.5"/>
+ </svg>
+ <!-- @endlang -->
+ <span class="pf-badge" data-i18n="pf.f_legacy">Before AI · 2009–2020</span>
+ </div>
+ <div class="pf-body"><h3 data-i18n="portfolio.p9.h">Metering system and SAP IS-U integration</h3><p data-i18n="portfolio.p9.p">Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.</p><div class="pf-foot"><span class="case-tag">SAP IS-U</span><span class="case-status st-con">2009–2011</span></div><span class="pf-more" data-i18n="pf.more_case">Read the case →</span></div>
+ </a>
  <a class="pf-card own" href="portfolio.html">
  <div class="pf-shot">
  <img src="img/portfolio-solo-founder-os.webp" srcset="img/portfolio-solo-founder-os.webp 640w, img/portfolio-solo-founder-os@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 280px" width="640" height="450" loading="lazy" alt="Solo Founder OS">
@@ -611,10 +714,11 @@ footer a:hover{color:var(--blue);text-decoration:underline}
  <div class="grid grid-services">
  <a class="grid-item" href="consulting.html"><span class="num">01</span><h3 data-i18n="services.s5.h">Consulting</h3><p data-i18n="services.s5.p">An answer to your AI question: whether to automate, where to start, how to assess a vendor proposal.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
  <a class="grid-item" href="training.html"><span class="num">02</span><h3 data-i18n="services.s6.h">AI Training on Your Tasks</h3><p data-i18n="services.s6.p">Hands-on sessions: you build the solution yourself in ChatGPT, Claude or Claude Code, the consultant guides. The first 30 minutes are free.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="audit.html"><span class="num">03</span><h3 data-i18n="services.s1.h">AI Audit: before adoption and with AI in place</h3><p data-i18n="services.s1.p">Which tasks to hand to AI, where ordinary automation is enough, what to keep human. Or why AI already in place brings no result.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="solution-design.html"><span class="num">04</span><h3 data-i18n="services.s2.h">AI Solution Design</h3><p data-i18n="services.s2.p">Which solution fits the company's task: options compared from a ready-made service to a custom build, with a recommendation.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="spec.html"><span class="num">05</span><h3 data-i18n="services.s3.h">AI Specification</h3><p data-i18n="services.s3.p">A document a contractor or an AI agent can build from predictably, with a result that can be checked.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
- <a class="grid-item" href="implementation.html"><span class="num">06</span><h3 data-i18n="services.s4.h">AI Solution Implementation</h3><p data-i18n="services.s4.p">Automation to a specification: small solutions are built directly, specialists in the field are brought in for larger ones. Acceptance against criteria, support within an agreed scope.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="workshop.html"><span class="num">03</span><h3 data-i18n="services.s7.h">AI workshop for a team of 2–5 people</h3><p data-i18n="services.s7.p">For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire. From 3,900 zł net.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="audit.html"><span class="num">04</span><h3 data-i18n="services.s1.h">AI Audit: before adoption and with AI in place</h3><p data-i18n="services.s1.p">Which tasks to hand to AI, where ordinary automation is enough, what to keep human. Or why AI already in place brings no result.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="solution-design.html"><span class="num">05</span><h3 data-i18n="services.s2.h">AI Solution Design</h3><p data-i18n="services.s2.p">Which solution fits the company's task: options compared from a ready-made service to a custom build, with a recommendation.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="spec.html"><span class="num">06</span><h3 data-i18n="services.s3.h">AI Specification</h3><p data-i18n="services.s3.p">A document a contractor or an AI agent can build from predictably, with a result that can be checked.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
+ <a class="grid-item" href="implementation.html"><span class="num">07</span><h3 data-i18n="services.s4.h">Implementation and implementation oversight</h3><p data-i18n="services.s4.p">Turnkey automation to a specification, or oversight of a contractor the company already has: control of the work against the specification and acceptance against criteria. Specification, control and acceptance stay in one pair of hands.</p><span class="more" data-i18n="services.more_card">Details →</span></a>
  </div>
  <p class="section-more"><a href="services.html" data-i18n="services.more">All services →</a></p>
  </section>
@@ -744,27 +848,28 @@ const T = {
  "services.s1.h":"Аудит ИИ: до внедрения и когда ИИ уже есть","services.s1.p":"Какие задачи передать ИИ, где хватит обычной автоматизации, что оставить людям. Или почему уже внедрённый ИИ не даёт результата.",
  "services.s2.h":"Проектирование AI-решений","services.s2.p":"Какое решение выбрать под задачу фирмы: сравнение вариантов от готового сервиса до своей разработки и рекомендация.",
  "services.s3.h":"AI-спецификация (ТЗ для ИИ)","services.s3.p":"Документ, по которому подрядчик или ИИ-агент строит решение предсказуемо, с проверяемым результатом.",
- "services.s4.h":"Внедрение AI-решения","services.s4.p":"Автоматизация по спецификации: небольшие решения делаются самостоятельно, для крупных привлекаются профильные специалисты. Приёмка по критериям, сопровождение в согласованном объёме.",
+ "services.s4.h":"Внедрение и надзор за внедрением","services.s4.p":"Автоматизация по спецификации под ключ или надзор за подрядчиком, который у фирмы уже есть: контроль работ по спецификации и приёмка по критериям. Спецификация, контроль и приёмка остаются в одних руках.",
  "services.s5.h":"Консультации","services.s5.p":"Ответ на вопрос об ИИ: стоит ли автоматизировать, с чего начать, как оценить предложение подрядчика.",
- "services.s6.h":"Обучение на ваших задачах","services.s6.p":"Практические сессии: решение вы строите сами в ChatGPT, Claude или Claude Code, консультант ведёт. Первые 30 минут бесплатно.",
+ "services.s7.h":"Практикум ИИ для команды 2–5 человек","services.s7.p":"Для небольшой фирмы, где несколько человек делают похожие задачи: запросы, предложения, документы, подбор персонала. Сначала 45 минут разговора с руководителем команды и короткая анкета. От 3 900 zł нетто.",
+"services.s6.h":"Обучение на ваших задачах","services.s6.p":"Практические сессии: решение вы строите сами в ChatGPT, Claude или Claude Code, консультант ведёт. Первые 30 минут бесплатно.",
  "services.more":"Все услуги →",
  "clients.label":"Нам доверяют",
  "sit.secnum":"С ЧЕМ ПРИХОДЯТ",
  "sit.title":"С какой задачей можно обратиться",
  "sit.intro":"Задача описывается так, чтобы результат можно было проверить: что отдать ИИ, сколько это стоит и по каким критериям принимать работу. Это касается и нового внедрения, и инструментов, которые уже куплены, но пока не дают результата.",
- "sit.c1.h":"«Много ручной работы, и непонятно, что из неё отдать ИИ»",
- "sit.c1.p":"Аудит процессов: разбор рабочего времени отдела и повторяющихся операций. На выходе карта задач, расчёт высвобождаемых часов и приоритеты внедрения.",
- "sit.c1.more":"Аудит процессов →",
- "sit.c2.h":"«ИИ уже внедрили, а сотрудники не получают от него пользы»",
- "sit.c2.p":"В компании есть ChatGPT, корпоративный помощник или поиск по документам, но им пользуются от случая к случаю, или сотрудники работают в ИИ сами, без правил. Аудит выясняет, почему ИИ не даёт результата и что изменить, и задаёт критерии, по которым видно изменение.",
- "sit.c2.more":"Аудит, когда ИИ уже есть →",
+ "sit.c1.h":"«Хочу, чтобы ChatGPT или Claude делал часть моей работы»",
+ "sit.c1.p":"Обучение на ваших задачах: сессия 60 или 90 минут, после сессии работающий инструмент. 250 zł/час нетто.",
+ "sit.c1.more":"Обучение →",
+ "sit.c2.h":"«Несколько человек в команде делают одно и то же, каждый пользуется ИИ по-своему»",
+ "sit.c2.p":"Практикум для 2–5 человек на задачах команды. Результат: общая библиотека инструкций. От 3 900 zł нетто.",
+ "sit.c2.more":"Практикум для команды →",
  "sit.c3.h":"«Подрядчик предлагает внедрить ИИ, а проверить предложение некому»",
  "sit.c3.p":"Независимая оценка предложения: требования, стоимость, риски, критерии приёмки. Если работу заказывать, спецификация и приёмка по ней.",
  "sit.c3.more":"Консультации →",
- "sit.c4.h":"«Хочется самому применять ChatGPT или Claude в своей работе»",
- "sit.c4.p":"Обучение на задачах: решение вы строите сами на своих материалах, консультант ведёт.",
- "sit.c4.more":"Обучение →",
- "sit.more":"Все шесть услуг →",
+ "sit.c4.h":"«Много ручной работы, или ИИ уже есть, а пользы нет»",
+ "sit.c4.p":"Аудит процессов: разбор рабочего времени отдела и повторяющихся операций или выяснение, почему внедрённый ИИ не даёт эффекта. На выходе карта задач, расчёт высвобождаемых часов и приоритеты.",
+ "sit.c4.more":"Аудит ИИ →",
+ "sit.more":"Все семь услуг →",
  "exp.secnum":"ОПЫТ",
  "exp.title":"Опыт на стороне заказчика",
  "exp.p":"Бизнес-анализ и управление проектами на стороне заказчика: более 11 лет в корпоративных IT-проектах энергетики (SAP IS-U, SCADA, АСКУЭ). Требования, согласование процессов, работа с подрядчиками и приёмка решений; участие в проектах с совокупными бюджетами более $10 млн. Этот опыт применяется при проектировании решений с ИИ: от постановки задачи до проверяемых требований и критериев приёмки.",
@@ -787,6 +892,9 @@ const T = {
  "pf.st6":"В работе",
  "pf.st7":"Передано",
  "portfolio.p8.p":"Голосовой помощник: речь обрабатывается на своём мини-ПК, отвечает Claude.",
+"pf.f_legacy":"До ИИ · 2009–2020",
+"portfolio.p9.h":"АСКУЭ и интеграция с SAP IS-U",
+"portfolio.p9.p":"Система учёта электроэнергии у бытовых потребителей и модуль, который передаёт её данные в SAP IS-U вместо ручной выгрузки.",
  "pf.st8":"Прототип",
  "portfolio.p7.h":"Форма записи",
  "portfolio.p7.p":"Пошаговая заявка на детский праздник, собрана на сессии обучения.",
@@ -833,27 +941,28 @@ const T = {
  "services.s1.h":"Audyt AI: przed wdrożeniem i gdy AI już jest","services.s1.p":"Które zadania oddać AI, gdzie wystarczy zwykła automatyzacja, co zostawić ludziom. Albo dlaczego wdrożone AI nie daje efektu.",
  "services.s2.h":"Projektowanie rozwiązań AI","services.s2.p":"Jakie rozwiązanie wybrać do zadania firmy: porównanie wariantów od gotowej usługi po własne oprogramowanie i rekomendacja.",
  "services.s3.h":"Specyfikacja AI","services.s3.p":"Dokument, na podstawie którego wykonawca lub agent AI buduje rozwiązanie przewidywalnie, z wynikiem możliwym do sprawdzenia.",
- "services.s4.h":"Wdrożenie rozwiązania AI","services.s4.p":"Automatyzacja według specyfikacji: małe rozwiązania wykonywane samodzielnie, do większych angażowani są specjaliści z danej dziedziny. Odbiór według kryteriów, wsparcie w uzgodnionym zakresie.",
+ "services.s4.h":"Wdrożenie i nadzór nad wdrożeniem","services.s4.p":"Automatyzacja według specyfikacji pod klucz albo nadzór nad wykonawcą, którego firma już ma: kontrola prac według specyfikacji i odbiór według kryteriów. Specyfikacja, kontrola i odbiór pozostają w jednych rękach.",
  "services.s5.h":"Konsultacje","services.s5.p":"Odpowiedź na pytanie o AI: czy automatyzować, od czego zacząć, jak ocenić ofertę wykonawcy.",
- "services.s6.h":"Szkolenie AI na Twoich zadaniach","services.s6.p":"Sesje praktyczne: rozwiązanie budujesz sam w ChatGPT, Claude lub Claude Code, konsultant prowadzi. Pierwsze 30 minut bezpłatnie.",
+ "services.s7.h":"Warsztat AI dla zespołu 2–5 osób","services.s7.p":"Dla małej firmy, w której kilka osób wykonuje podobne zadania: zapytania, oferty, dokumenty, rekrutację. Najpierw 45 minut rozmowy z osobą odpowiedzialną za zespół i krótka ankieta. Od 3 900 zł netto.",
+"services.s6.h":"Szkolenie AI na Twoich zadaniach","services.s6.p":"Sesje praktyczne: rozwiązanie budujesz sam w ChatGPT, Claude lub Claude Code, konsultant prowadzi. Pierwsze 30 minut bezpłatnie.",
  "services.more":"Wszystkie usługi →",
  "clients.label":"Zaufali nam",
  "sit.secnum":"Z CZYM PRZYCHODZĄ KLIENCI",
  "sit.title":"Z jakim zadaniem można się zgłosić",
  "sit.intro":"Zadanie jest opisywane tak, aby wynik dało się sprawdzić: co przekazać AI, ile to kosztuje i według jakich kryteriów odebrać pracę. Dotyczy to zarówno nowego wdrożenia, jak i narzędzi, które już kupiono, ale jeszcze nie dają rezultatu.",
- "sit.c1.h":"„Dużo pracy ręcznej i nie wiadomo, co z niej oddać AI”",
- "sit.c1.p":"Audyt procesów: analiza czasu pracy działu i powtarzalnych operacji. Na wyjściu mapa zadań, wyliczenie uwolnionych godzin i priorytety wdrożenia.",
- "sit.c1.more":"Audyt procesów →",
- "sit.c2.h":"„AI już wdrożono, ale pracownicy nie mają z niego pożytku”",
- "sit.c2.p":"W firmie jest ChatGPT, firmowy asystent lub wyszukiwanie w dokumentach, ale korzysta się z nich od przypadku do przypadku albo pracownicy używają AI sami, bez zasad. Audyt ustala, dlaczego AI nie daje efektu i co zmienić, oraz wyznacza kryteria, po których widać zmianę.",
- "sit.c2.more":"Audyt, gdy AI już jest →",
+ "sit.c1.h":"„Chcę, żeby ChatGPT albo Claude robił część mojej pracy”",
+ "sit.c1.p":"Szkolenie AI na Twoich zadaniach: sesja 60 lub 90 minut, po sesji działające narzędzie. 250 zł/h netto.",
+ "sit.c1.more":"Szkolenie →",
+ "sit.c2.h":"„Kilka osób w zespole robi to samo, każdy korzysta z AI po swojemu”",
+ "sit.c2.p":"Warsztat dla 2–5 osób na zadaniach zespołu. Wynik: wspólna biblioteka instrukcji. Od 3 900 zł netto.",
+ "sit.c2.more":"Warsztat dla zespołu →",
  "sit.c3.h":"„Wykonawca proponuje wdrożenie AI, a nie ma kto sprawdzić oferty”",
  "sit.c3.p":"Niezależna ocena oferty: wymagania, koszt, ryzyka, kryteria odbioru. Jeśli praca zostanie zamówiona, specyfikacja i odbiór według niej.",
  "sit.c3.more":"Konsultacje →",
- "sit.c4.h":"„Chcę sam korzystać z ChatGPT lub Claude w swojej pracy”",
- "sit.c4.p":"Szkolenie AI na Twoich zadaniach: rozwiązanie budujesz sam na własnych materiałach, konsultant prowadzi.",
- "sit.c4.more":"Szkolenie →",
- "sit.more":"Wszystkie sześć usług →",
+ "sit.c4.h":"„Dużo pracy ręcznej albo AI już jest, a nie daje efektu”",
+ "sit.c4.p":"Audyt procesów: analiza czasu pracy działu i powtarzalnych operacji albo ustalenie, dlaczego wdrożone AI nie daje efektu. Na wyjściu mapa zadań, wyliczenie uwolnionych godzin i priorytety.",
+ "sit.c4.more":"Audyt AI →",
+ "sit.more":"Wszystkie siedem usług →",
  "exp.secnum":"DOŚWIADCZENIE",
  "exp.title":"Doświadczenie po stronie klienta",
  "exp.p":"Analiza biznesowa i zarządzanie projektami po stronie klienta: ponad 11 lat w korporacyjnych projektach IT w energetyce (SAP IS-U, SCADA, systemy pomiarowe). Wymagania, uzgadnianie procesów, praca z wykonawcami i odbiór rozwiązań; udział w projektach o łącznych budżetach ponad 10 mln USD. To doświadczenie jest wykorzystywane przy projektowaniu rozwiązań z AI: od sformułowania zadania po sprawdzalne wymagania i kryteria odbioru.",
@@ -876,6 +985,9 @@ const T = {
  "pf.st6":"W toku",
  "pf.st7":"Przekazano",
  "portfolio.p8.p":"Asystent głosowy: mowa przetwarzana na własnym mini-PC, odpowiada Claude.",
+"pf.f_legacy":"Przed AI · 2009–2020",
+"portfolio.p9.h":"System pomiaru energii i integracja z SAP IS-U",
+"portfolio.p9.p":"Zdalny odczyt liczników u odbiorców domowych i moduł, który przekazuje dane do SAP IS-U zamiast ręcznego eksportu.",
  "pf.st8":"Prototyp",
  "portfolio.p7.h":"Formularz rezerwacji",
  "portfolio.p7.p":"Rezerwacja urodzin krok po kroku, zbudowana na sesji szkoleniowej.",
@@ -922,27 +1034,28 @@ const T = {
  "services.s1.h":"AI Audit: before adoption and with AI in place","services.s1.p":"Which tasks to hand to AI, where ordinary automation is enough, what to keep human. Or why AI already in place brings no result.",
  "services.s2.h":"AI Solution Design","services.s2.p":"Which solution fits the company's task: options compared from a ready-made service to a custom build, with a recommendation.",
  "services.s3.h":"AI Specification","services.s3.p":"A document a contractor or an AI agent can build from predictably, with a result that can be checked.",
- "services.s4.h":"AI Solution Implementation","services.s4.p":"Automation to a specification: small solutions are built directly, specialists in the field are brought in for larger ones. Acceptance against criteria, support within an agreed scope.",
+ "services.s4.h":"Implementation and implementation oversight","services.s4.p":"Turnkey automation to a specification, or oversight of a contractor the company already has: control of the work against the specification and acceptance against criteria. Specification, control and acceptance stay in one pair of hands.",
  "services.s5.h":"Consulting","services.s5.p":"An answer to your AI question: whether to automate, where to start, how to assess a vendor proposal.",
- "services.s6.h":"AI Training on Your Tasks","services.s6.p":"Hands-on sessions: you build the solution yourself in ChatGPT, Claude or Claude Code, the consultant guides. The first 30 minutes are free.",
+ "services.s7.h":"AI workshop for a team of 2–5 people","services.s7.p":"For a small company where several people do similar tasks: enquiries, offers, documents, recruitment. First, a 45-minute conversation with the person responsible for the team and a short questionnaire. From 3,900 zł net.",
+"services.s6.h":"AI Training on Your Tasks","services.s6.p":"Hands-on sessions: you build the solution yourself in ChatGPT, Claude or Claude Code, the consultant guides. The first 30 minutes are free.",
  "services.more":"All services →",
  "clients.label":"Trusted by",
  "sit.secnum":"WHAT CLIENTS COME WITH",
  "sit.title":"What you can come with",
  "sit.intro":"The task is described so that the result can be checked: what to hand over to AI, what it costs and by which criteria to accept the work. This applies both to a new implementation and to tools that have already been bought but are not yet delivering results.",
- "sit.c1.h":"\"Lots of manual work, and it is unclear what to hand over to AI\"",
- "sit.c1.p":"Process audit: an analysis of the department's working time and repetitive operations. The output is a task map, a calculation of freed-up hours and implementation priorities.",
- "sit.c1.more":"Process audit →",
- "sit.c2.h":"\"AI is already in place, but employees get little benefit from it\"",
- "sit.c2.p":"The company has ChatGPT, a corporate assistant or document search, but people use them only now and then, or employees use AI on their own without rules. The audit finds out why AI brings no result and what to change, and sets criteria that show the change.",
- "sit.c2.more":"Audit when AI is already in place →",
+ "sit.c1.h":"\"I want ChatGPT or Claude to do part of my work\"",
+ "sit.c1.p":"Training on your own tasks: a 60- or 90-minute session, after it a working tool. 250 zł/h net.",
+ "sit.c1.more":"Training →",
+ "sit.c2.h":"\"Several people on the team do the same thing, each uses AI in their own way\"",
+ "sit.c2.p":"A workshop for 2–5 people on the team's tasks. Result: a shared library of instructions. From 3,900 zł net.",
+ "sit.c2.more":"Team workshop →",
  "sit.c3.h":"\"A contractor offers to implement AI, and there is no one to check the offer\"",
  "sit.c3.p":"An independent assessment of the offer: requirements, cost, risks, acceptance criteria. If the work is ordered, a specification and acceptance against it.",
  "sit.c3.more":"Consulting →",
- "sit.c4.h":"\"I want to use ChatGPT or Claude in my own work\"",
- "sit.c4.p":"AI training on your own tasks: you build the solution yourself on your own materials, the consultant guides.",
- "sit.c4.more":"Training →",
- "sit.more":"All six services →",
+ "sit.c4.h":"\"Lots of manual work, or AI is already in place but brings no result\"",
+ "sit.c4.p":"Process audit: an analysis of the department's working time and repetitive operations, or finding out why the AI already in place brings no result. The output is a task map, a calculation of freed-up hours and priorities.",
+ "sit.c4.more":"AI audit →",
+ "sit.more":"All seven services →",
  "exp.secnum":"EXPERIENCE",
  "exp.title":"Experience on the client side",
  "exp.p":"Business analysis and project management on the client side: more than 11 years in corporate IT projects in the energy sector (SAP IS-U, SCADA, metering systems). Requirements, process alignment, work with contractors and acceptance of solutions; participation in projects with combined budgets of over $10M. This experience is applied when designing AI solutions: from framing the task to verifiable requirements and acceptance criteria.",
@@ -965,6 +1078,9 @@ const T = {
  "pf.st6":"In progress",
  "pf.st7":"Delivered",
  "portfolio.p8.p":"Voice assistant: speech is processed on an own mini PC, Claude answers.",
+"pf.f_legacy":"Before AI · 2009–2020",
+"portfolio.p9.h":"Metering system and SAP IS-U integration",
+"portfolio.p9.p":"Metering of household electricity consumption and a module that sends its data to SAP IS-U instead of manual exports.",
  "pf.st8":"Prototype",
  "portfolio.p7.h":"Booking form",
  "portfolio.p7.p":"A step-by-step party booking form built in a training session.",
