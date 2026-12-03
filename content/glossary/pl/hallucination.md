@@ -44,7 +44,7 @@ Ręczne poprawki w gotowych tekstach się nie utrzymywały: przy następnym prze
 
 W którym miejscu procesu odpowiedź AI idzie dalej bez człowieka i ile kosztowałby błąd na tym etapie. Z jakich źródeł model bierze fakty i co odpowiada, gdy nic w nich nie ma. Które kontrole wykonuje kod, a które człowiek. I jaki zestaw pytań kontrolnych ze znanymi odpowiedziami trafi do [kryteriów odbioru](slownik/acceptance-criteria.html), żeby częstość błędów zmierzyć przed uruchomieniem.
 
-Opisu zadania i sprawdzania wyniku na własnych materiałach można się nauczyć na [szkoleniu AI na Twoich zadaniach](training.html).
+Opisu zadania i sprawdzania wyniku na własnych materiałach uczy się na [sesjach na Twoich zadaniach](training.html).
 
 ---
 

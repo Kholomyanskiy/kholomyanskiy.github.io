@@ -65,7 +65,7 @@ Przy automatyzacji kart produktów dla sklepu internetowego podział był podobn
 
 Czy zadanie da się opisać regułą. Jeśli tak, zaczyna się od reguły. Co agent może robić sam, a gdzie musi zapytać. Jakich narzędzi potrzebuje i jakie obliczenia przekazuje kodowi. Kto sprawdza jego pracę i jak często. I jak poznać, że agent działa gorzej niż proste rozwiązanie, które można postawić zamiast niego.
 
-Stawiania agentowi zadań i sprawdzania jego pracy na własnych zadaniach można się nauczyć na [szkoleniu AI na Twoich zadaniach](training.html).
+Stawiania agentowi zadań i sprawdzania jego pracy na własnych zadaniach uczy się na [sesjach na Twoich zadaniach](training.html).
 
 ---
 

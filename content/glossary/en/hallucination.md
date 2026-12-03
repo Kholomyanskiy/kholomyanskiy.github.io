@@ -44,7 +44,7 @@ Manual fixes in finished texts did not hold: the error came back in the next run
 
 Where in the process an AI answer moves on without a person, and what an error at that step would cost. Which sources the model takes its facts from and what it answers when they contain nothing. Which checks code performs and which a person performs. And which set of test questions with known answers goes into the [acceptance criteria](slownik/acceptance-criteria.html), so the error rate is measured before launch.
 
-Describing a task and checking the result on your own materials can be learned in [AI training on your own tasks](training.html).
+Describing a task and checking the result on your own materials is practised in [sessions on your own tasks](training.html).
 
 ---
 
