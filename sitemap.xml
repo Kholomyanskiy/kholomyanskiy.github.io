@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
  <url>
  <loc>https://kholomyanskiy.com/</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
@@ -56,19 +56,19 @@
  </url>
  <url>
  <loc>https://kholomyanskiy.com/portfolio.html</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/portfolio.html</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/portfolio.html</loc>
- <lastmod>2026-12-02</lastmod>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
@@ -123,6 +123,24 @@
  <url>
  <loc>https://kholomyanskiy.com/ru/case-decor-engine.html</loc>
  <lastmod>2026-12-02</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/case-johnny.html</loc>
+ <lastmod>2026-12-03</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/pl/case-johnny.html</loc>
+ <lastmod>2026-12-03</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/ru/case-johnny.html</loc>
+ <lastmod>2026-12-03</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.7</priority>
  </url>

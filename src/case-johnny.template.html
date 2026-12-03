@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johnny: a consultant&#x27;s voice assistant — EVAI Consulting</title>
+<meta name="description" content="Johnny, a voice assistant on an M5Stack robot: speech is recognised and synthesised on an own mini PC, only the question text goes to Claude.">
+<link rel="canonical" href="https://kholomyanskiy.com/case-johnny.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Johnny: a consultant&#x27;s voice assistant — EVAI Consulting">
+<meta property="og:description" content="Johnny, a voice assistant on an M5Stack robot: speech is recognised and synthesised on an own mini PC, only the question text goes to Claude.">
+<meta property="og:url" content="https://kholomyanskiy.com/case-johnny.html">
+<!-- @include head-common -->
+<meta name="twitter:title" content="Johnny: a consultant&#x27;s voice assistant — EVAI Consulting">
+<meta name="twitter:description" content="Johnny, a voice assistant on an M5Stack robot: speech is recognised and synthesised on an own mini PC, only the question text goes to Claude.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="img/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* @include common.css */
+.topnav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1.5px solid var(--ink);padding:0}
+.topnav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.topnav-links a{color:var(--ink-soft);text-decoration:none;letter-spacing:.03em}
+.topnav-links a:hover{color:var(--blue)}
+@media(max-width:680px){.topnav-links{gap:14px;font-size:12px}}
+/* лист страниц услуг */
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--paper);
+  background-image:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size:32px 32px;
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+}
+.sheet{
+  max-width:880px;
+  margin:16px auto 40px;
+  background:var(--panel);
+  border:1.5px solid var(--ink);
+  box-shadow:8px 8px 0 rgba(27,32,39,.08);
+}
+.tb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft)}
+.tb-main{padding:44px 28px 36px;position:relative}
+.tb-main h1{font-family:'Spectral',serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.15;max-width:640px}
+.tb-main h1 em{font-style:normal;color:var(--blue)}
+.tb-main .sub{margin-top:16px;color:var(--ink-soft);font-size:17px}
+section{padding:40px 28px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+.secnum{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:13px;letter-spacing:.1em;display:block;margin-bottom:8px}
+h2{font-family:'Spectral',serif;font-weight:600;font-size:26px;margin-bottom:18px}
+.cta{background:var(--ink);color:#EDEFF2;padding:44px 28px}
+.cta h2{color:#fff}
+footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:14px;background:var(--panel);border:1.5px solid var(--ink)}
+@media(max-width:680px){
+  .sheet{margin:8px 12px 32px}
+}
+/* ---------- sections ---------- */
+.steps{counter-reset:st;max-width:620px;margin-top:8px}
+.steps li{list-style:none;counter-increment:st;padding:12px 0 12px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:0;top:12px;
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--blue);
+}
+figure{margin:26px 0;max-width:660px}
+figure img{width:100%;height:auto}
+.cta a.btn{
+  display:inline-block;margin-top:10px;
+  font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;
+  color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;
+  padding:13px 26px;text-decoration:none;
+}
+.cta a.btn:hover{background:transparent;color:#EDEFF2}
+.cta a.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em;font-weight:500}
+.footer-links a:hover{color:var(--blue)}
+footer a{color:var(--ink);text-decoration:none;font-weight:500}
+footer a:hover{color:var(--blue);text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "$t:h1_title",
+  "description": "$t:meta_desc",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "inLanguage": "en",
+  "url": "https://kholomyanskiy.com/case-johnny.html",
+  "author": {"@id": "https://kholomyanskiy.com/#person"},
+  "publisher": {"@id": "https://kholomyanskiy.com/#organization"},
+  "image": "https://kholomyanskiy.com/img/case-johnny@2x.webp"
+}
+</script>
+</head>
+<body>
+
+<!-- @include topnav current=portfolio -->
+
+<div class="sheet">
+
+  <header class="titleblock">
+    <div class="tb-top">
+      <span class="brand">EVAI CONSULTING</span>
+      <span>EVAI-CASE-2026-06 · v1.0</span>
+    </div>
+    <div class="tb-main">
+      <h1 data-i18n-html="h1_title">Johnny: a consultant&#x27;s voice assistant</h1>
+      <p class="sub" data-i18n="tb_sub">Own project, 2026. A prototype for the consultant&#x27;s own work.</p>
+    </div>
+  </header>
+
+  <section>
+    <span class="secnum">1.0</span>
+    <h2 data-i18n="s1_h2">The task</h2>
+    <p data-i18n="s1_p">A consultant needs a desk assistant that responds to voice: answer a question, note an idea, switch between tasks without a keyboard. Out of the box, the M5Stack robot sends voice to the manufacturer&#x27;s cloud. That does not work for conversations next to a client: voice and the content of a conversation are personal data, and under the GDPR it must be clear where they go and who processes them. Hence the main requirement: audio does not leave the desk.</p>
+  </section>
+
+  <section>
+    <span class="secnum">2.0</span>
+    <h2 data-i18n="s2_h2">How it works</h2>
+    <p data-i18n="s2_p1">Johnny runs on a purchased M5Stack robot; only the software and configuration are custom. The robot&#x27;s firmware was changed so that it talks only to its own server on a mini PC, and the connection to the manufacturer&#x27;s cloud is switched off. The server accepts this robot only. Speech is recognised and synthesised on the mini PC, only the text of the question goes out, and Claude prepares the answer. Audio stays on the mini PC.</p>
+    <p data-i18n="s2_p2">Johnny has two modes. In consultation mode it answers general questions and cannot see working files, so it says nothing out of place in front of a client. In assistant mode it has the consultant&#x27;s working context, and &quot;Remember: …&quot; saves a note. Every start begins in consultation mode; the mode is switched by voice with confirmation. Johnny replies in the language of the question (English, Polish, Russian) and accompanies answers with head movements and lighting.</p>
+    <figure>
+      <!-- @lang en -->
+      <img src="img/case-johnny.webp" srcset="img/case-johnny.webp 640w, img/case-johnny@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 660px" width="640" height="480" loading="lazy" alt="Johnny: a desk robot with a face on its screen">
+      <!-- @endlang -->
+      <!-- @lang pl -->
+      <img src="img/case-johnny.webp" srcset="img/case-johnny.webp 640w, img/case-johnny@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 660px" width="640" height="480" loading="lazy" alt="Johnny: robot na biurku z twarzą na ekranie">
+      <!-- @endlang -->
+      <!-- @lang ru -->
+      <img src="img/case-johnny.webp" srcset="img/case-johnny.webp 640w, img/case-johnny@2x.webp 1280w" sizes="(max-width: 680px) 100vw, 660px" width="640" height="480" loading="lazy" alt="Johnny: настольный робот с лицом на экране">
+      <!-- @endlang -->
+    </figure>
+    <p data-i18n-html="s2_video">A short <a href="https://www.youtube.com/shorts/pODi-B92GnQ" target="_blank" rel="noopener">video</a> shows how Johnny answers and moves.</p>
+  </section>
+
+  <section>
+    <span class="secnum">3.0</span>
+    <h2 data-i18n="s3_h2">How it was checked</h2>
+    <p data-i18n="s3_p">A threshold was set before development: no more than 6 seconds from the end of a phrase to the start of the answer. Acceptance on 29.10.2026: 10 questions in a row on the robot, median 4.22 s, nine answers out of ten within 4.74 s, none longer than 6 seconds. The server runs on a basic office mini PC.</p>
+  </section>
+
+  <section>
+    <span class="secnum">4.0</span>
+    <h2 data-i18n="s4_h2">What carries over to company tasks</h2>
+    <p data-i18n="s4_p">The same approach fits voice access to company data: audio is processed on own hardware, only text goes to an external service, and it is known in advance which text. Modes with different data access decide what the assistant may say in front of an outsider. An acceptance threshold written down before development turns &quot;it&#x27;s fast&quot; into a number that can be checked.</p>
+  </section>
+
+  <div class="cta">
+    <h2 data-i18n="cta_h2">Discuss a similar task:</h2>
+    <a class="btn" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="cta_btn">free 30-minute call →</a>
+  </div>
+
+</div>
+
+<!-- @include footer -->
+<script>
+var T = {
+  ru: {
+    page_title: "Johnny: голосовой помощник консультанта — EVAI Consulting",
+    meta_desc: "Голосовой помощник Johnny на роботе M5Stack: речь распознаётся и озвучивается на своём мини-ПК, в облако уходит только текст вопроса к Claude.",
+    h1_title: "Johnny: голосовой помощник консультанта",
+    tb_sub: "Собственный проект, 2026. Прототип для своей работы.",
+    s1_h2: "Задача",
+    s1_p: "Консультанту нужен помощник на рабочем столе, к которому можно обратиться голосом: спросить, записать мысль, переключиться между задачами без клавиатуры. Робот M5Stack из коробки отправляет голос в облако производителя. Для разговоров рядом с клиентом это не подходит: голос и содержание беседы относятся к персональным данным, и по RODO нужно знать, куда они уходят и кто их обрабатывает. Отсюда главное условие: звук не покидает рабочее место.",
+    s2_h2: "Как устроен",
+    s2_p1: "Johnny собран на покупном роботе M5Stack, своё в нём только программное обеспечение и настройка. Прошивка робота изменена так, что он работает только со своим сервером на мини-ПК, связь с облаком производителя отключена. Сервер пускает только этого робота. Речь распознаётся и озвучивается на мини-ПК, наружу уходит только текст вопроса, ответ готовит Claude. Звук остаётся на мини-ПК.",
+    s2_p2: "У Johnny два режима. В режиме консультации он отвечает на общие вопросы и не видит рабочих файлов, поэтому при клиенте не скажет лишнего. В режиме ассистента ему доступен рабочий контекст консультанта, а фраза «Запомни: …» сохраняет заметку. Каждое включение начинается с режима консультации, режим меняется голосом с подтверждением. Johnny отвечает на языке вопроса (русский, польский, английский) и сопровождает ответ движением головы и подсветкой.",
+    s2_video: "Как Johnny отвечает и двигается, показано в коротком <a href=\"https://www.youtube.com/shorts/pODi-B92GnQ\" target=\"_blank\" rel=\"noopener\">видео</a>.",
+    s3_h2: "Как проверено",
+    s3_p: "До разработки был задан порог: от конца фразы до начала ответа не больше 6 секунд. Приёмка 29.10.2026: 10 вопросов подряд на роботе, медиана 4,22 с, девять ответов из десяти не дольше 4,74 с, дольше 6 секунд ни одного. Сервер работает на простом офисном мини-ПК.",
+    s4_h2: "Что переносится на задачи компаний",
+    s4_p: "Тот же подход годится для голосового доступа к данным компании: звук обрабатывается на своём оборудовании, во внешний сервис уходит только текст, и заранее известно какой. Режимы с разным доступом к данным определяют, что помощник может сказать при постороннем. Порог приёмки, записанный до разработки, превращает «работает быстро» в цифру, которую можно проверить.",
+    cta_h2: "Обсудить похожую задачу:",
+    cta_btn: "бесплатные 30 минут →"
+  },
+  pl: {
+    page_title: "Johnny: asystent głosowy konsultanta — EVAI Consulting",
+    meta_desc: "Asystent głosowy Johnny na robocie M5Stack: mowa rozpoznawana i syntezowana na własnym mini-PC, do chmury trafia tylko tekst pytania do Claude.",
+    h1_title: "Johnny: asystent głosowy konsultanta",
+    tb_sub: "Projekt własny, 2026. Prototyp do własnej pracy.",
+    s1_h2: "Zadanie",
+    s1_p: "Konsultant potrzebuje asystenta na biurku, do którego można zwrócić się głosem: zadać pytanie, zapisać myśl, przełączyć się między zadaniami bez klawiatury. Robot M5Stack w wersji fabrycznej wysyła głos do chmury producenta. Przy rozmowach obok klienta to się nie sprawdza: głos i treść rozmowy to dane osobowe, a RODO wymaga wiedzy, dokąd trafiają i kto je przetwarza. Stąd główny warunek: dźwięk nie opuszcza stanowiska pracy.",
+    s2_h2: "Jak działa",
+    s2_p1: "Johnny powstał na kupionym robocie M5Stack, własne są w nim tylko oprogramowanie i konfiguracja. Oprogramowanie robota zmieniono tak, że łączy się wyłącznie z własnym serwerem na mini-PC, a połączenie z chmurą producenta jest wyłączone. Serwer wpuszcza tylko tego robota. Mowa jest rozpoznawana i syntezowana na mini-PC, na zewnątrz trafia tylko tekst pytania, odpowiedź przygotowuje Claude. Dźwięk zostaje na mini-PC.",
+    s2_p2: "Johnny ma dwa tryby. W trybie konsultacji odpowiada na ogólne pytania i nie widzi plików roboczych, więc przy kliencie nie powie nic zbędnego. W trybie asystenta ma dostęp do kontekstu pracy konsultanta, a polecenie „Zapamiętaj: …” zapisuje notatkę. Każde włączenie zaczyna się w trybie konsultacji, tryb zmienia się głosem z potwierdzeniem. Johnny odpowiada w języku pytania (polski, rosyjski, angielski), a odpowiedziom towarzyszą ruchy głowy i podświetlenie.",
+    s2_video: "Jak Johnny odpowiada i się porusza, pokazuje krótkie <a href=\"https://www.youtube.com/shorts/pODi-B92GnQ\" target=\"_blank\" rel=\"noopener\">wideo</a>.",
+    s3_h2: "Jak sprawdzono",
+    s3_p: "Przed pracami ustalono próg: od końca wypowiedzi do początku odpowiedzi najwyżej 6 sekund. Odbiór 29.10.2026: 10 pytań z rzędu na robocie, mediana 4,22 s, dziewięć odpowiedzi na dziesięć w czasie do 4,74 s, żadna dłuższa niż 6 sekund. Serwer działa na prostym biurowym mini-PC.",
+    s4_h2: "Co przenosi się na zadania firm",
+    s4_p: "To samo podejście pasuje do głosowego dostępu do danych firmy: dźwięk przetwarza się na własnym sprzęcie, do zewnętrznej usługi trafia tylko tekst i z góry wiadomo jaki. Tryby z różnym dostępem do danych rozstrzygają, co asystent może powiedzieć przy osobie z zewnątrz. Próg odbioru zapisany przed pracami zamienia „działa szybko” w liczbę, którą można sprawdzić.",
+    cta_h2: "Porozmawiaj o podobnym zadaniu:",
+    cta_btn: "bezpłatna rozmowa 30 minut →"
+  },
+  en: {
+    page_title: "Johnny: a consultant's voice assistant — EVAI Consulting",
+    meta_desc: "Johnny, a voice assistant on an M5Stack robot: speech is recognised and synthesised on an own mini PC, only the question text goes to Claude.",
+    h1_title: "Johnny: a consultant's voice assistant",
+    tb_sub: "Own project, 2026. A prototype for the consultant's own work.",
+    s1_h2: "The task",
+    s1_p: "A consultant needs a desk assistant that responds to voice: answer a question, note an idea, switch between tasks without a keyboard. Out of the box, the M5Stack robot sends voice to the manufacturer's cloud. That does not work for conversations next to a client: voice and the content of a conversation are personal data, and under the GDPR it must be clear where they go and who processes them. Hence the main requirement: audio does not leave the desk.",
+    s2_h2: "How it works",
+    s2_p1: "Johnny runs on a purchased M5Stack robot; only the software and configuration are custom. The robot's firmware was changed so that it talks only to its own server on a mini PC, and the connection to the manufacturer's cloud is switched off. The server accepts this robot only. Speech is recognised and synthesised on the mini PC, only the text of the question goes out, and Claude prepares the answer. Audio stays on the mini PC.",
+    s2_p2: "Johnny has two modes. In consultation mode it answers general questions and cannot see working files, so it says nothing out of place in front of a client. In assistant mode it has the consultant's working context, and \"Remember: …\" saves a note. Every start begins in consultation mode; the mode is switched by voice with confirmation. Johnny replies in the language of the question (English, Polish, Russian) and accompanies answers with head movements and lighting.",
+    s2_video: "A short <a href=\"https://www.youtube.com/shorts/pODi-B92GnQ\" target=\"_blank\" rel=\"noopener\">video</a> shows how Johnny answers and moves.",
+    s3_h2: "How it was checked",
+    s3_p: "A threshold was set before development: no more than 6 seconds from the end of a phrase to the start of the answer. Acceptance on 29.10.2026: 10 questions in a row on the robot, median 4.22 s, nine answers out of ten within 4.74 s, none longer than 6 seconds. The server runs on a basic office mini PC.",
+    s4_h2: "What carries over to company tasks",
+    s4_p: "The same approach fits voice access to company data: audio is processed on own hardware, only text goes to an external service, and it is known in advance which text. Modes with different data access decide what the assistant may say in front of an outsider. An acceptance threshold written down before development turns \"it's fast\" into a number that can be checked.",
+    cta_h2: "Discuss a similar task:",
+    cta_btn: "free 30-minute call →"
+  }
+};
+
+function setLang(lang) {
+  if (!T[lang]) return;
+  document.querySelectorAll('[data-i18n]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n');
+    if (T[lang][k] !== undefined) el.textContent = T[lang][k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n-html');
+    if (T[lang][k] !== undefined) el.innerHTML = T[lang][k];
+  });
+  document.documentElement.lang = lang;
+  if (T[lang].page_title) document.title = T[lang].page_title;
+  var md = document.querySelector('meta[name="description"]');
+  if (md && T[lang].meta_desc) md.content = T[lang].meta_desc;
+  localStorage.setItem('site-lang', lang);
+}
+
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  var ul = p.get('lang');
+  if (ul && T[ul]) { setLang(ul); return; }
+  var saved = localStorage.getItem('site-lang');
+  if (saved && T[saved]) setLang(saved);
+})();
+</script>
+
+</body>
+</html>

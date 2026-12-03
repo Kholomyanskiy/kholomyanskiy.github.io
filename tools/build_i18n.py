@@ -35,6 +35,7 @@ BREADCRUMB_PARENT = {
     "case-decor-engine": "portfolio",
     "case-lombardpro": "portfolio",
     "case-booking-form": "portfolio",
+    "case-johnny": "portfolio",
     "case-metering-sap": "portfolio",
     "case-oms-dms": "portfolio",
     "case-control-center": "portfolio",
