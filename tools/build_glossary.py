@@ -15,6 +15,7 @@ from build_i18n import (  # noqa: E402
     ROOT, SRC_DIR, LANGS, SITE_URL, SITEMAP, COMMON_I18N, StopCondition,
     expand_includes, substitute_text, rewrite_links, load_pages_config,
     output_path, classify_and_rewrite, inject_lang_switch_script, strip_arrow, lastmod_for,
+    set_og_locale_alternates,
 )
 
 CONTENT_DIR = ROOT / "content" / "glossary"
@@ -322,7 +323,7 @@ def prepare_shell(template_name: str, lang: str, common: dict) -> str:
     src = substitute_text(src, common[lang], lang)
     src = re.sub(r'(<meta property="og:locale" content=")[^"]*(")',
                  lambda m: m.group(1) + {"en": "en_US", "pl": "pl_PL", "ru": "ru_RU"}[lang] + m.group(2), src, count=1)
-    return src
+    return set_og_locale_alternates(src, lang)
 
 
 def finish_page(page: str, lang: str, migrated: set, targets: dict) -> str:

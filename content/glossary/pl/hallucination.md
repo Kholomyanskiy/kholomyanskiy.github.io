@@ -3,7 +3,7 @@ slug: hallucination
 title: "Halucynacje AI: dlaczego model myli się z pewnością"
 description: "Halucynacje AI to wiarygodne, ale fałszywe odpowiedzi modelu językowego. Skąd się biorą, jak wyglądają w pracy i jak ograniczyć ryzyko przed uruchomieniem."
 published: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-03
 ---
 
 # Halucynacje AI
@@ -43,6 +43,8 @@ Ręczne poprawki w gotowych tekstach się nie utrzymywały: przy następnym prze
 ## Co ustalić z wyprzedzeniem
 
 W którym miejscu procesu odpowiedź AI idzie dalej bez człowieka i ile kosztowałby błąd na tym etapie. Z jakich źródeł model bierze fakty i co odpowiada, gdy nic w nich nie ma. Które kontrole wykonuje kod, a które człowiek. I jaki zestaw pytań kontrolnych ze znanymi odpowiedziami trafi do [kryteriów odbioru](slownik/acceptance-criteria.html), żeby częstość błędów zmierzyć przed uruchomieniem.
+
+Opisu zadania i sprawdzania wyniku na własnych materiałach można się nauczyć na [szkoleniu AI na Twoich zadaniach](training.html).
 
 ---
 

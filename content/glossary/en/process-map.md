@@ -3,7 +3,7 @@ slug: process-map
 title: "Process map: what it is and why you need one before AI implementation"
 description: "A process map shows how work actually moves through a department. How it differs from a procedure flowchart, how to build one, and what to decide before AI."
 published: 2026-10-10
-updated: 2026-10-16
+updated: 2026-12-03
 ---
 
 # Process map
@@ -42,6 +42,8 @@ How much detail is needed: down to the task or to each individual step. Which wo
 ## What comes next
 
 The map shows where a process will break if a step is handed over to AI: these are the [failure points](slownik/failure-point.html). It also shows where a [human in the loop](slownik/human-in-the-loop.html) must remain. The selected part is then described in an [AI specification](slownik/ai-specification.html) and tested in a [pilot](slownik/pilot.html).
+
+For one person the same logic is simpler: a few tasks from the last week and a decision on which of them to hand to AI. This is where [AI training on your own tasks](training.html) starts.
 
 ---
 

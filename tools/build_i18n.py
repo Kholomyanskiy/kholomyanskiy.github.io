@@ -349,6 +349,21 @@ def page_path(page: str, lang: str) -> str:
     return page_url(page, lang)[len(SITE_URL):]
 
 
+OG_LOCALE = {"en": "en_US", "pl": "pl_PL", "ru": "ru_RU"}
+
+
+def set_og_locale_alternates(page_html: str, lang: str) -> str:
+    """og:locale:alternate: два других языка, без языка страницы (вместо строк из head-common)."""
+    alt_re = re.compile(r'<meta property="og:locale:alternate" content="[^"]*">\n?')
+    first = alt_re.search(page_html)
+    if not first:
+        return page_html
+    block = "".join(f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">\n' for l in LANGS if l != lang)
+    start = first.start()
+    page_html = alt_re.sub("", page_html)
+    return page_html[:start] + block + page_html[start:]
+
+
 def set_head(page_html: str, lang: str, page: str, title: str, desc: str) -> str:
     page_html = re.sub(r'<html lang="[^"]*"', f'<html lang="{lang}"', page_html, count=1)
     page_html = re.sub(r"<title>.*?</title>", f"<title>{html_lib.escape(title)}</title>", page_html, count=1, flags=re.DOTALL)
@@ -362,6 +377,7 @@ def set_head(page_html: str, lang: str, page: str, title: str, desc: str) -> str
         lambda m: m.group(1) + {"en": "en_US", "pl": "pl_PL", "ru": "ru_RU"}[lang] + m.group(2),
         page_html, count=1,
     )
+    page_html = set_og_locale_alternates(page_html, lang)
     url = page_url(page, lang)
     page_html = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), page_html, count=1)
 

@@ -3,7 +3,7 @@ slug: process-map
 title: "Mapa procesów: czym jest i po co ją tworzyć przed wdrożeniem AI"
 description: "Mapa procesów pokazuje, jak naprawdę przebiega praca w dziale. Czym różni się od schematu w procedurze, jak ją przygotować i co ustalić przed wdrożeniem AI."
 published: 2026-10-10
-updated: 2026-10-16
+updated: 2026-12-03
 ---
 
 # Mapa procesów
@@ -42,6 +42,8 @@ Jak szczegółowa ma być mapa: do poziomu zadania czy pojedynczego kroku. Któr
 ## Co dalej
 
 Mapa pokazuje, gdzie proces się załamie, jeśli krok zostanie przekazany AI: są to [punkty awarii](slownik/failure-point.html). Pokazuje też, gdzie musi pozostać [człowiek w pętli](slownik/human-in-the-loop.html). Wybrany fragment opisuje się później w [specyfikacji AI](slownik/ai-specification.html) i sprawdza w [pilotażu](slownik/pilot.html).
+
+Dla jednej osoby ta sama logika jest prostsza: kilka zadań z ostatniego tygodnia i decyzja, które z nich oddać AI. Od tego zaczyna się [szkolenie AI na Twoich zadaniach](training.html).
 
 ---
 

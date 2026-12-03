@@ -3,7 +3,7 @@ slug: agent
 title: "AI agent: how it differs from a bot and when you need one"
 description: "An AI agent chooses its own steps and tools to reach a goal. How it differs from a bot, a script and RPA, and when simple automation is enough."
 published: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-03
 ---
 
 # AI agent
@@ -64,6 +64,8 @@ Product card automation for an online store had a similar split. Part of the dat
 ## What to decide in advance
 
 Whether the task can be described by a rule. If it can, start with the rule. What the agent may do on its own and where it must ask. Which tools it needs and which calculations it hands over to code. Who checks its work and how often. And how you will know that the agent performs worse than a simple solution that could replace it.
+
+Giving an agent a task and checking its work on your own tasks can be learned in [AI training on your own tasks](training.html).
 
 ---
 
