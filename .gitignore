@@ -2,6 +2,7 @@
 _private/
 .DS_Store
 Thumbs.db
+desktop.ini
 new/
 screens/
 __pycache__/
