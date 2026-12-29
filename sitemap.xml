@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
  <url>
  <loc>https://kholomyanskiy.com/</loc>
- <lastmod>2026-12-27</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/</loc>
- <lastmod>2026-12-14</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/</loc>
- <lastmod>2026-12-14</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>1.0</priority>
  </url>
@@ -56,19 +56,19 @@
  </url>
  <url>
  <loc>https://kholomyanskiy.com/portfolio.html</loc>
- <lastmod>2026-12-03</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/portfolio.html</loc>
- <lastmod>2026-12-03</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/portfolio.html</loc>
- <lastmod>2026-12-03</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
@@ -87,6 +87,24 @@
  <url>
  <loc>https://kholomyanskiy.com/ru/case-recruitment.html</loc>
  <lastmod>2026-12-03</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/case-energy-prices.html</loc>
+ <lastmod>2026-12-29</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/pl/case-energy-prices.html</loc>
+ <lastmod>2026-12-29</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.7</priority>
+ </url>
+ <url>
+ <loc>https://kholomyanskiy.com/ru/case-energy-prices.html</loc>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.7</priority>
  </url>
@@ -308,19 +326,19 @@
  </url>
  <url>
  <loc>https://kholomyanskiy.com/training.html</loc>
- <lastmod>2026-12-27</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/pl/training.html</loc>
- <lastmod>2026-12-27</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>
  <url>
  <loc>https://kholomyanskiy.com/ru/training.html</loc>
- <lastmod>2026-12-27</lastmod>
+ <lastmod>2026-12-29</lastmod>
  <changefreq>monthly</changefreq>
  <priority>0.8</priority>
  </url>

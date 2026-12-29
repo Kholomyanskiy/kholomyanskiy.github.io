@@ -32,6 +32,7 @@ BREADCRUMB_PARENT = {
     "decision-system": "products",
     "contact": "index",
     "case-recruitment": "portfolio",
+    "case-energy-prices": "portfolio",
     "case-esowa": "portfolio",
     "case-decor-engine": "portfolio",
     "case-lombardpro": "portfolio",

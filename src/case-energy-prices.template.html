@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TGE energy prices in one spreadsheet: AI training and automation — EVAI Consulting</title>
+<meta name="description" content="In 6.5 hours of training a CFO learned the basics of working with AI and automated the daily transfer of TGE prices. The automation pays back in about five weeks.">
+<link rel="canonical" href="https://kholomyanskiy.com/case-energy-prices.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TGE energy prices in one spreadsheet: AI training and automation — EVAI Consulting">
+<meta property="og:description" content="In 6.5 hours of training a CFO learned the basics of working with AI and automated the daily transfer of TGE prices. The automation pays back in about five weeks.">
+<meta property="og:url" content="https://kholomyanskiy.com/case-energy-prices.html">
+<!-- @include head-common -->
+<meta name="twitter:title" content="TGE energy prices in one spreadsheet: AI training and automation — EVAI Consulting">
+<meta name="twitter:description" content="In 6.5 hours of training a CFO learned the basics of working with AI and automated the daily transfer of TGE prices. The automation pays back in about five weeks.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="img/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="img/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* @include common.css */
+.topnav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1.5px solid var(--ink);padding:0}
+.topnav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.topnav-links a{color:var(--ink-soft);text-decoration:none;letter-spacing:.03em}
+.topnav-links a:hover{color:var(--blue)}
+@media(max-width:680px){.topnav-links{gap:14px;font-size:12px}}
+/* лист страниц услуг */
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--paper);
+  background-image:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-size:32px 32px;
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+}
+.sheet{
+  max-width:880px;
+  margin:16px auto 40px;
+  background:var(--panel);
+  border:1.5px solid var(--ink);
+  box-shadow:8px 8px 0 rgba(27,32,39,.08);
+}
+.tb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft)}
+.tb-main{padding:44px 28px 36px;position:relative}
+.tb-main h1{font-family:'Spectral',serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.15;max-width:640px}
+.tb-main h1 em{font-style:normal;color:var(--blue)}
+.tb-main .sub{margin-top:16px;color:var(--ink-soft);font-size:17px}
+section{padding:40px 28px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:none}
+.secnum{font-family:'JetBrains Mono',monospace;color:var(--blue);font-size:13px;letter-spacing:.1em;display:block;margin-bottom:8px}
+h2{font-family:'Spectral',serif;font-weight:600;font-size:26px;margin-bottom:18px}
+.cta{background:var(--ink);color:#EDEFF2;padding:44px 28px}
+.cta h2{color:#fff}
+footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);display:flex;flex-direction:column;gap:14px;background:var(--panel);border:1.5px solid var(--ink)}
+@media(max-width:680px){
+  .sheet{margin:8px 12px 32px}
+}
+/* ---------- sections ---------- */
+.steps{counter-reset:st;max-width:620px;margin-top:8px}
+.steps li{list-style:none;counter-increment:st;padding:12px 0 12px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:0;top:12px;
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--blue);
+}
+figure{margin:26px 0;max-width:660px}
+figure img{width:100%;height:auto}
+.cta a.btn{
+  display:inline-block;margin-top:10px;
+  font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;
+  color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;
+  padding:13px 26px;text-decoration:none;
+}
+.cta a.btn:hover{background:transparent;color:#EDEFF2}
+.cta a.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.footer-links a{color:var(--ink);text-decoration:none;letter-spacing:.03em;font-weight:500}
+.footer-links a:hover{color:var(--blue)}
+footer a{color:var(--ink);text-decoration:none;font-weight:500}
+footer a:hover{color:var(--blue);text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "$t:h1_title",
+  "description": "$t:meta_desc",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "inLanguage": "en",
+  "url": "https://kholomyanskiy.com/case-energy-prices.html",
+  "author": {"@id": "https://kholomyanskiy.com/#person"},
+  "publisher": {"@id": "https://kholomyanskiy.com/#organization"},
+  "image": "https://kholomyanskiy.com/og-image.png"
+}
+</script>
+</head>
+<body>
+
+<!-- @include topnav current=portfolio -->
+
+<div class="sheet">
+
+  <header class="titleblock">
+    <div class="tb-top">
+      <span class="brand">EVAI CONSULTING</span>
+      <span>EVAI-CASE-2026-07 · v1.0</span>
+    </div>
+    <div class="tb-main">
+      <h1 data-i18n-html="h1_title">Energy exchange prices in one spreadsheet</h1>
+      <p class="sub" data-i18n="tb_sub">CFO, electricity purchasing on the Polish Power Exchange (TGE), Poland, 2026. In use, the client works with it every day.</p>
+    </div>
+  </header>
+
+  <section>
+    <span class="secnum">1.0</span>
+    <h2 data-i18n="s1_h2">The task</h2>
+    <p data-i18n="s1_p1">The CFO is responsible for buying electricity on the Polish Power Exchange, Towarowa Giełda Energii (TGE). Every day, data from the exchange website was copied by hand into several spreadsheets, and the purchase decision followed an analysis against the CFO&#x27;s own criteria. The copying alone took at least 15 minutes a day, about five hours a month. When a trend appeared, analysis took roughly another 15 minutes.</p>
+    <p data-i18n="s1_p2">Until then, the client had used AI only as a search engine in ChatGPT and had no experience with AI tools. The goal was to learn to apply AI to everyday work on real examples.</p>
+  </section>
+
+  <section>
+    <span class="secnum">2.0</span>
+    <h2 data-i18n="s2_h2">Training and automation</h2>
+    <p data-i18n-html="s2_p1">The work took an introductory meeting and four paid <a href="training.html">sessions</a>, 6.5 hours in total. The first sessions covered the basics: what a context window is, how a chat differs from Claude Code, how different models behave. The client prepared the list of tasks to work through: TGE prices, contracts, insurance policies, KPI reporting, presentations.</p>
+    <p data-i18n="s2_p2">The TGE price task came first: it repeats every day, and copying data needs no decisions. It took three hours. In a session, a spreadsheet and a script were built with Claude&#x27;s help. Every day at 16:00 the script runs automatically on the client&#x27;s computer, fetches the exchange data and writes it into one spreadsheet. The same sheet marks trends and shows a signal when it is time to decide. The purchase decision stays with the CFO. Tool: a Claude subscription.</p>
+    <!-- @lang en -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Diagram: before, data from the TGE website copied by hand into several sheets, 15 minutes a day; now, at 16:00 a script moves the data into one sheet with prices and trends, the sheet gives a signal, the CFO makes the purchase decision" font-family="Inter, sans-serif" font-size="13">
+<defs><marker id="ep-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ep-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4A5361" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="200" height="348" rx="12" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="108" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">before</text>
+<line x1="20" y1="48" x2="196" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="33" y="64" width="150" height="34" rx="8" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="108" y="86" text-anchor="middle" fill="#4A5361">TGE website</text>
+<line x1="108" y1="98" x2="108" y2="154" stroke="#4A5361" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#ep-s)"/>
+<text x="118" y="130" fill="#4A5361" font-size="12">by hand</text>
+<rect x="46" y="160" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="40" y="166" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="34" y="172" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="104" y="198" text-anchor="middle" fill="#4A5361" font-size="12">several sheets</text>
+<text x="108" y="254" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="12">15 min a day</text>
+<rect x="228" y="8" width="324" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">now</text>
+<line x1="240" y1="48" x2="540" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="300" y="62" width="180" height="34" rx="8" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="84" text-anchor="middle" fill="#1B2027">TGE website</text>
+<line x1="390" y1="96" x2="390" y2="118" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="300" y="120" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="140" text-anchor="middle" fill="#2B5B8A" font-size="12" font-family="JetBrains Mono, monospace">16:00, script</text>
+<line x1="390" y1="150" x2="390" y2="172" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="270" y="174" width="240" height="56" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<text x="390" y="198" text-anchor="middle" fill="#1E4266" font-weight="600">one sheet</text>
+<text x="390" y="218" text-anchor="middle" fill="#4A5361" font-size="12">prices, trends</text>
+<line x1="390" y1="230" x2="390" y2="252" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="320" y="254" width="140" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="274" text-anchor="middle" fill="#2B5B8A" font-size="12">signal</text>
+<line x1="390" y1="284" x2="390" y2="302" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="260" y="304" width="260" height="44" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="323" text-anchor="middle" fill="#1B2027" font-weight="600">purchase decision</text>
+<text x="390" y="340" text-anchor="middle" fill="#4A5361" font-size="11">CFO</text>
+</svg>
+    <!-- @endlang -->
+    <!-- @lang pl -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Schemat: wcześniej dane ze strony TGE ręcznie przenoszone do kilku arkuszy, 15 minut dziennie; teraz o 16:00 skrypt przenosi dane do jednego arkusza z cenami i trendami, arkusz daje sygnał, decyzję o zakupie podejmuje dyrektor finansowy" font-family="Inter, sans-serif" font-size="13">
+<defs><marker id="ep-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ep-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4A5361" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="200" height="348" rx="12" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="108" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">wcześniej</text>
+<line x1="20" y1="48" x2="196" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="33" y="64" width="150" height="34" rx="8" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="108" y="86" text-anchor="middle" fill="#4A5361">strona TGE</text>
+<line x1="108" y1="98" x2="108" y2="154" stroke="#4A5361" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#ep-s)"/>
+<text x="118" y="130" fill="#4A5361" font-size="12">ręcznie</text>
+<rect x="46" y="160" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="40" y="166" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="34" y="172" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="104" y="198" text-anchor="middle" fill="#4A5361" font-size="12">kilka arkuszy</text>
+<text x="108" y="254" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="12">15 min dziennie</text>
+<rect x="228" y="8" width="324" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">teraz</text>
+<line x1="240" y1="48" x2="540" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="300" y="62" width="180" height="34" rx="8" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="84" text-anchor="middle" fill="#1B2027">strona TGE</text>
+<line x1="390" y1="96" x2="390" y2="118" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="300" y="120" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="140" text-anchor="middle" fill="#2B5B8A" font-size="12" font-family="JetBrains Mono, monospace">16:00, skrypt</text>
+<line x1="390" y1="150" x2="390" y2="172" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="270" y="174" width="240" height="56" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<text x="390" y="198" text-anchor="middle" fill="#1E4266" font-weight="600">jeden arkusz</text>
+<text x="390" y="218" text-anchor="middle" fill="#4A5361" font-size="12">ceny, trendy</text>
+<line x1="390" y1="230" x2="390" y2="252" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="320" y="254" width="140" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="274" text-anchor="middle" fill="#2B5B8A" font-size="12">sygnał</text>
+<line x1="390" y1="284" x2="390" y2="302" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="260" y="304" width="260" height="44" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="323" text-anchor="middle" fill="#1B2027" font-weight="600">decyzja o zakupie</text>
+<text x="390" y="340" text-anchor="middle" fill="#4A5361" font-size="11">dyrektor finansowy</text>
+</svg>
+    <!-- @endlang -->
+    <!-- @lang ru -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="100%" role="img" aria-label="Схема: было: данные с сайта TGE вручную переносятся в несколько таблиц, 15 минут в день; стало: в 16:00 скрипт переносит данные в одну таблицу с ценами и трендами, таблица подаёт сигнал, решение о закупке принимает финансовый директор" font-family="Inter, sans-serif" font-size="13">
+<defs><marker id="ep-k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#1B2027" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ep-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#4A5361" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="200" height="348" rx="12" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="108" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">было</text>
+<line x1="20" y1="48" x2="196" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="33" y="64" width="150" height="34" rx="8" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="108" y="86" text-anchor="middle" fill="#4A5361">сайт TGE</text>
+<line x1="108" y1="98" x2="108" y2="154" stroke="#4A5361" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#ep-s)"/>
+<text x="118" y="130" fill="#4A5361" font-size="12">вручную</text>
+<rect x="46" y="160" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="40" y="166" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1"/>
+<rect x="34" y="172" width="140" height="44" rx="6" fill="#FAFBF7" stroke="#4A5361" stroke-width="1.2"/>
+<text x="104" y="198" text-anchor="middle" fill="#4A5361" font-size="12">несколько таблиц</text>
+<text x="108" y="254" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="12">15 мин в день</text>
+<rect x="228" y="8" width="324" height="348" rx="12" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="36" text-anchor="middle" fill="#4A5361" font-family="JetBrains Mono, monospace" font-size="11">стало</text>
+<line x1="240" y1="48" x2="540" y2="48" stroke="#4A5361" stroke-width="0.8" stroke-opacity="0.5"/>
+<rect x="300" y="62" width="180" height="34" rx="8" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="84" text-anchor="middle" fill="#1B2027">сайт TGE</text>
+<line x1="390" y1="96" x2="390" y2="118" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="300" y="120" width="180" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="140" text-anchor="middle" fill="#2B5B8A" font-size="12" font-family="JetBrains Mono, monospace">16:00, скрипт</text>
+<line x1="390" y1="150" x2="390" y2="172" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="270" y="174" width="240" height="56" rx="10" fill="#2B5B8A" fill-opacity="0.10" stroke="#2B5B8A" stroke-width="1.4"/>
+<text x="390" y="198" text-anchor="middle" fill="#1E4266" font-weight="600">одна таблица</text>
+<text x="390" y="218" text-anchor="middle" fill="#4A5361" font-size="12">цены, тренды</text>
+<line x1="390" y1="230" x2="390" y2="252" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="320" y="254" width="140" height="30" rx="15" fill="#FAFBF7" stroke="#2B5B8A" stroke-width="1.2"/>
+<text x="390" y="274" text-anchor="middle" fill="#2B5B8A" font-size="12">сигнал</text>
+<line x1="390" y1="284" x2="390" y2="302" stroke="#1B2027" stroke-width="1.5" marker-end="url(#ep-k)"/>
+<rect x="260" y="304" width="260" height="44" rx="10" fill="#FAFBF7" stroke="#1B2027" stroke-width="1.5"/>
+<text x="390" y="323" text-anchor="middle" fill="#1B2027" font-weight="600">решение о закупке</text>
+<text x="390" y="340" text-anchor="middle" fill="#4A5361" font-size="11">финансовый директор</text>
+</svg>
+    <!-- @endlang -->
+  </section>
+
+  <section>
+    <span class="secnum">3.0</span>
+    <h2 data-i18n="s3_h2">Result</h2>
+    <p data-i18n="s3_p1">Manual copying of TGE data is no longer needed: about five hours a month (client&#x27;s estimate) are free for other work. One spreadsheet replaces several, and it shows at a glance when prices deserve a closer look. The client uses it every day.</p>
+    <p data-i18n="s3_p2">The automation pays for itself in about five weeks. This is an estimate: three hours of automation work at the site&#x27;s training price plus the subscription were compared with manual copying time at the median CFO rate in Poland. Analysis time during trends and employer contributions were not counted, so the estimate is cautious. The introductory part of the training is not included in this calculation.</p>
+    <p data-i18n="s3_p3">Contract review and comparison of insurance policies are still done by hand and are queued for the next sessions.</p>
+  </section>
+
+  <section>
+    <span class="secnum">4.0</span>
+    <h2 data-i18n="s4_h2">What carries over</h2>
+    <p data-i18n="s4_p">A good place to start is a task that repeats every day and involves a lot of mechanical work, such as moving data from one place to another. It is the easiest to describe, the effect shows from day one, and it doubles as practice in working with AI. The same approach fits exchange rates, tariffs, supplier prices and any data copied from a website into a spreadsheet every day.</p>
+  </section>
+
+  <div class="cta">
+    <h2 data-i18n="cta_h2">Discuss a similar task:</h2>
+    <a class="btn" href="https://cal.com/kholomyanskiy/30min" target="_blank" rel="noopener" data-i18n="cta_btn">free 30-minute call →</a>
+  </div>
+
+</div>
+
+<!-- @include footer -->
+<script>
+var T = {
+  ru: {
+    page_title: "Цены энергобиржи TGE в одной таблице: обучение ИИ и автоматизация — EVAI Consulting",
+    meta_desc: "За 6,5 часа обучения финансовый директор освоил основы работы с ИИ и автоматизировал ежедневный перенос цен TGE. Автоматизация окупается примерно за пять недель.",
+    h1_title: "Цены энергобиржи в одной таблице",
+    tb_sub: "Финансовый директор, закупка электроэнергии на Towarowa Giełda Energii, Польша, 2026. Работает, клиент пользуется каждый день.",
+    s1_h2: "Задача",
+    s1_p1: "Финансовый директор отвечает за закупку электроэнергии на Towarowa Giełda Energii (TGE). Каждый день данные с сайта биржи вручную переносились в несколько таблиц, а решение о закупке принималось после самостоятельного анализа по своим критериям. На один перенос уходило не меньше 15 минут в день, около пяти часов в месяц. Когда появлялся тренд, ещё около 15 минут занимал анализ.",
+    s1_p2: "ИИ до этого использовался только как поисковик в ChatGPT, опыта работы с ИИ-инструментами не было. Задача была научиться применять ИИ в своей рабочей рутине на реальных примерах.",
+    s2_h2: "Обучение и автоматизация",
+    s2_p1: "Работа прошла за вводную встречу и четыре платные <a href=\"training.html\">сессии</a>, всего 6,5 часа. Первые сессии ушли на основы: что такое контекстное окно, чем чат отличается от Claude Code, как ведут себя разные модели. Перечень задач для разбора клиент подготовил сам: цены TGE, договоры, страховые полисы, отчётность по показателям, презентации.",
+    s2_p2: "Первой взята задача с ценами TGE: она повторяется каждый день, а перенос данных не требует решений. На неё ушло три часа. На сессии с помощью Claude собраны таблица и скрипт. Каждый день в 16:00 скрипт автоматически запускается на компьютере клиента, забирает данные биржи и записывает их в одну таблицу. Там же отмечаются тренды и появляется сигнал, что пора принимать решение. Решение о закупке остаётся за финансовым директором. Инструмент: подписка Claude.",
+    s3_h2: "Результат",
+    s3_p1: "Ручной перенос данных TGE больше не нужен: около пяти часов в месяц (оценка клиента) освободились для другой работы. Вместо нескольких таблиц одна, и в ней сразу видно, когда пора смотреть внимательнее. Клиент пользуется таблицей каждый день.",
+    s3_p2: "Автоматизация окупается примерно за пять недель. Это оценка: сравнивались три часа работы над автоматизацией по цене обучения на сайте плюс подписка и время ручного переноса по медианной ставке финансового директора в Польше. Время на анализ при трендах и взносы работодателя не учитывались, поэтому оценка осторожная. Вводная часть обучения в этот расчёт не входит.",
+    s3_p3: "Проверка договоров и сравнение страховых полисов пока делаются вручную и стоят в очереди на следующие сессии.",
+    s4_h2: "Что из этого следует",
+    s4_p: "Начинать стоит с задачи, которая повторяется каждый день и в которой много механической работы, например переноса данных из одного места в другое. Её проще всего описать, результат виден с первого дня, и на ней же человек учится работать с ИИ. Тот же подход годится для курсов валют, тарифов, цен поставщиков и любых данных, которые каждый день копируются с сайта в таблицу.",
+    cta_h2: "Обсудить похожую задачу:",
+    cta_btn: "бесплатные 30 минут →"
+  },
+  pl: {
+    page_title: "Ceny z TGE w jednym arkuszu: nauka pracy z AI i automatyzacja — EVAI Consulting",
+    meta_desc: "W 6,5 godziny nauki dyrektor finansowy opanował podstawy pracy z AI i zautomatyzował codzienne przenoszenie cen z TGE. Automatyzacja zwraca się w około pięć tygodni.",
+    h1_title: "Ceny z giełdy energii w jednym arkuszu",
+    tb_sub: "Dyrektor finansowy, zakup energii elektrycznej na Towarowej Giełdzie Energii, Polska, 2026. Działa, klient korzysta codziennie.",
+    s1_h2: "Zadanie",
+    s1_p1: "Dyrektor finansowy odpowiada za zakup energii elektrycznej na Towarowej Giełdzie Energii (TGE). Codziennie dane ze strony giełdy były ręcznie przenoszone do kilku arkuszy, a decyzja o zakupie zapadała po samodzielnej analizie według własnych kryteriów. Samo przenoszenie zajmowało co najmniej 15 minut dziennie, około pięciu godzin miesięcznie. Gdy pojawiał się trend, analiza zajmowała kolejne około 15 minut.",
+    s1_p2: "Wcześniej klient używał AI tylko jako wyszukiwarki w ChatGPT i nie miał doświadczenia z narzędziami AI. Celem była nauka stosowania AI we własnej codziennej pracy na prawdziwych przykładach.",
+    s2_h2: "Nauka i automatyzacja",
+    s2_p1: "Całość to spotkanie wprowadzające i cztery płatne <a href=\"training.html\">sesje</a>, łącznie 6,5 godziny. Pierwsze sesje objęły podstawy: czym jest okno kontekstowe, czym czat różni się od Claude Code, jak zachowują się różne modele. Listę zadań do omówienia klient przygotował sam: ceny z TGE, umowy, polisy ubezpieczeniowe, raportowanie wskaźników, prezentacje.",
+    s2_p2: "Na początek wybrano zadanie z cenami TGE: powtarza się codziennie, a samo przenoszenie danych nie wymaga decyzji. Zajęło to trzy godziny. Na sesji z pomocą Claude powstały arkusz i skrypt. Codziennie o 16:00 skrypt automatycznie uruchamia się na komputerze klienta, pobiera dane z giełdy i zapisuje je w jednym arkuszu. Tam też oznaczane są trendy i pojawia się sygnał, że czas podjąć decyzję. Decyzja o zakupie należy do dyrektora finansowego. Narzędzie: subskrypcja Claude.",
+    s3_h2: "Rezultat",
+    s3_p1: "Ręczne przenoszenie danych z TGE nie jest już potrzebne: około pięciu godzin miesięcznie (szacunek klienta) zwolniło się na inną pracę. Zamiast kilku arkuszy jest jeden i od razu widać w nim, kiedy warto przyjrzeć się cenom uważniej. Klient korzysta z arkusza codziennie.",
+    s3_p2: "Automatyzacja zwraca się w około pięć tygodni. To szacunek: porównano trzy godziny pracy nad automatyzacją według cennika nauki na stronie wraz z subskrypcją z czasem ręcznego przenoszenia według mediany stawki dyrektora finansowego w Polsce. Czas analizy przy trendach i składki pracodawcy nie były liczone, więc szacunek jest ostrożny. Wprowadzająca część nauki nie wchodzi do tego rachunku.",
+    s3_p3: "Sprawdzanie umów i porównywanie polis ubezpieczeniowych nadal odbywa się ręcznie i czeka na kolejne sesje.",
+    s4_h2: "Co z tego wynika",
+    s4_p: "Warto zacząć od zadania, które powtarza się codziennie i zawiera dużo mechanicznej pracy, na przykład przenoszenia danych z jednego miejsca w drugie. Najłatwiej je opisać, efekt widać od pierwszego dnia, a przy okazji uczy ono pracy z AI. To samo podejście sprawdza się przy kursach walut, taryfach, cenach dostawców i wszelkich danych, które codziennie kopiuje się ze strony do arkusza.",
+    cta_h2: "Omówić podobne zadanie:",
+    cta_btn: "bezpłatna rozmowa 30 minut →"
+  },
+  en: {
+    page_title: "TGE energy prices in one spreadsheet: AI training and automation — EVAI Consulting",
+    meta_desc: "In 6.5 hours of training a CFO learned the basics of working with AI and automated the daily transfer of TGE prices. The automation pays back in about five weeks.",
+    h1_title: "Energy exchange prices in one spreadsheet",
+    tb_sub: "CFO, electricity purchasing on the Polish Power Exchange (TGE), Poland, 2026. In use, the client works with it every day.",
+    s1_h2: "The task",
+    s1_p1: "The CFO is responsible for buying electricity on the Polish Power Exchange, Towarowa Giełda Energii (TGE). Every day, data from the exchange website was copied by hand into several spreadsheets, and the purchase decision followed an analysis against the CFO's own criteria. The copying alone took at least 15 minutes a day, about five hours a month. When a trend appeared, analysis took roughly another 15 minutes.",
+    s1_p2: "Until then, the client had used AI only as a search engine in ChatGPT and had no experience with AI tools. The goal was to learn to apply AI to everyday work on real examples.",
+    s2_h2: "Training and automation",
+    s2_p1: "The work took an introductory meeting and four paid <a href=\"training.html\">sessions</a>, 6.5 hours in total. The first sessions covered the basics: what a context window is, how a chat differs from Claude Code, how different models behave. The client prepared the list of tasks to work through: TGE prices, contracts, insurance policies, KPI reporting, presentations.",
+    s2_p2: "The TGE price task came first: it repeats every day, and copying data needs no decisions. It took three hours. In a session, a spreadsheet and a script were built with Claude's help. Every day at 16:00 the script runs automatically on the client's computer, fetches the exchange data and writes it into one spreadsheet. The same sheet marks trends and shows a signal when it is time to decide. The purchase decision stays with the CFO. Tool: a Claude subscription.",
+    s3_h2: "Result",
+    s3_p1: "Manual copying of TGE data is no longer needed: about five hours a month (client's estimate) are free for other work. One spreadsheet replaces several, and it shows at a glance when prices deserve a closer look. The client uses it every day.",
+    s3_p2: "The automation pays for itself in about five weeks. This is an estimate: three hours of automation work at the site's training price plus the subscription were compared with manual copying time at the median CFO rate in Poland. Analysis time during trends and employer contributions were not counted, so the estimate is cautious. The introductory part of the training is not included in this calculation.",
+    s3_p3: "Contract review and comparison of insurance policies are still done by hand and are queued for the next sessions.",
+    s4_h2: "What carries over",
+    s4_p: "A good place to start is a task that repeats every day and involves a lot of mechanical work, such as moving data from one place to another. It is the easiest to describe, the effect shows from day one, and it doubles as practice in working with AI. The same approach fits exchange rates, tariffs, supplier prices and any data copied from a website into a spreadsheet every day.",
+    cta_h2: "Discuss a similar task:",
+    cta_btn: "free 30-minute call →"
+  }
+};
+
+function setLang(lang) {
+  if (!T[lang]) return;
+  document.querySelectorAll('[data-i18n]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n');
+    if (T[lang][k] !== undefined) el.textContent = T[lang][k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el) {
+    var k = el.getAttribute('data-i18n-html');
+    if (T[lang][k] !== undefined) el.innerHTML = T[lang][k];
+  });
+  document.documentElement.lang = lang;
+  if (T[lang].page_title) document.title = T[lang].page_title;
+  var md = document.querySelector('meta[name="description"]');
+  if (md && T[lang].meta_desc) md.content = T[lang].meta_desc;
+  localStorage.setItem('site-lang', lang);
+}
+
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  var ul = p.get('lang');
+  if (ul && T[ul]) { setLang(ul); return; }
+  var saved = localStorage.getItem('site-lang');
+  if (saved && T[saved]) setLang(saved);
+})();
+</script>
+
+</body>
+</html>
