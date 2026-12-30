@@ -159,7 +159,7 @@ footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrai
 @media(max-width:680px){
   .sheet{margin:8px 12px 32px}
 }
-#audit-contact{scroll-margin-top:70px}
+#audit-contact,#audit-formats,#audit-department{scroll-margin-top:70px}
 .stamp{
   position:absolute;top:36px;right:28px;
   border:2px solid var(--stamp);color:var(--stamp);
@@ -187,6 +187,9 @@ p.lead{font-size:17.5px}
 .spec-row p{font-size:14.5px;color:var(--ink-soft);margin:0}
 .formats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
 .card{border:1.5px solid var(--ink);background:var(--paper);display:flex;flex-direction:column}
+.card-link{position:relative}
+.card-link .btn2::after{content:"";position:absolute;inset:0}
+.card-link:hover{border-color:var(--blue)}
 .card-head{padding:16px 20px;border-bottom:1px solid var(--line)}
 .card-head .tag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .card-head h3{font-family:'Spectral',serif;font-size:22px;font-weight:600;margin-top:4px}
@@ -374,7 +377,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <div class="tb-main">
       <span class="stamp" data-i18n="stamp">Active</span>
       <h1 data-i18n-html="h1_title">AI Audit: <em>before adoption</em> and when AI is already in use</h1>
-      <p class="sub" data-i18n="tb_sub">There are two situations: there is no AI yet and it is unclear which tasks to hand over, or AI is already in place and brings no result. The audit looks at how people actually work and shows what to hand to AI, where ordinary automation is enough and what to keep human. The adoption decision stays with you.</p>
+      <p class="sub" data-i18n="tb_sub">The audit answers which tasks are worth handing to AI and what that would bring. If AI is already in place and brings no result, the audit shows why and what to change. It ends with a written report: conclusions and the order of steps. The adoption decision stays with you.</p>
       <div class="card-action"><a class="btn2" href="#audit-contact" data-i18n="tb_cta">Discuss the audit: 30 min, free →</a></div>
     </div>
     <div class="tb-meta">
@@ -386,11 +389,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   </header>
 
   <section>
-    <span class="secnum" data-i18n="s1_num">1.0 // PROBLEM</span>
-    <h2 data-i18n="s1_h2">Which tasks to hand to AI. Or why AI is not working</h2>
-    <p class="lead" data-i18n="s1_lead">The audit answers one of two questions. Which one is yours becomes clear in the free call.</p>
+    <span class="secnum" data-i18n="s1_num">1.0 // SITUATION</span>
+    <h2 data-i18n="s1_h2">Which situation is yours?</h2>
+    <p class="lead" data-i18n="s1_lead">Each card leads to the right format with its price and timeline. If your situation is different, it can be discussed in the free call. Prices are net.</p>
     <div class="formats">
-      <div class="card">
+      <div class="card card-link">
         <div class="card-head">
           <span class="tag" data-i18n="s1_c1_tag">Scenario 1</span>
           <h3 data-i18n="s1_c1_h3">No AI yet</h3>
@@ -399,11 +402,18 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s1_c1_li1">There is a lot of manual work, and it looks like AI could do part of it.</li>
             <li data-i18n="s1_c1_li2">It is unclear which tasks to hand to AI, which not, and what it would bring.</li>
-            <li data-i18n="s1_c1_li3">The audit shows what the work consists of, which tasks are worth handing to AI and how much time that frees up.</li>
+            <li data-i18n="s1_c1_li3">The report shows what to hand to AI, where ordinary automation is enough, what to keep human and where to start.</li>
           </ul>
         </div>
+        <div class="card-foot">
+          <span class="price" data-i18n="s1_c1_price">from 3,900 zł</span>
+          <span class="term" data-i18n="s1_c1_term">one process, role or department</span>
+        </div>
+        <div class="card-action">
+          <a class="btn2" href="#audit-formats" data-i18n="s1_c1_btn">Choose a format →</a>
+        </div>
       </div>
-      <div class="card">
+      <div class="card card-link">
         <div class="card-head">
           <span class="tag" data-i18n="s1_c2_tag">Scenario 2</span>
           <h3 data-i18n="s1_c2_h3">AI is in place, but there is no result</h3>
@@ -412,8 +422,15 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s1_c2_li1">A tool was rolled out, but people use it only now and then.</li>
             <li data-i18n="s1_c2_li2">Or employees use ChatGPT, Claude or Copilot on their own, and management cannot see what is going on.</li>
-            <li data-i18n="s1_c2_li3">The audit finds out why AI did not take hold, what to change and how to tell, a couple of months later, that things got better.</li>
+            <li data-i18n="s1_c2_li3">The report shows why AI did not take hold, what to change and which criteria to check after 30, 60 and 90 days to see whether things have improved.</li>
           </ul>
+        </div>
+        <div class="card-foot">
+          <span class="price" data-i18n="s1_c2_price">from 10,900 zł</span>
+          <span class="term" data-i18n="s1_c2_term">department audit</span>
+        </div>
+        <div class="card-action">
+          <a class="btn2" href="#audit-department" data-i18n="s1_c2_btn">See the department audit →</a>
         </div>
       </div>
     </div>
@@ -464,7 +481,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <p class="muted" data-i18n-html="s3r_next">The next step is chosen from the report: <a href="/solution-design.html">solution design</a>, <a href="/spec.html">specification</a>, <a href="/implementation.html">implementation</a>, <a href="/training.html">training on your own tasks</a> or a <a href="/workshop.html">team workshop</a> if the report shows that people do not know how to work with AI. The criteria in the report also allow a follow-up review later.</p>
   </section>
 
-  <section>
+  <section id="audit-formats">
     <span class="secnum" data-i18n="s3_num">4.0 // FORMATS</span>
     <h2 data-i18n="s3_h2">Three formats</h2>
     <div class="formats">
@@ -490,7 +507,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <a class="btn2" href="#audit-contact" data-format="express" data-i18n="s3_c1_btn">Request Express Audit →</a>
         </div>
       </div>
-      <div class="card">
+      <div class="card" id="audit-department">
         <div class="card-head">
           <span class="tag" data-i18n="s3_c2_tag">For a department</span>
           <h3 data-i18n="s3_c2_h3">Department Audit</h3>

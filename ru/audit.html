@@ -159,7 +159,7 @@ footer{max-width:880px;margin:0 auto 48px;padding:24px 32px;font-family:'JetBrai
 @media(max-width:680px){
   .sheet{margin:8px 12px 32px}
 }
-#audit-contact{scroll-margin-top:70px}
+#audit-contact,#audit-formats,#audit-department{scroll-margin-top:70px}
 .stamp{
   position:absolute;top:36px;right:28px;
   border:2px solid var(--stamp);color:var(--stamp);
@@ -187,6 +187,9 @@ p.lead{font-size:17.5px}
 .spec-row p{font-size:14.5px;color:var(--ink-soft);margin:0}
 .formats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
 .card{border:1.5px solid var(--ink);background:var(--paper);display:flex;flex-direction:column}
+.card-link{position:relative}
+.card-link .btn2::after{content:"";position:absolute;inset:0}
+.card-link:hover{border-color:var(--blue)}
 .card-head{padding:16px 20px;border-bottom:1px solid var(--line)}
 .card-head .tag{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .card-head h3{font-family:'Spectral',serif;font-size:22px;font-weight:600;margin-top:4px}
@@ -374,7 +377,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <div class="tb-main">
       <span class="stamp" data-i18n="stamp">Действует</span>
       <h1 data-i18n-html="h1_title">Аудит ИИ: <em>перед внедрением</em> и когда ИИ уже в работе</h1>
-      <p class="sub" data-i18n="tb_sub">Ситуаций две: ИИ ещё нет и непонятно, какие задачи ему передать, или ИИ уже есть, а результата нет. Аудит разбирает реальную работу людей и показывает, что передать ИИ, где хватит обычной автоматизации, что оставить людям. Решение о внедрении остаётся за вами.</p>
+      <p class="sub" data-i18n="tb_sub">Аудит отвечает на вопрос, какие задачи стоит передать ИИ и что это даст. Если ИИ уже внедрён, а результата нет, аудит показывает, почему так вышло и что изменить. На выходе письменный отчёт с выводами и порядком действий. Решение о внедрении остаётся за вами.</p>
       <div class="card-action"><a class="btn2" href="#audit-contact" data-i18n="tb_cta">Обсудить аудит: 30 минут, бесплатно →</a></div>
     </div>
     <div class="tb-meta">
@@ -386,11 +389,11 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
   </header>
 
   <section>
-    <span class="secnum" data-i18n="s1_num">1.0 // ПРОБЛЕМА</span>
-    <h2 data-i18n="s1_h2">Какие задачи передать ИИ. Или почему ИИ не работает</h2>
-    <p class="lead" data-i18n="s1_lead">Аудит отвечает на один из двух вопросов. Какой из них ваш, становится ясно на бесплатном разговоре.</p>
+    <span class="secnum" data-i18n="s1_num">1.0 // СИТУАЦИЯ</span>
+    <h2 data-i18n="s1_h2">Какая ситуация ваша?</h2>
+    <p class="lead" data-i18n="s1_lead">Карточка ведёт к подходящему формату с ценой и сроком. Если ситуация другая, её можно разобрать на бесплатном разговоре. Цены нетто.</p>
     <div class="formats">
-      <div class="card">
+      <div class="card card-link">
         <div class="card-head">
           <span class="tag" data-i18n="s1_c1_tag">Сценарий 1</span>
           <h3 data-i18n="s1_c1_h3">ИИ ещё нет</h3>
@@ -399,11 +402,18 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s1_c1_li1">Ручной работы много, и кажется, что часть её мог бы делать ИИ.</li>
             <li data-i18n="s1_c1_li2">Непонятно, какие задачи стоит передать ИИ, какие нет и что это даст.</li>
-            <li data-i18n="s1_c1_li3">Аудит показывает, из каких задач состоит работа, какие из них стоит передать ИИ и сколько времени это освободит.</li>
+            <li data-i18n="s1_c1_li3">В отчёте: что передать ИИ, где хватит обычной автоматизации, что оставить людям и с чего начать.</li>
           </ul>
         </div>
+        <div class="card-foot">
+          <span class="price" data-i18n="s1_c1_price">от 3 900 zł</span>
+          <span class="term" data-i18n="s1_c1_term">один процесс, роль или отдел</span>
+        </div>
+        <div class="card-action">
+          <a class="btn2" href="#audit-formats" data-i18n="s1_c1_btn">Выбрать формат →</a>
+        </div>
       </div>
-      <div class="card">
+      <div class="card card-link">
         <div class="card-head">
           <span class="tag" data-i18n="s1_c2_tag">Сценарий 2</span>
           <h3 data-i18n="s1_c2_h3">ИИ уже есть, а результата нет</h3>
@@ -412,8 +422,15 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <ul>
             <li data-i18n="s1_c2_li1">Инструмент внедрили, а пользуются им от случая к случаю.</li>
             <li data-i18n="s1_c2_li2">Или сотрудники сами работают в ChatGPT, Claude, Copilot, а руководство не видит, что происходит.</li>
-            <li data-i18n="s1_c2_li3">Аудит выясняет, почему ИИ не прижился, что изменить и как через пару месяцев понять, что стало лучше.</li>
+            <li data-i18n="s1_c2_li3">В отчёте: почему ИИ не прижился, что изменить и по каким критериям через 30, 60 и 90 дней проверить, стало ли лучше.</li>
           </ul>
+        </div>
+        <div class="card-foot">
+          <span class="price" data-i18n="s1_c2_price">от 10 900 zł</span>
+          <span class="term" data-i18n="s1_c2_term">аудит отдела</span>
+        </div>
+        <div class="card-action">
+          <a class="btn2" href="#audit-department" data-i18n="s1_c2_btn">Смотреть аудит отдела →</a>
         </div>
       </div>
     </div>
@@ -464,7 +481,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
     <p class="muted" data-i18n-html="s3r_next">Следующий шаг выбирается по отчёту: <a href="/ru/solution-design.html">проектирование решения</a>, <a href="/ru/spec.html">спецификация</a>, <a href="/ru/implementation.html">внедрение</a>, <a href="/ru/training.html">обучение на задачах</a> или <a href="/ru/workshop.html">практикум для команды</a>, если отчёт показал, что люди не умеют работать с ИИ. По критериям из отчёта позже можно провести повторную оценку.</p>
   </section>
 
-  <section>
+  <section id="audit-formats">
     <span class="secnum" data-i18n="s3_num">4.0 // ФОРМАТЫ</span>
     <h2 data-i18n="s3_h2">Три формата</h2>
     <div class="formats">
@@ -490,7 +507,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <a class="btn2" href="#audit-contact" data-format="express" data-i18n="s3_c1_btn">Заказать экспресс-аудит →</a>
         </div>
       </div>
-      <div class="card">
+      <div class="card" id="audit-department">
         <div class="card-head">
           <span class="tag" data-i18n="s3_c2_tag">Для отдела</span>
           <h3 data-i18n="s3_c2_h3">Аудит отдела</h3>
