@@ -133,6 +133,7 @@ p.lead{font-size:17.5px}
 .contact-form input[type=text],.contact-form input[type=email],.contact-form select,.contact-form textarea{width:100%;background:#2A313C;border:1px solid #4A5361;color:#EDEFF2;padding:10px 12px;font-family:'Inter',sans-serif;font-size:14px}
 .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
 .contact-form textarea{resize:vertical;min-height:120px}
+.contact-form label.cf-check{display:flex;align-items:center;gap:8px;margin:10px 0 0;cursor:pointer}
 .contact-form button{align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;padding:12px 26px;cursor:pointer}
 .contact-form button:hover{background:transparent;color:#EDEFF2}
 .contact-form button:disabled{opacity:.6;cursor:default}
@@ -442,6 +443,7 @@ footer a:hover{color:var(--blue);text-decoration:underline}
           <option value="role" data-i18n="form.f_role">Role Audit</option>
           <option value="unsure" data-i18n="form.f_unsure" selected>Not sure yet, help me choose</option>
         </select>
+        <label class="cf-check"><input type="checkbox" name="ai_in_use" value="yes"> <span data-i18n="form.ai_in_use">AI is already in use</span></label>
       </div>
       <div>
         <label for="cf-name" data-i18n="form.name">Name</label>
@@ -563,7 +565,7 @@ var T = {
     s7_p: "Коротко опишите задачу: процесс, отдел или ситуацию с ИИ. В ответ придёт приглашение на бесплатный 30-минутный разговор.",
     s7_alt_text: "или",
     s3_c1_btn: "Заказать экспресс-аудит →", s3_c2_btn: "Заказать аудит отдела →",
-    "form.format": "Формат", "form.f_express": "Экспресс-аудит", "form.f_department": "Аудит отдела", "form.f_unsure": "Пока не знаю, помогите выбрать",
+    "form.format": "Формат", "form.ai_in_use": "ИИ уже используется", "form.f_express": "Экспресс-аудит", "form.f_department": "Аудит отдела", "form.f_unsure": "Пока не знаю, помогите выбрать",
     "form.privacy": "Отправляя форму, вы передаёте имя, email и текст сообщения, они нужны для ответа. Подробнее: <a href=\"privacy.html\">Политика конфиденциальности</a>.", "form.name": "Имя", "form.email": "Email", "form.message": "Сообщение", "form.submit": "Отправить →",
     "form.sending": "Отправка...", "form.success": "Спасибо, сообщение отправлено. Ответ придёт в течение одного-двух дней.",
     "form.error": "Не получилось отправить. Напишите напрямую на artem@kholomyanskiy.com",
@@ -660,7 +662,7 @@ var T = {
     s7_p: "Opisz krótko zadanie: proces, dział lub sytuację z AI. W odpowiedzi przyjdzie zaproszenie na bezpłatną 30-minutową rozmowę.",
     s7_alt_text: "lub",
     s3_c1_btn: "Zamów audyt ekspresowy →", s3_c2_btn: "Zamów audyt działu →",
-    "form.format": "Format", "form.f_express": "Audyt ekspresowy", "form.f_department": "Audyt działu", "form.f_unsure": "Jeszcze nie wiem, pomóż wybrać",
+    "form.format": "Format", "form.ai_in_use": "AI jest już używane", "form.f_express": "Audyt ekspresowy", "form.f_department": "Audyt działu", "form.f_unsure": "Jeszcze nie wiem, pomóż wybrać",
     "form.privacy": "Wysyłając formularz, przekazujesz imię, e-mail i treść wiadomości, potrzebne do odpowiedzi. Szczegóły: <a href=\"privacy.html\">Polityka prywatności</a>.", "form.name": "Imię", "form.email": "Email", "form.message": "Wiadomość", "form.submit": "Wyślij →",
     "form.sending": "Wysyłanie...", "form.success": "Wiadomość została wysłana. Odpowiedź przyjdzie w ciągu jednego lub dwóch dni.",
     "form.error": "Nie udało się wysłać. Napisz bezpośrednio na artem@kholomyanskiy.com",
@@ -757,7 +759,7 @@ var T = {
     s7_p: "Briefly describe the task: a process, a department or a situation with AI. The reply is an invitation to a free 30-minute call.",
     s7_alt_text: "or",
     s3_c1_btn: "Request Express Audit →", s3_c2_btn: "Request Department Audit →",
-    "form.format": "Format", "form.f_express": "Express Audit", "form.f_department": "Department Audit", "form.f_unsure": "Not sure yet, help me choose",
+    "form.format": "Format", "form.ai_in_use": "AI is already in use", "form.f_express": "Express Audit", "form.f_department": "Department Audit", "form.f_unsure": "Not sure yet, help me choose",
     "form.privacy": "By sending this form you share your name, email and message, which are needed to reply. Details: <a href=\"privacy.html\">Privacy policy</a>.", "form.name": "Name", "form.email": "Email", "form.message": "Message", "form.submit": "Send →",
     "form.sending": "Sending...", "form.success": "Thanks, your message has been sent. You'll get a reply within a day or two.",
     "form.error": "Couldn't send it. Please write directly to artem@kholomyanskiy.com",

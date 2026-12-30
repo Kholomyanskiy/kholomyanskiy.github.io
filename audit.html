@@ -233,6 +233,7 @@ p.lead{font-size:17.5px}
 .contact-form input[type=text],.contact-form input[type=email],.contact-form select,.contact-form textarea{width:100%;background:#2A313C;border:1px solid #4A5361;color:#EDEFF2;padding:10px 12px;font-family:'Inter',sans-serif;font-size:14px}
 .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
 .contact-form textarea{resize:vertical;min-height:120px}
+.contact-form label.cf-check{display:flex;align-items:center;gap:8px;margin:10px 0 0;cursor:pointer}
 .contact-form button{align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:.06em;color:var(--ink);background:#EDEFF2;border:1.5px solid #EDEFF2;padding:12px 26px;cursor:pointer}
 .contact-form button:hover{background:transparent;color:#EDEFF2}
 .contact-form button:disabled{opacity:.6;cursor:default}
@@ -619,6 +620,7 @@ document.querySelectorAll('.nav-drop').forEach(function(d){
           <option value="role" data-i18n="form.f_role">Role Audit</option>
           <option value="unsure" data-i18n="form.f_unsure" selected>Not sure yet, help me choose</option>
         </select>
+        <label class="cf-check"><input type="checkbox" name="ai_in_use" value="yes"> <span data-i18n="form.ai_in_use">AI is already in use</span></label>
       </div>
       <div>
         <label for="cf-name" data-i18n="form.name">Name</label>
