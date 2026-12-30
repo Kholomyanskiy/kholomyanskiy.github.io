@@ -25,6 +25,7 @@ audit.html            аудит ИИ: Express (один процесс) от 3 
 spec.html             спецификация как услуга: реанимация от 2 500 zł, фундамент от 5 000 zł
 consulting.html       консультации: 150 zł/час, только разговор, без формы
 training.html         обучение на задачах клиента: сессия 60 мин 250 zł, 90 мин 375 zł, пакет 1 499 zł, без формы
+claude-training.html   обучение Claude и Claude Code: цены как на training, без формы
 workshop.html         практикум для команды 2–5: от 3 900 zł, без формы
 solution-design.html  проектирование AI-решения от 4 500 zł
 implementation.html   внедрение AI-решения: от 2 500 / 6 000 / 15 000 zł
@@ -64,14 +65,14 @@ docs/                 ТЗ, бэклог, копилка; локально, в .
 | Файл | Что | Метка в шаблоне |
 |---|---|---|
 | `footer.html` | подвал всех страниц сборки и словаря | `<!-- @include footer -->` |
-| `topnav.html` | шапка всех страниц, кроме 404 и статей | `<!-- @include topnav current=services -->` (на главной и privacy без `current`, в словаре `current=glossary`, на audit/spec/consulting/training/workshop/solution-design/implementation/kalkulator `current=services,<страница>`, на metodichka `current=products,metodichka`, на anss `current=products,anss`, на contact `current=contact`) |
+| `topnav.html` | шапка всех страниц, кроме 404 и статей | `<!-- @include topnav current=services -->` (на главной и privacy без `current`, в словаре `current=glossary`, на audit/spec/consulting/training/claude-training/workshop/solution-design/implementation/kalkulator `current=services,<страница>`, на metodichka `current=products,metodichka`, на anss `current=products,anss`, на contact `current=contact`) |
 | `head-common.html` | og:image, twitter:card, og:locale | `<!-- @include head-common -->` |
 | `common.css` | правила, одинаковые на всех страницах | `/* @include common.css */` в начале `<style>` |
 | `topnav.css` | правила, одинаковые на всех страницах с шапкой | отдельной метки нет: идёт следом за `common.css` на страницах с `topnav` |
 | `common.i18n.json` | ключи шапки и подвала на трёх языках | |
 
 - `current=` ставит `class="current"` у ссылки раздела; несколько значений через запятую помечают каждую ссылку (раздел и пункт выпадающего списка).
-- Вёрстка листа audit, spec, consulting, kalkulator (ширина 880px, поля 28px) лежит в самих шаблонах, блок `/* лист страниц услуг */` сразу после `topnav`-правил. Правится в десяти шаблонах одинаково: audit, spec, consulting, training, workshop, solution-design, implementation, kalkulator, anss, contact.
+- Вёрстка листа audit, spec, consulting, kalkulator (ширина 880px, поля 28px) лежит в самих шаблонах, блок `/* лист страниц услуг */` сразу после `topnav`-правил. Правится в одиннадцати шаблонах одинаково: audit, spec, consulting, training, claude-training, workshop, solution-design, implementation, kalkulator, anss, contact.
 - Если ключ из `common.i18n.json` есть в словаре шаблона с другим значением, сборка останавливается со списком. Неизвестная метка `@include` тоже останавливает сборку.
 - Часть правил шапки и подвала осталась в шаблонах: перенос поменял бы порядок каскада. Список в `HANDOFF.md`, раздел ТЗ-I.
 - Все страницы, кроме 404 и статей, используют `topnav`. На metodichka ссылка на аудит (`nav_service`) стоит в начале титульного блока.

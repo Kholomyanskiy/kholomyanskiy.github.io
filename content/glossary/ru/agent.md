@@ -72,3 +72,5 @@ updated: 2026-12-03
 **Связанные термины:** [Human-in-the-loop](slownik/human-in-the-loop.html) · [Галлюцинация](slownik/hallucination.html) · [Стоимость владения](slownik/total-cost-of-ownership.html) · [RAG](slownik/rag.html) · [Промпт](slownik/prompt.html)
 
 Нужно понять, хватит ли бота или нужен агент? [Проектирование AI-решения →](solution-design.html)
+
+Работа с Claude Code на своей задаче: [Обучение Claude →](claude-training.html)

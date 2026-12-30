@@ -51,3 +51,5 @@ Jakich zasad i decyzji model potrzebuje w każdej rozmowie i w jakim pliku są z
 **Powiązane terminy:** [Prompt](slownik/prompt.html) · [RAG](slownik/rag.html) · [Specyfikacja AI](slownik/ai-specification.html) · [Baza wiedzy](slownik/knowledge-base.html)
 
 Chcesz nauczyć się organizować długą pracę z AI na własnych zadaniach? [Szkolenie AI →](training.html)
+
+Praca z Claude Code na własnym zadaniu: [Szkolenie Claude →](claude-training.html)

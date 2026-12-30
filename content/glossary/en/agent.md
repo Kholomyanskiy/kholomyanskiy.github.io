@@ -72,3 +72,5 @@ Giving an agent a task and checking its work on your own tasks is practised in [
 **Related terms:** [Human in the loop](slownik/human-in-the-loop.html) · [Hallucination](slownik/hallucination.html) · [Total cost of ownership](slownik/total-cost-of-ownership.html) · [RAG](slownik/rag.html) · [Prompt](slownik/prompt.html)
 
 Not sure whether a bot will do or you need an agent? [AI Solution Design →](solution-design.html)
+
+Working with Claude Code on your own task: [Claude training →](claude-training.html)

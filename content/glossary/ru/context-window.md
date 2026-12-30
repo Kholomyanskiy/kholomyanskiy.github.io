@@ -51,3 +51,5 @@ updated: 2026-11-07
 **Связанные термины:** [Промпт](slownik/prompt.html) · [RAG](slownik/rag.html) · [Спецификация для ИИ](slownik/ai-specification.html) · [База знаний](slownik/knowledge-base.html)
 
 Хотите разобраться, как организовать длинную работу с ИИ на своих задачах? [Обучение на задачах →](training.html)
+
+Работа с Claude Code на своей задаче: [Обучение Claude →](claude-training.html)

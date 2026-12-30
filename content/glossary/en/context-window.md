@@ -51,3 +51,5 @@ Which rules and decisions the model needs in every conversation, and which file 
 **Related terms:** [Prompt](slownik/prompt.html) · [RAG](slownik/rag.html) · [AI specification](slownik/ai-specification.html) · [Knowledge base](slownik/knowledge-base.html)
 
 Want to learn how to organise long work with AI on your own tasks? [AI training →](training.html)
+
+Working with Claude Code on your own task: [Claude training →](claude-training.html)

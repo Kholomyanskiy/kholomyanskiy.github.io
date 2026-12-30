@@ -72,3 +72,5 @@ Stawiania agentowi zadań i sprawdzania jego pracy na własnych zadaniach uczy s
 **Powiązane terminy:** [Człowiek w pętli](slownik/human-in-the-loop.html) · [Halucynacja](slownik/hallucination.html) · [Całkowity koszt posiadania](slownik/total-cost-of-ownership.html) · [RAG](slownik/rag.html) · [Prompt](slownik/prompt.html)
 
 Chcesz ustalić, czy wystarczy bot, czy potrzebny jest agent? [Projektowanie rozwiązania AI →](solution-design.html)
+
+Praca z Claude Code na własnym zadaniu: [Szkolenie Claude →](claude-training.html)
